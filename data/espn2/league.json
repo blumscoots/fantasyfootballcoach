@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T22:02:22+00:00",
+ "fetched_at": "2026-11-29T22:46:06+00:00",
  "key": "espn2",
  "label": "Goldstein Gooners",
  "platform": "espn",
@@ -21,7 +21,7 @@
  "projection": {
   "me": 135.4,
   "opponent": 119.8,
-  "my_win_prob": 0.85
+  "my_win_prob": 0.71
  },
  "teams": [
   {
@@ -97,7 +97,7 @@
      "proj": 7.9,
      "last_week": null,
      "owned_pct": 72.8,
-     "owned_change": -0.77,
+     "owned_change": -0.76,
      "outlook": "Jadarian Price's role at running back for Seattle could gain further clarity in Week 12 against San Francisco. Though he scored his first career touchdown in Week 10 against Las Vegas, Price's 10 touches lagged well behind those of Zach Charbonnet, who rushed 20 times for 94 yards. Seattle was on bye Week 11, so if Charbonnet again gets the lion's share of work this weekend, it could be an indication that Price is locked into the team's No. 2 RB role. Both he and Charbonnet could face tough sledding against a 49ers defense that has given up the fourth-fewest yards per carry (3.55) to running backs this season.",
      "slot": "BN"
     },
@@ -123,7 +123,7 @@
      "proj": 0.0,
      "last_week": 18.3,
      "owned_pct": 96.9,
-     "owned_change": -0.2,
+     "owned_change": -0.19,
      "outlook": "Parker Washington had a career-high 152 receiving yards and a touchdown on seven receptions against the Titans in Week 10, and he'll face the AFC South's cellar-dwellers again in Week 12, this time in Jacksonville. Another fantasy WR1 performance is on the table for Washington against Tennessee's reeling secondary, which has allowed the most catches and receiving yards to wideouts this season. The Titans are giving up 16 catches for 210 yards and 1.1 TDs per game to WRs, while Washington leads the Jaguars with a 44-748-6 receiving line through 10 games, with two of his three 100-yard receiving performances this season coming in the last two weeks.",
      "slot": "BN"
     },
@@ -132,11 +132,11 @@
      "name": "Zach Charbonnet",
      "pos": "RB",
      "team": "SEA",
-     "injury": "QUESTIONABLE",
+     "injury": "ACTIVE",
      "proj": 11.6,
      "last_week": null,
      "owned_pct": 80.0,
-     "owned_change": -0.35,
+     "owned_change": -0.34,
      "outlook": "Zach Charbonnet appears to have seized the lead-RB role for Seattle heading into a Week 12 matchup against the 49ers. Charbonnet didn't debut until Week 8 against Chicago and had just nine touches in that game, but in his most recent appearance -- Week 10 versus Las Vegas -- he carried 20 times for 94 yards while logging a season-high 72% offensive snap share. Jadarian Price should continue to factor into the backfield mix as well, but there's a good chance that Charbonnet will be the leader of the team's backfield moving forward. He'll face a tough test against the 49ers, who have given up the fourth-fewest fantasy points per game (14.0) to running backs this season.",
      "slot": "BN"
     },
@@ -149,7 +149,7 @@
      "proj": 12.4,
      "last_week": null,
      "owned_pct": 72.1,
-     "owned_change": 1.34,
+     "owned_change": 1.32,
      "outlook": "KC Concepcion and the Browns are home for a Week 12 clash against Las Vegas on Sunday Night Football. He corralled three of eight targets for 21 yards and rushed once for a six-yard TD during Cleveland's Week 10 victory. Concepcion finished second on the team in targets but was sixth in yardage, although he salvaged the outing with his first career rushing score. He draws a winnable matchup versus a Raiders defense allowing 33.5 fantasy points per game to opposing WRs.",
      "slot": "WR"
     },
@@ -162,7 +162,7 @@
      "proj": 0.0,
      "last_week": null,
      "owned_pct": 73.2,
-     "owned_change": -1.59,
+     "owned_change": -1.65,
      "outlook": "Denzel Boston and the Browns host the 4-7 Raiders on Sunday Night Football in Week 12. He brought in one of two targets for 16 yards during Cleveland's 27-24 win in Week 10. Boston struggled while appearing to aggravate a toe injury in the victory, but hopefully, the rookie has had enough time to get close to 100% following the team's bye. Boston will aim to find the end zone for the first time since Week 5 against a Las Vegas defense that's given up 13 TDs to the position, tied for fourth most in the league.",
      "slot": "BN"
     },
@@ -187,7 +187,7 @@
      "injury": "ACTIVE",
      "proj": 17.7,
      "last_week": 24.3,
-     "owned_pct": 92.8,
+     "owned_pct": 92.7,
      "owned_change": 0.01,
      "outlook": "Emmett Johnson has taken full advantage of Kenneth Walker's absence from the Kansas City backfield due to a groin strain. Over two games with Walker on the sideline, Johnson has erupted for 206 rushing yards and a touchdown while adding a 10-108-2 line on 11 targets. While the rookie running back will return to the No. 2 role once Walker is cleared to return, Johnson's performance could encourage Andy Reid to use more of a timeshare between them in order to keep both fresh ahead of the playoffs. Walker is expected to return in Week 12 against the Bills, but Johnson might be able to make a difference on limited touches against a defense that ranks 21st in fantasy points per game allowed to RBs.",
      "slot": "RB"
@@ -227,7 +227,7 @@
      "proj": 17.4,
      "last_week": 7.4,
      "owned_pct": 73.5,
-     "owned_change": 0.77,
+     "owned_change": 0.74,
      "outlook": "Kirk Cousins will look to bounce back in Week 12 as the Vikings play the Falcons. Cousins struggled against the 49ers for the second time this season, throwing for 235 yards with zero touchdowns and one interception in a Week 11 loss. With that being said, the veteran has played just two games with Minnesota this season, so he's still getting situated in his reunion. He'll face an Atlanta defense that's ranked 26th in fantasy points allowed to QBs this campaign.",
      "slot": "QB"
     }
@@ -332,7 +332,7 @@
      "proj": 0.0,
      "last_week": 22.4,
      "owned_pct": 33.4,
-     "owned_change": -1.21,
+     "owned_change": -1.19,
      "outlook": "Justin Herbert threw multiple touchdowns for the first time this season in the Chargers' Week 11 loss to the Jets, but he was placed in the concussion protocol after getting sacked six times. Both scores went to Ladd McConkey, but it was still an overall poor performance from Herbert, who failed to reach 200 passing yards for a third straight game. His 8:11 TD:INT ratio through 10 contests is awful, and an injury-ravaged offensive line has allowed Herbert to get sacked a league-high 39 times. If Herbert is cleared through the protocol in time, he'll face a Patriots defense in Week 12 that ranks 23rd in fantasy points per game allowed to QBs. If not, DJ Uiagalelei, who went undrafted out of Florida State in 2025, would likely get his first career NFL start.",
      "slot": "BN"
     },
@@ -410,7 +410,7 @@
      "proj": 14.0,
      "last_week": 6.7,
      "owned_pct": 99.4,
-     "owned_change": -0.03,
+     "owned_change": -0.02,
      "outlook": "Jonathan Taylor has averaged just 16.3 touches over the Colts' last four games after averaging 22.4 touches in the first seven. Part of that decline has to do with the 3-8 Colts failing to remain competitive. Taylor has also started to cede a larger portion of rushing opportunities, including goal-line carries, to Seth McGowan, who won't suit up in Week 12 against the Giants due to a hamstring injury. Taylor remains too good to bench in most leagues, and perhaps Indianapolis' entire ground game will pick up the pace now that mobile, big-armed QB Anthony Richardson is running the show rather than Daniel Jones, but Taylor's nowhere near the top-five fantasy RB conversation at the moment. Treat the star RB as a fantasy RB2 for Week 12 against the Giants, who have been elite at defending the pass but rank in the middle of the pack against the run.",
      "slot": "RB"
     },
@@ -422,8 +422,8 @@
      "injury": "ACTIVE",
      "proj": 0.0,
      "last_week": 16.0,
-     "owned_pct": 19.0,
-     "owned_change": -1.39,
+     "owned_pct": 18.9,
+     "owned_change": -1.42,
      "outlook": "Aaron Rodgers and the Steelers look to remain undefeated at home when they host the Broncos on Black Friday in Week 12. He threw for 227 yards (30-of-44) with one TD and no INTs and rushed five times for 29 yards during Pittsburgh's Week 11 loss. The production was the most for Rodgers since he put up 253 passing yards in Week 6, as the Steelers' offense continued to underwhelm in a second straight defeat. The 42-year-old signal-caller will attempt to be more effective versus a Denver defense allowing 22.0 fantasy points per game (T-24th) to opposing QBs.",
      "slot": "QB"
     },
@@ -515,7 +515,7 @@
      "proj": 23.3,
      "last_week": 12.7,
      "owned_pct": 96.3,
-     "owned_change": 0.17,
+     "owned_change": 0.16,
      "outlook": "Trevor Lawrence was held to a 1:2 TD:INT ratio in Jacksonville's Week 11 road loss to the Giants, but he has been sensational at home, with a 10:1 TD:INT ratio in three games at EverBank Stadium. He's a set-and-forget fantasy starter for Week 12 with No. 1 overall QB upside against Tennessee's generous secondary. The Titans have allowed 12 touchdown passes over their last three games, three of which were thrown by Lawrence in Jacksonville's 40-23 Week 10 win at Tennessee. Lawrence should have little trouble carving up Tennessee's secondary like a Thanksgiving turkey as long as the game stays competitive; however, Jacksonville's high-powered offense could throttle down late if the heavily favored Jaguars build a comfortable lead.",
      "slot": "QB"
     },
@@ -528,7 +528,7 @@
      "proj": 11.5,
      "last_week": 4.7,
      "owned_pct": 59.3,
-     "owned_change": -0.22,
+     "owned_change": -0.21,
      "outlook": "Jordan Mason will aim to make the most of his usage as the Vikings play the Falcons in Week 12. Mason rushed the ball 11 times for 38 yards and logged one catch for minus-1 yard in a Week 11 loss to the 49ers. He's now been unable to find the end zone since returning from injury in Week 7, and his receiving work has yet to make up for otherwise subpar rushing totals. Luckily, Atlanta has ranked 28th in fantasy points allowed to running backs this season.",
      "slot": "BN"
     },
@@ -541,7 +541,7 @@
      "proj": 8.2,
      "last_week": 9.4,
      "owned_pct": 65.1,
-     "owned_change": -0.57,
+     "owned_change": -0.56,
      "outlook": "Braelon Allen may garner enough work in the Jets' Week 12 matchup with the Dolphins to be viable. Despite Breece Hall's return to health, Allen has at least eight carries in three straight games, with the Jets being run-centric. He found ample holes in the Dolphins' front as a lead back in Week 7 and can repeat that per-touch success, worthy of flex consideration.",
      "slot": "BN"
     },
@@ -606,7 +606,7 @@
      "proj": 9.6,
      "last_week": 1.0,
      "owned_pct": 69.9,
-     "owned_change": -0.78,
+     "owned_change": -0.76,
      "outlook": "Spencer Shrader's stellar start is a distant memory. The struggling kicker has gone just 6-for-10 on field-goal attempts over the past five games after making all 18 of his attempts through Week 6. Indianapolis has switched QBs from Daniel Jones to Anthony Richardson after dropping six of its last seven games, but moving the ball will likely remain difficult for the Colts' underwhelming offense in Week 12 against the Giants, who allow the seventh-fewest scrimmage yards (310.5) and 12th-fewest points (21.4) per game. Shrader is a risky Week 12 fantasy option.",
      "slot": "K"
     },
@@ -619,7 +619,7 @@
      "proj": 6.7,
      "last_week": 5.0,
      "owned_pct": 84.7,
-     "owned_change": -0.35,
+     "owned_change": -0.34,
      "outlook": "",
      "slot": "D/ST"
     },
@@ -645,7 +645,7 @@
      "proj": 9.3,
      "last_week": 4.6,
      "owned_pct": 54.7,
-     "owned_change": 0.88,
+     "owned_change": 0.85,
      "outlook": "Brenton Strange is a viable low-end starter at TE in Week 12 against the Titans, though Jacksonville's wideouts are more likely to find success versus Tennessee's leaky secondary. One of Strange's two TDs this season came in Week 10 at Tennessee, but he had a season-low nine receiving yards in that game. The Titans are holding TEs to 42 yards per game, though they have given up six TDs to the position. Strange ranks 14th at his position with 38 receiving yards per game.",
      "slot": "BN"
     }
@@ -671,7 +671,7 @@
      "injury": "ACTIVE",
      "proj": 26.2,
      "last_week": 27.8,
-     "owned_pct": 100.0,
+     "owned_pct": 99.9,
      "owned_change": 0.0,
      "outlook": "Jahmyr Gibbs will look to keep his tear going in Week 12 as Detroit faces Chicago on Thanksgiving. Gibbs eventually broke down an otherwise stingy Tampa Bay run defense in Week 11, rushing 23 times for 98 yards and two touchdowns and catching four passes for 20 yards. The superstar has now surpassed 95 rushing yards in seven of 10 games this season, and he's totaled 13 scores on the ground. He'll face a Bears defense that's ranked relatively middle-of-the-pack versus fantasy RBs this season, and that Travis Etienne averaged 5.42 yards per carry against this past Sunday.",
      "slot": "RB"
@@ -698,7 +698,7 @@
      "proj": 0.0,
      "last_week": null,
      "owned_pct": 76.5,
-     "owned_change": -2.84,
+     "owned_change": -2.58,
      "outlook": "A.J. Brown seems unlikely to play in Week 12 when the Patriots face the Chargers due to lingering hamstring issues. Mack Hollins, DeMario Douglas, Efton Chism and Kyle Williams could see elevated roles, but with Tommy DeVito under center, all will be volatile options.",
      "slot": "BN"
     },
@@ -724,7 +724,7 @@
      "proj": 22.4,
      "last_week": 19.9,
      "owned_pct": 99.6,
-     "owned_change": 0.02,
+     "owned_change": 0.01,
      "outlook": "In Week 12, Joe Burrow and the Bengals host the Saints in an interconference clash. He completed 28 of 40 pass attempts for 300 yards with two TDs and zero INTs while rushing twice for minus-one yard during Cincinnati's Week 11 loss. Burrow delivered his fourth 300-yard outing of the season while extending his streak of games without an interception to three. He'll look to get his team back in the win column versus a New Orleans defense allowing 19.8 fantasy points per game (T-11th) to QBs.",
      "slot": "QB"
     },
@@ -737,7 +737,7 @@
      "proj": 9.5,
      "last_week": 1.2,
      "owned_pct": 84.2,
-     "owned_change": 0.02,
+     "owned_change": 0.01,
      "outlook": "In Week 12, DK Metcalf and the Steelers look to stay undefeated at home when they battle the Broncos on Black Friday. He caught one of four targets for two yards before being ejected in the third quarter of Pittsburgh's Week 11 loss. Metcalf's season continues to spiral out of control, and luckily for him, the veteran receiver will not face a suspension from the league following the scuffle. Metcalf will be on the field versus Denver, but he should remain on fantasy benches.",
      "slot": "BN"
     },
@@ -750,7 +750,7 @@
      "proj": 9.0,
      "last_week": 8.0,
      "owned_pct": 59.0,
-     "owned_change": -0.4,
+     "owned_change": -0.39,
      "outlook": "Cameron Dicker hasn't missed a kick since Week 3, going 16-for-16 on field goal attempts and 10-for-10 on PATs over the last seven games. The Chargers' struggling offense hasn't provided him with consistent opportunities, but Dicker's reliability provides him with a solid floor. With Justin Herbert in the concussion protocol, DJ Uiagalelei could be in line to make his first career NFL start at quarterback, adding a lot more uncertainty to the picture. Even if Herbert plays, Dicker will be a volatile option at kicker in Week 12 against a Patriots team allowing 24.2 points per game, 19th in the league.",
      "slot": "K"
     },
@@ -776,7 +776,7 @@
      "proj": 9.9,
      "last_week": 7.7,
      "owned_pct": 82.5,
-     "owned_change": -0.29,
+     "owned_change": -0.28,
      "outlook": "Deebo Samuel continues to be a Swiss Army knife for San Francisco heading into a Week 12 tilt against the Seahawks. In this past Sunday's win over the Vikings, Samuel recorded two carries for 27 yards, caught three of four targets for 20 yards and returned two kickoffs for 57 yards. While that might not add up to substantial fantasy production, Samuel's skill set could be invaluable for the 49ers against a tough defense like the Seahawks'. Seattle has given up the fewest yards per target (5.89) to wideouts this season, so San Francisco may look to be creative in order to push the ball downfield.",
      "slot": "BN"
     },
@@ -802,7 +802,7 @@
      "proj": 7.0,
      "last_week": 15.0,
      "owned_pct": 90.1,
-     "owned_change": -0.21,
+     "owned_change": -0.2,
      "outlook": "",
      "slot": "BN"
     },
@@ -815,7 +815,7 @@
      "proj": 11.5,
      "last_week": null,
      "owned_pct": 91.9,
-     "owned_change": 0.6,
+     "owned_change": 0.62,
      "outlook": "In Week 12, Harold Fannin Jr. and the Browns look to go 5-0 at home when the Raiders visit on Sunday Night Football. He caught seven of nine targets for 91 yards during Cleveland's Week 10 victory. Fannin paced his team in every receiving category, finishing as the leader in yardage for the second time in three games. Over his last four outings, he's registered a 25-378-1 line on 32 targets. Fannin will look to stay hot against a Las Vegas defense allowing 16.7 fantasy points per game (28th) to TEs.",
      "slot": "TE"
     },
@@ -841,7 +841,7 @@
      "proj": 11.0,
      "last_week": 7.6,
      "owned_pct": 85.3,
-     "owned_change": -0.18,
+     "owned_change": -0.17,
      "outlook": "Travis Etienne is expected to remain the Saints' top rusher during the Week 12 matchup against the Bengals. In his two games since returning from a hamstring injury, Etienne has accumulated 90 rushing yards (4.1 yards per carry) and 20 receiving yards without finding the end zone. Despite his lack of production, Etienne was received 14 of the Saints' 16 running back carries during the Week 11 loss to the Bears, suggesting he's got a firm hold on the No. 1 role. Etienne is also in for an unfavorable matchup, as Cincinnati has allowed just 20.8 points per game to opposing running backs this season.",
      "slot": "FLEX"
     },
@@ -867,7 +867,7 @@
      "proj": 8.0,
      "last_week": 3.0,
      "owned_pct": 61.5,
-     "owned_change": 0.26,
+     "owned_change": 0.25,
      "outlook": "",
      "slot": "D/ST"
     }
@@ -933,7 +933,7 @@
      "proj": 10.4,
      "last_week": 3.8,
      "owned_pct": 90.0,
-     "owned_change": -0.3,
+     "owned_change": -0.31,
      "outlook": "Emeka Egbuka is expected to remain the Buccaneers' top wideout during the Week 12 matchup against the Panthers, Egbuka was relatively quiet during the Week 11 loss to the Lions, catching two of five targets for 18 yards. The second-year wideout has struggled to find his footing since returning from injury in the Week 9 loss to the Bears, catching just five of 10 targets for 56 yards in two contests. Despite this, he's expected to remain the team's top receiving option against a Carolina defense that's allowed 31.9 fantasy points per game to opposing WR groups this season.",
      "slot": "FLEX"
     },
@@ -1011,7 +1011,7 @@
      "proj": 6.5,
      "last_week": null,
      "owned_pct": 85.0,
-     "owned_change": -0.38,
+     "owned_change": -0.37,
      "outlook": "",
      "slot": "BN"
     },
@@ -1024,7 +1024,7 @@
      "proj": 6.5,
      "last_week": 7.2,
      "owned_pct": 55.6,
-     "owned_change": -0.78,
+     "owned_change": -0.76,
      "outlook": "Alvin Kamara will likely play a minimal offensive role during the Saints' Week 12 matchup against the Bengals. Despite finding the end zone during the Week 11 loss to the Saints, Kamara played just eight offensive snaps while Travis Etienne and CJ Donaldson each played 32. Additionally, Kamara has received just seven touches over the Saints' last two games, suggesting his role in the offense has diminished. Expect Kamara to have minimal value in Week 12 against a Bengals defense that's given up just 294 receiving yards to RBs through nine games this year.",
      "slot": "BN"
     },
@@ -1062,8 +1062,8 @@
      "injury": "ACTIVE",
      "proj": 7.2,
      "last_week": 7.2,
-     "owned_pct": 27.0,
-     "owned_change": 1.32,
+     "owned_pct": 27.1,
+     "owned_change": 1.39,
      "outlook": "Darren Waller is expected to remain the Panthers' top pass-catching tight end during the Week 12 matchup against the Buccaneers. Despite being overshadowed by Mitchell Evans (5-44-1) during the Week 11 win over the Ravens, Waller remains first amongst Panthers tight ends in targets (41), receptions (28) and yards (365). In his first game against the Buccaneers this season, Waller was targeted just twice but caught a 50-yard touchdown to salvage his fantasy day. He could thrive in Week 12, as Tampa Bay's defense has given up 15.0 fantasy points per game to opposing tight ends this season.",
      "slot": "BN"
     },
@@ -1142,7 +1142,7 @@
      "proj": 15.7,
      "last_week": null,
      "owned_pct": 93.3,
-     "owned_change": 0.05,
+     "owned_change": 0.04,
      "outlook": "In Week 12, Quinshon Judkins and the Browns welcome the Raiders to town on Sunday Night Football. He had 10 carries for 38 yards and a touchdown and caught three of five targets for 33 yards during Cleveland's Week 10 win. Judkins has struggled to find running room in 2026, rushing 126 times for 423 yards (3.4 YPC) and four scores, but there's hope that could change in Week 12. Las Vegas allows 26.9 fantasy points per game (28th) to RBs and just gave up 133 yards and three TDs on the ground in their latest outing.",
      "slot": "BN"
     },
@@ -1155,7 +1155,7 @@
      "proj": 0.0,
      "last_week": 0.0,
      "owned_pct": 73.2,
-     "owned_change": -0.33,
+     "owned_change": -0.32,
      "outlook": "",
      "slot": "IR"
     },
@@ -1168,7 +1168,7 @@
      "proj": 11.3,
      "last_week": 15.4,
      "owned_pct": 86.2,
-     "owned_change": -0.15,
+     "owned_change": -0.14,
      "outlook": "David Montgomery rushed for a season-high 107 yards in Week 11 against the Colts, successfully returning to action from a groin injury that had sidelined him since Week 5. Montgomery handled 29 touches in a workhorse role due to the absence of Woody Marks (concussion), who has a chance to return in Week 12 against the Ravens. If Marks plays, both Houston RBs would be solid flex plays, likely working in a timeshare. Should Marks sit again, Montgomery would be a high-end RB2 with another heavy workload anticipated against a Ravens run defense that allowed Omarion Hampton and Chuba Hubbard to rush for a combined 225 yards and three TDs over the past two games. Montgomery is averaging a meager 3.1 yards per carry, so he relies on volume and scoring opportunities to counteract his poor efficiency.",
      "slot": "RB"
     },
@@ -1220,7 +1220,7 @@
      "proj": 8.4,
      "last_week": 0.0,
      "owned_pct": 63.4,
-     "owned_change": -0.73,
+     "owned_change": -0.71,
      "outlook": "Woody Marks missed Houston's Week 11 win over the Colts due to a concussion. If he clears protocol in time to face the Ravens in Week 12, Marks would be a decent flex option while splitting carries with David Montgomery, who returned from a groin injury in Week 11. Marks has exceeded 40 scrimmage yards only once in five games alongside Montgomery, and that was a game in which Montgomery exited early due to an injury, but Houston's entire RB room should benefit from facing a reeling Ravens defense that has allowed multiple rushing touchdowns in four consecutive games. Baltimore is giving up 29.2 points per game during its current six-game losing streak.",
      "slot": "BN"
     },
@@ -1233,7 +1233,7 @@
      "proj": 17.0,
      "last_week": 20.4,
      "owned_pct": 88.5,
-     "owned_change": 0.03,
+     "owned_change": 0.02,
      "outlook": "Jared Goff will look to keep Detroit rolling in Week 12 against the Bears. Goff put together another solid performance in a Week 11 win over the Buccaneers, slinging for 278 yards and two touchdowns. The veteran now sports a 20:4 TD:INT and has thrown for 2,716 yards across 10 games. He'll face a Chicago defense that's ranked middle-of-the-pack versus fantasy quarterbacks so far this year and allowed 222 passing yards, one touchdown and one interception to Tyler Shough this past Sunday.",
      "slot": "QB"
     },
@@ -1259,7 +1259,7 @@
      "proj": 4.0,
      "last_week": 10.0,
      "owned_pct": 55.6,
-     "owned_change": 0.0,
+     "owned_change": -0.01,
      "outlook": "",
      "slot": "D/ST"
     },
@@ -1298,7 +1298,7 @@
      "proj": 9.9,
      "last_week": 2.0,
      "owned_pct": 66.5,
-     "owned_change": -0.73,
+     "owned_change": -0.71,
      "outlook": "Jordyn Tyson will look to bounce back from a rough performance during the Saints' Week 12 matchup against the Bengals. After catching 11 of 13 targets for 80 yards during the Week 10 loss to the Panthers, Tyson was a non-factor in Week 11, logging one reception for six yards. He remains firmly behind Chris Olave in the team's WR corps but could still be valuable for fantasy purposes, with quarterback Tyler Shough averaging the second-most pass attempts per game (38.5) in the NFL. Tyson could struggle in Week 12, however, with Cincinnati's secondary allowing just 7.5 yards per target to opposing wideouts this year.",
      "slot": "BN"
     }
@@ -1377,7 +1377,7 @@
      "proj": 0.0,
      "last_week": 8.3,
      "owned_pct": 95.3,
-     "owned_change": -0.22,
+     "owned_change": -0.21,
      "outlook": "Bhayshul Tuten aggravated an ankle injury in Jacksonville's previous game. However, he reportedly avoided a serious injury and could still suit up in Week 12 against the Titans. The 2025 fourth-round pick hasn't missed a game during his second NFL year, though Tuten had a season-low 29 yards in Week 9 while playing through this ankle injury and just posted his second-lowest total of the season with 53 scrimmage yards in Week 11. If Tuten gets the green light, he can be plugged in as a fantasy RB2 against a Titans defense that's allowing 133 scrimmage yards per game to RBs, despite his injury concerns. Should Tuten sit, Chris Rodriguez would be in line to lead Jacksonville's ground game, while LeQuint Allen and Ameer Abdullah offer receiving upside out of the backfield.",
      "slot": "BN"
     },
@@ -1390,7 +1390,7 @@
      "proj": 7.5,
      "last_week": 3.2,
      "owned_pct": 90.7,
-     "owned_change": -0.32,
+     "owned_change": -0.31,
      "outlook": "Tyler Warren has been held to just three catches in two games since the Colts traded starting WRs Josh Downs and Keenan Allen. Rather than collecting even more targets as the team's top remaining pass catcher, Warren has struggled to create separation as defenses have focused on stopping him. Warren can't sink much lower following the Colts' QB change from Daniel Jones to Anthony Richardson, even though Richardson's 15-game sample as an NFL starter suggests he's more likely to air it out deep to wide receivers or take off running than find his TE on a short or intermediate route. Week 12 against the Giants will mark the first time that Warren, a 2025 first-round pick, and Richardson, a 2023 first-round pick, start in the same game. Benching Warren is justifiable if you have a solid alternative, but leaving him in and hoping for a spark with Richardson is defensible.",
      "slot": "TE"
     },
@@ -1429,7 +1429,7 @@
      "proj": 0.0,
      "last_week": 0.0,
      "owned_pct": 35.5,
-     "owned_change": -0.47,
+     "owned_change": -0.46,
      "outlook": "",
      "slot": "IR"
     },
@@ -1442,7 +1442,7 @@
      "proj": 15.9,
      "last_week": 14.3,
      "owned_pct": 90.8,
-     "owned_change": 0.03,
+     "owned_change": 0.02,
      "outlook": "Caleb Williams will look to lead a more efficient Chicago offense in Week 12 at Detroit. Williams put together a passable stat line in a Week 11 win over the Saints, but the Bears offense looked sluggish in the matchup. The third-year quarterback has dished out two touchdowns in three of his last four games and thrown for 240 or more yards in all but one of his last five. He'll face a Lions defense that's ranked a favorable 31st in fantasy points allowed to quarterbacks this season.",
      "slot": "BN"
     },
@@ -1455,7 +1455,7 @@
      "proj": 6.0,
      "last_week": 4.3,
      "owned_pct": 35.8,
-     "owned_change": -0.39,
+     "owned_change": -0.4,
      "outlook": "Chris Godwin is expected to remain the Buccaneers' top safety blanket during the Week 12 matchup against the Panthers. Godwin has underwhelmed over Tampa Bay's last three contests, catching just five of seven targets for 29 yards. Despite ranking second on the team in receptions (32) this season, Godwin likely doesn't carry much fantasy value without finding the end zone. He could have plenty of opportunities against Carolina in Week 12, however, as the Panthers' secondary has allowed 12.6 receptions per game to opposing wideouts this season.",
      "slot": "BN"
     },
@@ -1468,7 +1468,7 @@
      "proj": 0.0,
      "last_week": 0.0,
      "owned_pct": 60.8,
-     "owned_change": -0.48,
+     "owned_change": -0.46,
      "outlook": "Jordan Addison is unlikely to play in Week 12 as the Vikings take on Atlanta. Addison is set to sit out another week after undergoing thumb surgery, so he'll aim to get back to full health for Week 13 against Carolina. He's sported a quiet 18-277-1 receiving line over seven games this campaign. Addison's absence should continue to boost Jauan Jennings and Tai Felton's playing time.",
      "slot": "BN"
     },
@@ -1507,7 +1507,7 @@
      "proj": 14.0,
      "last_week": 12.5,
      "owned_pct": 80.4,
-     "owned_change": 1.91,
+     "owned_change": 1.86,
      "outlook": "Jakobi Meyers has drawn at least six targets in four of Jacksonville's last five games, reaching 10 targets twice over that span. His decent volume as the Jaguars' No. 2 WR makes Meyers an appealing Week 12 flex option against Tennessee's league-worst secondary, which is allowing an average of 16 catches for 210 yards per game to wide receivers. Meyers turned six targets into just three catches for 34 yards in Week 10 at Tennessee, but he's capable of producing a more impressive stat line in this home rematch as he tries to snap a TD drought that dates back to Week 3.",
      "slot": "BN"
     },
@@ -1560,7 +1560,7 @@
      "proj": 15.7,
      "last_week": 27.9,
      "owned_pct": 98.8,
-     "owned_change": -0.01,
+     "owned_change": -0.02,
      "outlook": "Ashton Jeanty finally had a breakout performance in the Raiders' Week 11 loss to the Broncos. The second-year running back gained 79 yards on the ground on just 11 carries, while adding a 5-90-1 line on eight targets. With the Las Vegas offense looking like it will stay effective with rookie Fernando Mendoza at quarterback, Jeanty should get more opportunities to establish himself as a three-down threat, but his primary strength still appears to be as a pass catcher, and he leads all RBs this season in targets, catches and receiving yards. In Week 12, Jeanty will take aim at a Browns defense that has been among the stingiest in the NFL in receiving production allowed to backs, but which ranks 12th in fantasy points per game allowed to the position.",
      "slot": "RB"
     },
@@ -1586,7 +1586,7 @@
      "proj": 13.4,
      "last_week": 19.1,
      "owned_pct": 97.9,
-     "owned_change": -0.02,
+     "owned_change": -0.03,
      "outlook": "Tetairoa McMillan is expected to remain the Panthers' top wideout during the Week 12 matchup against the Buccaneers. McMillan had a nice bounce-back performance in the Week 11 win over the Ravens, catching six of nine targets for 71 yards and a score. The second-year pro is averaging team-highs in targets (8.7), receptions (5.5) and receiving yards per game (73.1), which bodes well for his fantasy outlook going forward. McMillan is in for a tough Week 12 matchup, however, as the Buccaneers' defense has allowed just 30.4 fantasy points per game to opposing wide-receiver rooms this year.",
      "slot": "WR"
     },
@@ -1612,7 +1612,7 @@
      "proj": 0.0,
      "last_week": null,
      "owned_pct": 70.8,
-     "owned_change": -1.09,
+     "owned_change": -1.06,
      "outlook": "",
      "slot": "BN"
     },
@@ -1677,7 +1677,7 @@
      "proj": 12.2,
      "last_week": 4.5,
      "owned_pct": 97.2,
-     "owned_change": 0.06,
+     "owned_change": 0.05,
      "outlook": "Isaiah Likely had an unexpectedly quiet game for the Giants last week.  Despite the win, Likely managed just one grab for 35 yards. he had a season-low three targets for the contest.  Likely is having a breakout campaign for the G-Men overall, though, so expect a return to normalcy in Week 12 versus the Colts. Indy is allowing 220.5 passing yards per tilt, which is 14th in the NFL. However, the Colts have also surrendered 20 throwing scores, which is 28th in the league.",
      "slot": "FLEX"
     },
@@ -1729,7 +1729,7 @@
      "proj": 14.2,
      "last_week": 16.0,
      "owned_pct": 71.2,
-     "owned_change": -0.65,
+     "owned_change": -0.68,
      "outlook": "Bryce Young is expected to continue leading Carolina's offense into the Week 12 matchup against the Buccaneers. Young performed well during the Week 11 win over the Ravens, throwing for 254 yards, two touchdowns and an interception while posting his best single-game completion rate of the season (73.3%). Although Carolina has relied more on Chuba Hubbard and the rushing attack over the last couple of weeks, Young remains eighth in the NFL in pass attempts per game (36.8), which bodes well for his fantasy outlook rest-of-season. Despite this, Young could struggle against a solid Buccaneers defense that's allowed just 18.3 fantasy points per game to opposing quarterbacks this season.",
      "slot": "QB"
     },
@@ -1742,7 +1742,7 @@
      "proj": 12.0,
      "last_week": 22.2,
      "owned_pct": 26.2,
-     "owned_change": -0.64,
+     "owned_change": -0.61,
      "outlook": "Cam Ward has thrown for at least 231 yards and two TDs in three consecutive games after failing to hit either of those passing benchmarks in any of his first seven starts this season. The 2025 first overall pick is growing in confidence, and he's also being forced to air it out as the 1-9 Titans consistently play catch-up. That's unlikely to change in Week 12, when the Titans face a Jaguars team that can put up points in bunches and is better at stopping the run than the pass. Ward's recent uptick in production has him in the conversation as a starter in superflex leagues, but there remain plenty of more reliable options in single-QB formats.",
      "slot": "BN"
     }
@@ -1782,7 +1782,7 @@
      "proj": 0.0,
      "last_week": 0.0,
      "owned_pct": 99.8,
-     "owned_change": -0.04,
+     "owned_change": -0.05,
      "outlook": "Brock Bowers sat out the Raiders' Week 11 loss to the Broncos while dealing with quadriceps and ankle injuries. In his place, Michael Mayer caught just one of four targets, while Ian Thomas secured a one-yard touchdown from Fernando Mendoza. Bowers' absence prevented him from building more chemistry with the rookie quarterback, but the team is optimistic he'll be able to return in Week 12 and resume his spot as the clear No. 1 downfield option in the passing game. If Bowers does get cleared to return, he'll be facing a Browns defense that ranks 22nd in fantasy points per game allowed to TEs.",
      "slot": "BN"
     },
@@ -1833,8 +1833,8 @@
      "injury": "ACTIVE",
      "proj": 7.5,
      "last_week": 1.4,
-     "owned_pct": 27.7,
-     "owned_change": 1.4,
+     "owned_pct": 27.9,
+     "owned_change": 1.61,
      "outlook": "Michael Mayer wasn't able to take advantage of Brock Bowers' absence during the Raiders' Week 11 loss to the Broncos, catching just one of four targets for a mere four yards. Depth tight end Ian Thomas also rubbed a little salt in the wound for Mayer's fantasy investors by catching a 19-yard touchdown from Fernando Mendoza. Bowers is expected back in Week 12, but even if he remains sidelined, Mayer's usage will make him a risky option, even against a Browns defense that ranks 22nd in fantasy points per game allowed to TEs.",
      "slot": "TE"
     },
@@ -1847,7 +1847,7 @@
      "proj": 5.9,
      "last_week": 6.8,
      "owned_pct": 46.9,
-     "owned_change": -0.88,
+     "owned_change": -0.86,
      "outlook": "Keenan Allen has served as a steadying presence in the 49ers' wideout corps ahead of a key NFC West clash against Seattle in Week 12. In his two games since joining San Francisco, Allen has caught eight passes for 99 yards on 11 targets, with seven of those catches resulting in a first down. The veteran wideout is one of many pass-catching mouths for QB Brock Purdy to feed, along with fellow vets Mike Evans, Deebo Samuel and George Kittle. The team's WR corps will have to battle a tested Seahawks defense that has given up the second-fewest receptions per game (9.0) to wideouts this season.",
      "slot": "BN"
     },
@@ -1899,7 +1899,7 @@
      "proj": 21.4,
      "last_week": 20.5,
      "owned_pct": 89.7,
-     "owned_change": 0.33,
+     "owned_change": 0.32,
      "outlook": "C.J. Stroud has thrown 16 touchdown passes in his last five games as he tries to carry the Texans and keep their playoff hopes alive. The surging QB is a top-10 fantasy option at his position in Week 12 against a reeling Ravens defense that has allowed at least 33 points in four of the past five games. Baltimore is on a six-game losing streak, which makes this game close to a must-win for the 4-6 Texans, who trail the Browns and Steelers by two games apiece and the Patriots by one game in the battle for the last two AFC wild-card spots. Houston has gotten subpar efficiency from its RBs, who are averaging a collective 3.6 yards per carry, so Stroud has routinely been asked to carry the offense. He has mostly been up to the task, ranking sixth in the league with 266 passing yards per game and tied for fourth with 22 touchdown passes.",
      "slot": "BN"
     },
@@ -1938,7 +1938,7 @@
      "proj": 3.5,
      "last_week": 2.0,
      "owned_pct": 10.5,
-     "owned_change": -0.32,
+     "owned_change": -0.31,
      "outlook": "Devin Singletary managed just two touches last game for the Giants. Singletary has just three touches over the last two contests, and even with starter Cam Skattebo fumbling, Singletary continues to serve mostly as depth. Singletary is also averaging just 2.9 yards per carry this season, which has not helped his cause. In Week 12, he could find some room to roam against the lowly Colts, though.  Indianapolis is allowing 134.4 rushing yards per tilt, which is 29th in the NFL.",
      "slot": "BN"
     },
@@ -1951,7 +1951,7 @@
      "proj": 15.6,
      "last_week": 5.1,
      "owned_pct": 52.8,
-     "owned_change": 10.32,
+     "owned_change": 9.4,
      "outlook": "Chris Rodriguez could make a spot start for the Jaguars in a juicy Week 12 matchup against the 1-9 Titans if Bhayshul Tuten (ankle) sits out, in which case Rodriguez would have fantasy RB2 upside. If Tuten suits up, Rodriguez would remain in the deep-league flex conversation as Jacksonville's change-of-pace RB against a Tennessee defense that has allowed 44.7 points per game in its last three. The Jaguars scored 40 points against the Titans in Week 10, though Rodriguez was limited to a season-low five rushing yards in that game while Tuten racked up 113 scrimmage yards and a TD.",
      "slot": "BN"
     }
@@ -2030,7 +2030,7 @@
      "proj": 21.9,
      "last_week": 17.1,
      "owned_pct": 96.3,
-     "owned_change": 0.19,
+     "owned_change": 0.18,
      "outlook": "Jayden Daniels did not record a touchdown last game for the Commanders.  However, he threw for 289 yards and rushed for an additional 55 yards in the surprising 22-20 win over the Bengals. It was the second-highest passing total of the season for Daniels, and his third-highest rushing total of the year. Daniels has a tasty matchup in Week 12 versus a suspect Cardinals defense allowing 355.2 scrimmage yards per game, which is 26th in the NFL. In addition, Arizona is allowing 29.4 points per tilt, which is 31st in the league.",
      "slot": "QB"
     },
@@ -2069,7 +2069,7 @@
      "proj": 0.0,
      "last_week": 0.0,
      "owned_pct": 30.4,
-     "owned_change": -0.21,
+     "owned_change": -0.22,
      "outlook": "",
      "slot": "BN"
     },
@@ -2134,7 +2134,7 @@
      "proj": 8.8,
      "last_week": 13.7,
      "owned_pct": 22.6,
-     "owned_change": 0.09,
+     "owned_change": 0.08,
      "outlook": "Samaje Perine and the Bengals return home to host the 3-7 Saints in Week 12. He had six carries for 26 yards and caught all four targets for 71 yards during Cincinnati's Week 11 defeat. Perine finished with one fewer touch than starter Chase Brown, but Perine was much more productive. Perine could be a sneaky fantasy play versus a New Orleans defense allowing 28.5 fantasy points per game (31st) to opposing RBs.",
      "slot": "RB"
     },
@@ -2147,7 +2147,7 @@
      "proj": 11.5,
      "last_week": 21.2,
      "owned_pct": 58.3,
-     "owned_change": 1.1,
+     "owned_change": 1.07,
      "outlook": "Antonio Williams had a breakout performance last game for the Commanders. Williams snagged nine passes for 122 yards in the thrilling 22-20 win over the Bengals. This included several big catches down the stretch, including a 42-yarder from quarterback Jayden Daniels to put the Commanders in field goal range for the game-winning kick. Williams received a career-high 11 targets. In Week 12, Williams will face a lackluster Arizona pass defense. The Cardinals are allowing 226.4 passing yards per tilt, which is 20th in the NFL. In addition, the Cardinals have surrendered the most passing touchdowns in the league to date.",
      "slot": "FLEX"
     },
@@ -2160,7 +2160,7 @@
      "proj": 7.4,
      "last_week": 14.0,
      "owned_pct": 66.5,
-     "owned_change": 0.09,
+     "owned_change": 0.08,
      "outlook": "",
      "slot": "D/ST"
     }
@@ -2177,7 +2177,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 90.3,
-   "owned_change": 0.01,
+   "owned_change": 0.0,
    "outlook": "Davante Adams (hamstring) is expected to remain sidelined for the Rams' Week 12 clash against Green Bay. That may be due in part to the game taking part on Wednesday, but even with an extended break afterward, the star wideout is currently thought to have just an \"outside chance\" to suit up in Week 13 against Kansas City. Los Angeles will turn to a hodgepodge of wideouts, including Konata Mumpfield, CJ Daniels, Tutu Atwell and Xavier Smith, for wideout production in the absence of Adams and Puka Nacua (knee/toe)."
   },
   {
@@ -2237,7 +2237,7 @@
    "proj": 9.0,
    "last_week": null,
    "owned_pct": 73.5,
-   "owned_change": -0.7,
+   "owned_change": -0.71,
    "outlook": "Jalen Coker (concussion) is expected to remain one of Carolina's top weapons if active for the Week 12 matchup against the Buccaneers. Coker entered concussion protocol following a four-catch, 47 yard performance in a win over the Ravens in Week 11, putting his availability for Monday night's contest in jeopardy. He's been relatively underwhelming over his last five games, catching 11 of 25 targets for 121 yards and one touchdown. If active, Coker will likely struggle against an impressive Tampa Bay secondary that's given up just 7.6 yards per target to opposing wideouts this season."
   },
   {
@@ -2285,7 +2285,7 @@
    "proj": 13.6,
    "last_week": null,
    "owned_pct": 59.8,
-   "owned_change": -0.41,
+   "owned_change": -0.4,
    "outlook": "Tyler Shough is expected to continue leading the Saints' offense into the Week 12 matchup against the Bengals. Shough has been held in check over the last two weeks, averaging 204.5 passing yards, one touchdown and one interception per game during that stretch. Despite this, Shough ranks second in the NFL in pass attempts per game (38.5), suggesting more fantasy value is imminent as the season progresses. Additionally, he's in for a favorable Week 12 matchup against a Bengals defense that's allowed 20.9 fantasy points per game through nine contests this season."
   },
   {
@@ -2297,7 +2297,7 @@
    "proj": 9.2,
    "last_week": null,
    "owned_pct": 59.1,
-   "owned_change": -0.35,
+   "owned_change": -0.36,
    "outlook": "Kenny Gainwell is expected to operate as Tampa Bay's No. 2 running back during the Week 12 matchup against the Panthers. Despite playing behind Bucky Irving, Gainwell has emerged as one of the top playmakers on this Buccaneers offense. Over the team's last four contests, Gainwell has averaged 90.8 scrimmage yards per game but hasn't found the end zone. He could be a valuable fantasy asset in Week 12, as Tampa Bay is set to face a Carolina defense that's allowed the most fantasy points per game to opposing running backs (28.6) in the NFL this year."
   },
   {
@@ -2309,7 +2309,7 @@
    "proj": 6.8,
    "last_week": null,
    "owned_pct": 57.0,
-   "owned_change": -0.62,
+   "owned_change": -0.6,
    "outlook": "In Week 12, Mark Andrews and the Ravens are back on the road to battle the Texans. He brought in two of three targets for 14 yards during Baltimore's loss in Week 11. Andrews' follow-up to his season-best performance in Week 10 was disappointing, especially when considering Jacoby Brissett attempted 37 passes and the Ravens scored 33 points. Next up for Andrews is a Houston defense allowing 10.0 fantasy points per game to TEs, the second-lowest mark in the league."
   },
   {
@@ -2333,7 +2333,7 @@
    "proj": 10.2,
    "last_week": null,
    "owned_pct": 53.7,
-   "owned_change": -0.3,
+   "owned_change": -0.29,
    "outlook": "Tank Dell has just six catches for 48 yards in two games since his 105-yard outburst in Week 9, which included a 63-yard touchdown catch. A Week 12 home game against the Ravens offers Dell a chance to showcase his ability to generate big plays, as Baltimore's struggling defense has allowed at least 33 points to four of its last five opponents. Dell has a high enough ceiling to warrant flex consideration in most formats, though his floor remains shaky as he competes for targets in a deep Texans WR room that also includes Nico Collins, Xavier Hutchinson, Kayshon Boutte (hip), and Marvin Harrison (hamstring)."
   },
   {
@@ -2345,7 +2345,7 @@
    "proj": 1.7,
    "last_week": null,
    "owned_pct": 53.5,
-   "owned_change": -1.43,
+   "owned_change": -1.4,
    "outlook": "Rachaad White dressed last game for the Commanders, but did not record a carry. Perhaps his heel issue was more concerning than initially thought, as Jacory Croskey-Merritt had 13 carries against the Bengals, while Austin Ekeler registered seven. Croskey-Merritt's return from injury likely relegates White to backup duty in Week 12 versus Arizona anyway, though the matchup is extremely favorable. The Cardinals are allowing 128.8 rushing yards per clash, which is 27th in the NFL."
   },
   {
@@ -2369,7 +2369,7 @@
    "proj": 19.0,
    "last_week": null,
    "owned_pct": 51.7,
-   "owned_change": 3.23,
+   "owned_change": 3.16,
    "outlook": "Deshaun Watson and the Browns host the Raiders in a Week 12 showdown on Sunday Night Football. During Cleveland's Week 10 victory, he threw for 312 yards (25-of-40) with zero TDs and one INT, and had eight carries for 49 yards and a TD. Watson spread the ball around to nine different receivers to help lead a comeback win, but he's now failed to record a TD pass in four straight outings. That streak could come to an end as Las Vegas allows 23.8 fantasy points per game (29th) to QBs and has given up the second-most passing TDs (23) this season."
   },
   {
@@ -2381,7 +2381,7 @@
    "proj": 7.3,
    "last_week": null,
    "owned_pct": 51.7,
-   "owned_change": -0.47,
+   "owned_change": -0.46,
    "outlook": "Jason Myers is in the midst of a quiet campaign heading into Seattle's matchup versus the 49ers in Week 12. After making a career-high 41 field goals over 17 regular-season games last year, the veteran kicker is well off the pace for reaching that mark in 2026, as he's made a modest 16 FGs (on 19 attempts) through 10 contests. Myers has at least continued to be accurate, and he's converted all three of his attempts from 50-plus yards. San Francisco has allowed 24 field-goal attempts this season, tied for eighth-most in the league, so Myers could be a bit busier Sunday."
   },
   {
@@ -2393,7 +2393,7 @@
    "proj": 8.3,
    "last_week": null,
    "owned_pct": 49.8,
-   "owned_change": -0.89,
+   "owned_change": -0.88,
    "outlook": "Tyler Allgeier may be losing his grasp on the Cardinals' starting RB role ahead of a Week 12 matchup versus the Commanders. Allgeier couldn't get much going this past Sunday in a loss to Kansas City, managing just 23 yards on seven carries. Meanwhile, Bam Knight gained 45 yards on eight touches, and it's possible that Jeremiyah Love (ankle) will return to action soon. Washington has been pretty solid against the run this season, yielding just 3.67 yards per carry to running backs, the eighth-best mark in the league."
   },
   {
@@ -2417,7 +2417,7 @@
    "proj": 2.9,
    "last_week": null,
    "owned_pct": 47.7,
-   "owned_change": -0.66,
+   "owned_change": -0.65,
    "outlook": ""
   },
   {
@@ -2452,7 +2452,7 @@
    "injury": "ACTIVE",
    "proj": 7.4,
    "last_week": null,
-   "owned_pct": 44.9,
+   "owned_pct": 44.8,
    "owned_change": 0.0,
    "outlook": "Pat Freiermuth and the Steelers battle the Broncos at home on Black Friday in Week 12. He caught all five targets for 39 yards and rushed once for one yard during Pittsburgh's Week 11 loss. Freiermuth has recently been more involved on offense than fellow tight end Darnell Washington as Washington finished with a 3-22-0 line on three targets. Freiermuth remains a TD-or-bust fantasy option and he'll face a Denver defense that's allowed the third-most receiving yards (702) and eight TDs (T-27th) to opposing TEs in 2026."
   },
@@ -2465,7 +2465,7 @@
    "proj": 10.9,
    "last_week": null,
    "owned_pct": 44.0,
-   "owned_change": -0.37,
+   "owned_change": -0.36,
    "outlook": "Adonai Mitchell remains an inconsistent, high-upside option in the Jets' low-volume passing game ahead of a Week 12 matchup with the Dolphins. Mitchell has three or fewer catches in four of five games since returning from a four-game injury absence, and the Jets have now failed to complete 20 passes for three straight games. Miami's secondary is vertically vulnerable, allowing 9.2 yards per target. The Dolphins are vulnerable to the run, and the Jets prefer to grind it out, so Mitchell will be a boom-or-bust option, likely excluding him from fantasy lineups."
   },
   {
@@ -2477,7 +2477,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 43.0,
-   "owned_change": -0.49,
+   "owned_change": -0.47,
    "outlook": ""
   },
   {
@@ -2489,7 +2489,7 @@
    "proj": 11.7,
    "last_week": null,
    "owned_pct": 42.7,
-   "owned_change": 5.86,
+   "owned_change": 5.68,
    "outlook": "Brian Thomas has just 84 receiving yards in his last eight games. He has scored three times over that span, giving Thomas an inkling of deep-league fantasy appeal in Jacksonville's Week 12 home matchup against a Titans defense that has allowed the most production in the league to wide receivers. Thomas tied his season high with three catches in the Jaguars' Week 10 win at Tennessee, though he posted just 29 receiving yards. Parker Washington and Jakobi Meyers are far more likely to capitalize on this favorable matchup."
   },
   {
@@ -2513,7 +2513,7 @@
    "proj": 6.1,
    "last_week": null,
    "owned_pct": 42.0,
-   "owned_change": 0.03,
+   "owned_change": 0.02,
    "outlook": ""
   },
   {
@@ -2561,7 +2561,7 @@
    "proj": 9.6,
    "last_week": null,
    "owned_pct": 38.0,
-   "owned_change": 1.98,
+   "owned_change": 1.96,
    "outlook": "Mike Gesicki and the Bengals look to extend their three-game win streak at home versus the Saints in Week 12. He caught five of six targets for a team-high 77 yards during Cincinnati's Week 11 loss. Gesicki finished third on the team in targets and matched Ja'Marr Chase and Chase Brown for the team lead in receptions. The outing was impressive considering Joe Burrow attempted 40 passes and threw for 300 yards, with Ja'Marr Chase (5-31-0) and Tee Higgins (2-43-1) combining for only 74 of them. Gesicki will attempt to punish a New Orleans defense allowing the seventh-most fantasy points per game (15.7) to TEs."
   },
   {
@@ -2573,7 +2573,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 37.6,
-   "owned_change": -0.37,
+   "owned_change": -0.36,
    "outlook": ""
   },
   {
@@ -2621,7 +2621,7 @@
    "proj": 9.5,
    "last_week": null,
    "owned_pct": 35.8,
-   "owned_change": -0.73,
+   "owned_change": -0.71,
    "outlook": "Xavier Hutchinson has topped 30 yards just once in Houston's last five games. He had a three-game touchdown streak to buoy his stat line during that stretch, but the scoring binge was likely fool's gold for a fourth-year player who had just three career TDs prior to that streak, which was snapped in the Week 11 win over Indianapolis. Starting a new scoring streak won't be easy in Week 12 against a Ravens defense that has held WRs to just seven touchdowns. While the Ravens are giving up 162 yards per game to the position, Hutchinson is competing for targets with Nico Collins and Tank Dell, as well as possibly Kayshon Boutte (hip) and Marvin Harrison (hamstring). Considering that Hutchinson's 6.3 yards per target are second-fewest among that group, ahead of only Harrison, it's tough to trust Hutchinson as anything more than a deep-league flex-spot flier."
   },
   {
@@ -2633,7 +2633,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 35.8,
-   "owned_change": -0.41,
+   "owned_change": -0.4,
    "outlook": ""
   },
   {
@@ -2645,7 +2645,7 @@
    "proj": 16.5,
    "last_week": null,
    "owned_pct": 35.6,
-   "owned_change": 1.78,
+   "owned_change": 1.68,
    "outlook": "J.J. McCarthy tossed a touchdown pass for the second-straight game for the Giants.  However, it was only the third touchdown pass in five outings for McCarthy. He has rushed for at least 22 yards in four of those five contests, though has yet to find the end zone with his legs. In Week 12, the Giants will face a Colts defense that has struggled mightily in 2026. Indianapolis currently ranks in the bottom five in the NFL in terms of rushing yards allowed, passing touchdowns surrendered and overall points yielded this season."
   },
   {
@@ -2657,7 +2657,7 @@
    "proj": 15.1,
    "last_week": null,
    "owned_pct": 35.6,
-   "owned_change": 1.0,
+   "owned_change": 0.96,
    "outlook": "Fernando Mendoza is beginning to show why he was the first overall pick in the 2026 NFL Draft. In the Raiders' Week 11 loss to the Broncos, the rookie quarterback threw his first three career touchdown passes, and he did it without Brock Bowers in the lineup. Instead, Jack Bech emerged as his top target, while Mendoza's other two scores went to depth tight end Ian Thomas and running back Ashton Jeanty. Mendoza will look to secure his first win as a starter in Week 12 against a Browns defense that ranks seventh in fantasy points per game allowed to QBs."
   },
   {
@@ -2669,7 +2669,7 @@
    "proj": 6.3,
    "last_week": null,
    "owned_pct": 35.1,
-   "owned_change": -0.57,
+   "owned_change": -0.56,
    "outlook": "Kaelon Black will face another tough run defense when the 49ers host the Seahawks in Week 12. Black couldn't do much against the Vikings' vaunted defense this past Sunday, gaining just eight yards on six carries while adding seven yards on his lone reception. He also saw a three-game streak of double-digit touches snapped, but the rookie maintained a steady 30% offensive snap share. Black and the 49ers' running game as a whole should be challenged by a Seahawks defense that ranks seventh in the NFL with 15.1 fantasy points per game allowed to running backs."
   },
   {
@@ -2705,7 +2705,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 34.6,
-   "owned_change": -1.07,
+   "owned_change": -1.04,
    "outlook": "Omar Cooper's role in the Jets' offense remains inconsistent ahead of a Week 12 matchup with the Dolphins, and his availability remains in question due to ankle and hip woes. Over his last five healthy games, Cooper has no catches in two of them and a combined 19 in the other three outings. He compiled 115 receiving yards and a touchdown against Miami earlier in the year, and their secondary is allowing 9.2 yards per target to receivers, the fifth-highest mark in the league. Cooper is a high-ceiling speculative play if he suits up."
   },
   {
@@ -2717,7 +2717,7 @@
    "proj": 9.4,
    "last_week": null,
    "owned_pct": 34.6,
-   "owned_change": -0.3,
+   "owned_change": -0.29,
    "outlook": "Justice Hill and the Ravens are on the road for a Week 12 meeting with the Texans. He had six carries for 69 yards and a touchdown and caught four of five targets for 27 yards during Baltimore's Week 11 loss. Hill lost a fumble but was otherwise very productive with his 10 total touches, as he's now recorded two TDs in his last three games. He'll aim to keep contributing against a Houston defense allowing 21.4 fantasy points per game (14th) to RBs."
   },
   {
@@ -2741,7 +2741,7 @@
    "proj": 6.3,
    "last_week": null,
    "owned_pct": 32.6,
-   "owned_change": -0.33,
+   "owned_change": -0.32,
    "outlook": ""
   },
   {
@@ -2753,7 +2753,7 @@
    "proj": 5.8,
    "last_week": null,
    "owned_pct": 32.5,
-   "owned_change": 0.23,
+   "owned_change": 0.22,
    "outlook": ""
   },
   {
@@ -2765,7 +2765,7 @@
    "proj": 10.2,
    "last_week": null,
    "owned_pct": 32.2,
-   "owned_change": 0.46,
+   "owned_change": 0.45,
    "outlook": "JJason Sanders continues to get multiple scoring opportunities for the Jets ahead of a Week 12 matchup with the Dolphins. For the fourth consecutive week and fifth time in six games, Sanders made at least two field goals, giving him 19 in that stretch to go with nine extra points. The outlier was a Week 7 matchup with Miami, as the Jets played from behind and chose not to kick. With Kyle McCord under center for Miami in Week 12, that's not a likely script, suggesting Sanders can again be busy against a defense allowing the fifth-most fantasy points per game to kickers."
   },
   {
@@ -2789,7 +2789,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 30.7,
-   "owned_change": -0.71,
+   "owned_change": -0.7,
    "outlook": "Juwan Johnson (hamstring) is expected to remain the Saints' top tight end if active for the Week 12 matchup against the Bengals. Johnson sustained a hamstring injury during the Week 11 loss to the Bears, and the extent of the issue remains TBD. Johnson struggled to find fantasy value before sustaining this injury, catching just five of 10 targets for 69 yards and one touchdown from Weeks 7 through 10 (three games). If active, Johnson could find fantasy value but is likely still too inconsistent to start, even with a favorable matchup against a Bengals defense that's given up 15.2 fantasy points per game to opposing tight ends this season."
   },
   {
@@ -2813,7 +2813,7 @@
    "proj": 8.5,
    "last_week": null,
    "owned_pct": 29.7,
-   "owned_change": -0.27,
+   "owned_change": -0.26,
    "outlook": "Malik Washington brings steady but middling production for the Dolphins into a Week 12 matchup with the Jets. For the fourth time in five games since Miami's Week 6 bye, Washington caught three passes in Week 11, finishing with just 30 yards. With Caleb Douglas emerging as Miami's top option, their low-success passing game hasn't proven capable of sustaining multiple receivers. The Jets are allowing 7.6 yard per target, ranking towards the bottom portion of the middle-tier, not suggesting Washington can break out on limited opportunities."
   },
   {
@@ -2849,7 +2849,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 28.8,
-   "owned_change": -0.2,
+   "owned_change": -0.19,
    "outlook": ""
   },
   {
@@ -2885,7 +2885,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 25.9,
-   "owned_change": -0.07,
+   "owned_change": -0.06,
    "outlook": ""
   },
   {
@@ -2909,7 +2909,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 24.3,
-   "owned_change": -0.4,
+   "owned_change": -0.39,
    "outlook": "Kyler Murray will look to get healthy in Week 12 as the Vikings play the Falcons. Murray hasn't seen the field since a Week 8 loss to Detroit, and the Vikings' trade for Kirk Cousins has essentially erased his value at this point in the season. If healthy, he'll aim to take away Minnesota's current backup role from veteran Carson Wentz."
   },
   {
@@ -2969,7 +2969,7 @@
    "proj": 15.5,
    "last_week": null,
    "owned_pct": 20.5,
-   "owned_change": 0.97,
+   "owned_change": 0.95,
    "outlook": "Geno Smith brings low-volume but surging efficiency into the Jets' Week 12 matchup with the Dolphins. While he hasn't topped 176 passing yards in three straight games and has failed to complete more than 18 attempts, Smith is coming off his third three-touchdown pass outing in Week 11. With the Jets preferring a run-first approach paired with an unhealthy receiving corps, Smith is not a fantasy option against a mid-tier secondary that's allowing 7.7 yards per attempt."
   },
   {
@@ -3017,7 +3017,7 @@
    "proj": 11.6,
    "last_week": null,
    "owned_pct": 18.0,
-   "owned_change": 7.76,
+   "owned_change": 7.5,
    "outlook": "Josh Cameron has posted the two highest yardage totals of his young career in Jacksonville's last two games, catching six of 10 targets for 111 yards and a touchdown over that span. The rookie sixth-round pick is well positioned to build on his recent success in Week 12, when the Jaguars host a Titans defense that's allowing receivers to pile up 16 catches for 210 yards per game, both of which are league-high averages. Cameron seems to have supplanted Brian Thomas as Jacksonville's No. 3 WR behind Parker Washington and Jakobi Meyers."
   },
   {
@@ -3029,7 +3029,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 17.7,
-   "owned_change": -0.13,
+   "owned_change": -0.12,
    "outlook": ""
   },
   {
@@ -3113,7 +3113,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 16.1,
-   "owned_change": -0.12,
+   "owned_change": -0.11,
    "outlook": ""
   },
   {
@@ -3137,7 +3137,7 @@
    "proj": 7.2,
    "last_week": null,
    "owned_pct": 15.7,
-   "owned_change": -0.27,
+   "owned_change": -0.26,
    "outlook": "Chad Ryland has lacked opportunities of late as the Cardinals' Week 12 matchup versus Washington approaches. Ryland hasn't had more than two field-goal tries in four straight games, and he's been limited to just one extra-point attempt in his past three contests. That's because Arizona's offense is sputtering, having scored just 16 points over its past three games. Ryland will look for more opportunities against the Commanders, who have shown some improvements on defense this year but still rank 20th in the NFL with 24.8 points allowed per contest."
   },
   {
@@ -3173,7 +3173,7 @@
    "proj": 6.3,
    "last_week": null,
    "owned_pct": 15.1,
-   "owned_change": -0.47,
+   "owned_change": -0.46,
    "outlook": "Corey Kiner brings double-digit touch potential into the Patriots' Week 12 game against the Chargers, as New England will likely run often with Tommy DeVito playing quarterback. The Chargers are allowing a modest 4.1 yards per carry but 10 touchdowns to running backs in 10 games, and six have topped 50 yards over the last five games. Kiner's lack of involvement in the passing game, paired with facing many eight-man fronts, tempers optimism, but opportunity should be available."
   },
   {
@@ -3197,7 +3197,7 @@
    "proj": 4.8,
    "last_week": null,
    "owned_pct": 14.2,
-   "owned_change": -0.56,
+   "owned_change": -0.57,
    "outlook": ""
   },
   {
@@ -3209,7 +3209,19 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 14.1,
-   "owned_change": -0.13,
+   "owned_change": -0.12,
+   "outlook": ""
+  },
+  {
+   "id": 4887558,
+   "name": "Emanuel Wilson",
+   "pos": "RB",
+   "team": "SEA",
+   "injury": "OUT",
+   "proj": 0.0,
+   "last_week": null,
+   "owned_pct": 14.1,
+   "owned_change": -0.31,
    "outlook": ""
   },
   {
@@ -3225,18 +3237,6 @@
    "outlook": "Wil Lutz failed to kick multiple field goals for the first time in over a month during the Broncos' Week 11 win over the Raiders, but he made up for it with a season-high five PATs. The veteran kicker has been perfect over the last five contests, going 9-for-9 on FG attempts and 14-for-14 on extra points, giving him a solid floor but shaky ceiling while supporting an underperforming Denver offense. Lutz will look to keep rolling in Week 12 against a Steelers team that ranks seventh in points per game allowed, but which has allowed a league-high 30 FG attempts through 10 games."
   },
   {
-   "id": 4887558,
-   "name": "Emanuel Wilson",
-   "pos": "RB",
-   "team": "SEA",
-   "injury": "OUT",
-   "proj": 0.0,
-   "last_week": null,
-   "owned_pct": 14.1,
-   "owned_change": -0.32,
-   "outlook": ""
-  },
-  {
    "id": 4569682,
    "name": "Audric Estime",
    "pos": "RB",
@@ -3245,7 +3245,7 @@
    "proj": 5.0,
    "last_week": null,
    "owned_pct": 13.4,
-   "owned_change": -0.53,
+   "owned_change": -0.52,
    "outlook": ""
   },
   {
@@ -3293,7 +3293,7 @@
    "proj": 6.8,
    "last_week": null,
    "owned_pct": 11.2,
-   "owned_change": -0.59,
+   "owned_change": -0.58,
    "outlook": "Elic Ayomanor was surprisingly quiet in Tennessee's 51-30 loss to Dallas in Week 11. Chimere Dike, Calvin Ridley and Carnell Tate each had at least five targets and 58 yards, while Ayomanor settled for 27 yards on three catches in the first game after Wan'Dale Robinson (ankle) was placed on IR. Titans QB Cam Ward has been spreading the ball around, and Ayomanor had his moment in Week 10 with 79 yards on 10 targets against the Jaguars, but the second-year wideout hasn't exceeded three catches in any other game this season. Expectations should be tempered in the Week 12 road rematch against a Jacksonville defense that ranks among the league's best units overall but in the middle of the pack against the pass. Ayomanor isn't an appealing flex option outside of deeper formats."
   },
   {
@@ -3305,7 +3305,7 @@
    "proj": 10.0,
    "last_week": null,
    "owned_pct": 10.9,
-   "owned_change": 0.99,
+   "owned_change": 0.96,
    "outlook": "Kimani Vidal has remained a steady part of the Chargers' game plan in recent weeks. The third-year running back has handled at least eight touches in five of the last six games, managing 167 rushing yards and a touchdown over that stretch on 4.3 yards per carry while adding an 11-63-0 line on 15 targets. While Omarion Hampton has reasserted himself as the top back, a knee injury to Keaton Mitchell could reduce Vidal's competition for backup snaps. Vidal will try to take advantage of what volume he gets in Week 12 against a Patriots defense that's tied for 17th in fantasy points per game allowed to RBs."
   },
   {
@@ -3317,7 +3317,7 @@
    "proj": 7.5,
    "last_week": null,
    "owned_pct": 10.6,
-   "owned_change": 0.9,
+   "owned_change": 0.89,
    "outlook": "AJ Barner heads into Seattle's Week 12 matchup versus San Francisco amidst a stretch of consistent but quiet production. Barner has caught between two and four passes in each of his past six contests while averaging 21.2 receiving yards per game during that span. The third-year tight end actually has more rushing touchdowns (two) than receiving TDs (one) this season, as he's sometimes been deployed as a ball carrier in short-yardage situations. Barner posted a 3-20-0 receiving line on five targets against San Francisco in Week 5 during the teams' first meeting of the campaign. ."
   },
   {
@@ -3341,7 +3341,7 @@
    "proj": 9.6,
    "last_week": null,
    "owned_pct": 10.1,
-   "owned_change": -0.16,
+   "owned_change": -0.17,
    "outlook": "Andre Szmyt and the Browns hope to remain undefeated at home when they host the Raiders on Sunday Night Football in Week 12. He went 2-for-3 on field goal attempts and made all three PATs during Cleveland's Week 10 win. Szmyt's miss came from 54 yards, marking his first misfire on four attempts from that range this season. The Browns have scored at least 22 points in three of their last four outings, and they'll try to do so again versus a Las Vegas defense that is allowing 29.7 points per game, the most in the league."
   },
   {
@@ -3365,7 +3365,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 9.6,
-   "owned_change": -0.44,
+   "owned_change": -0.43,
    "outlook": "Seth McGowan injured his hamstring in the Colts' Week 11 loss to Houston and is expected to sit out Week 12 against the Giants. The rookie had been earning a larger share of carries in a change-of-pace role behind Jonathan Taylor. DJ Giddens moves up to the second spot on Indianapolis' RB depth chart, but he may not get as many opportunities as McGowan did."
   },
   {
@@ -3389,7 +3389,7 @@
    "proj": 7.8,
    "last_week": null,
    "owned_pct": 8.6,
-   "owned_change": -0.03,
+   "owned_change": -0.02,
    "outlook": "Jack Bech continues to show intriguing chemistry with rookie quarterback Fernando Mendoza. In two games since Mendoza replaced Kirk Cousins under center, Bech has turned 16 targets into a 10-98-1 line with most of that production coming in a Week 11 loss to the Broncos. The second-year wide receiver missed four games earlier this year with a forearm injury but he appears to be fully recovered and ready to flash the upside that made him a third-round pick in 2025. Bech will face a Browns secondary in Week 12 that ranks 14th in fantasy points per game allowed to WRs."
   },
   {
@@ -3437,7 +3437,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 8.0,
-   "owned_change": -0.21,
+   "owned_change": -0.22,
    "outlook": ""
   },
   {
@@ -3449,7 +3449,7 @@
    "proj": 10.2,
    "last_week": null,
    "owned_pct": 8.0,
-   "owned_change": 0.83,
+   "owned_change": 0.82,
    "outlook": "Drew Stevens had a banner day for Washington in the stunning 22-20 win over the Bengals.  Stevens connected on five field goals, including the game-winner. It was the third time in four games that Stevens connected on multiple field goals. The rookie has made 22 of 25 three-pointers in all this season. With the Washington offense looking better behind a healthy Jayden Daniels, Stevens could be primed for another outstanding output in Week 12 versus the Cardinals. Arizona is allowing 29.4 points per tilt, which is 31st in the league."
   },
   {
@@ -3521,7 +3521,7 @@
    "proj": 8.1,
    "last_week": null,
    "owned_pct": 7.3,
-   "owned_change": 0.43,
+   "owned_change": 0.46,
    "outlook": "Jerry Jeudy and the Browns host the Raiders for a Week 12 clash on Sunday Night Football. He caught two of four targets for 74 yards during Cleveland's 27-24 win in Week 10. Jeudy did most of his damage on a 65-yard reception, helping him finish second on the team in yardage behind Harold Fannin Jr. (91). Despite the big day, Jeudy has two or fewer catches in three straight games and should remain on waiver wires."
   },
   {
@@ -3529,7 +3529,7 @@
    "name": "Treylon Burks",
    "pos": "WR",
    "team": "WSH",
-   "injury": "QUESTIONABLE",
+   "injury": "ACTIVE",
    "proj": 7.5,
    "last_week": null,
    "owned_pct": 7.1,
@@ -3569,7 +3569,7 @@
    "proj": 14.1,
    "last_week": null,
    "owned_pct": 7.0,
-   "owned_change": 1.97,
+   "owned_change": 1.91,
    "outlook": ""
   },
   {
@@ -3617,7 +3617,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 6.7,
-   "owned_change": -0.34,
+   "owned_change": -0.33,
    "outlook": "Drew Lock will likely return to being Seattle's backup quarterback in Week 12 versus San Francisco. Lock started each of the Seahawks past two games before the team's Week 11 bye and led his team to a pair of wins, compiling 415 passing yards with three touchdowns and no interceptions. However, Sam Darnold (quad/ribs)  is expected to return to action in Week 12 following an injury layoff, and he'll presumably reclaim his starting role from Lock. The 49ers have been middle-of-the-pack in most categories against the pass this season, but Lock probably isn't going to get a chance to test their defense barring a Darnold setback."
   },
   {
@@ -3653,7 +3653,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 5.7,
-   "owned_change": -0.36,
+   "owned_change": -0.35,
    "outlook": ""
   },
   {
@@ -3665,7 +3665,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 5.7,
-   "owned_change": -0.09,
+   "owned_change": -0.08,
    "outlook": ""
   },
   {
@@ -3689,7 +3689,7 @@
    "proj": 5.0,
    "last_week": null,
    "owned_pct": 5.5,
-   "owned_change": -0.13,
+   "owned_change": -0.12,
    "outlook": "Ja'Kobi Lane and the Ravens are in Houston for an AFC clash in Week 12. Despite playing 49% of the offensive snaps during Baltimore's Week 11 defeat, Lane was not targeted in the passing game. One week after earning a career-high 11 targets in Jacoby Brissett's team debut, the rookie receiver was unable to establish further chemistry with his new QB. Lane could take advantage of a Texans defense allowing 35.7 fantasy points per game (27th) to WRs, but he's best left on fantasy benches for now."
   },
   {
@@ -3725,7 +3725,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 5.0,
-   "owned_change": -0.13,
+   "owned_change": -0.14,
    "outlook": ""
   },
   {
@@ -3821,7 +3821,7 @@
    "proj": 13.2,
    "last_week": null,
    "owned_pct": 4.3,
-   "owned_change": 0.38,
+   "owned_change": 0.35,
    "outlook": "Anthony Richardson is taking over as the Colts' starting QB, beginning with the team's Week 12 home game against the Giants, after Indianapolis released former starter Daniel Jones. Richardson is worth rostering in almost all formats given his immense rushing upside. The 2023 fourth overall pick out of Florida has 635 rushing yards and 10 touchdowns on the ground in 15 NFL starts, but he has averaged just 159 passing yards with an 11:13 TD:INT ratio in those games. Richardson has plenty of arm strength but lacks accuracy, with a career completion rate of 50.6%. Don't expect him to move the ball through the air effectively while throwing to arguably the weakest WR room in the NFL against a Giants defense that allows the fifth-fewest passing yards per game. Whether Richardson can do enough with his legs to be worth starting is a different question, but it may be best to take a wait-and-see approach."
   },
   {
@@ -3833,7 +3833,7 @@
    "proj": 6.1,
    "last_week": null,
    "owned_pct": 4.2,
-   "owned_change": -0.12,
+   "owned_change": -0.11,
    "outlook": "Mason Taylor's involvement in the Jets' low-volume passing game remains limited ahead of a Week 12 clash with the Dolphins. He has been held to 25 yards or fewer in seven of nine games this season, drawing just 31 targets on the year. He provided a spike week of five catches, 62 yards, and two touchdowns against Miami in Week 7, but his usage and form don't portend a repeat against a defense that's allowing 8.0 yards per target to tight ends but only four additional touchdowns outside of Taylor's prior effort."
   },
   {
@@ -3844,8 +3844,8 @@
    "injury": "ACTIVE",
    "proj": 7.3,
    "last_week": null,
-   "owned_pct": 4.1,
-   "owned_change": 0.27,
+   "owned_pct": 4.2,
+   "owned_change": 0.31,
    "outlook": "Cade Otton is expected to remain Tampa Bay's top tight end during the Week 12 matchup against the Panthers. Otton was underwhelming during the Week 11 loss to the Lions, catching just one of three targets for eight yards. He's tallied one-or-fewer receptions in four of the Buccaneers' last five games, making him almost impossible to trust for fantasy purposes going forward. Additionally, Otton is in for a tough Week 12 matchup against a Panthers defense that's allowed just 12.1 fantasy points per game to opposing tight ends this season."
   },
   {
