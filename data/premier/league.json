@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-02T13:25:47+00:00",
+ "fetched_at": "2026-12-02T21:49:09+00:00",
  "key": "premier",
  "label": "Premier League",
  "platform": "espn",
@@ -20,8 +20,8 @@
  "opponent_id": 7,
  "projection": {
   "me": 128.9,
-  "opponent": 112.2,
-  "my_win_prob": 0.58
+  "opponent": 120.2,
+  "my_win_prob": 0.54
  },
  "teams": [
   {
@@ -45,7 +45,7 @@
      "proj": 21.2,
      "last_week": 2.5,
      "owned_pct": 99.9,
-     "owned_change": 0.27,
+     "owned_change": 0.28,
      "outlook": "",
      "slot": "WR"
     },
@@ -58,7 +58,7 @@
      "proj": 0.0,
      "last_week": 9.6,
      "owned_pct": 99.0,
-     "owned_change": -0.13,
+     "owned_change": -0.15,
      "outlook": "",
      "slot": "BN"
     },
@@ -70,8 +70,8 @@
      "injury": "OUT",
      "proj": 0.0,
      "last_week": -0.5,
-     "owned_pct": 93.2,
-     "owned_change": -3.14,
+     "owned_pct": 92.2,
+     "owned_change": -3.83,
      "outlook": "",
      "slot": "IR"
     },
@@ -84,7 +84,7 @@
      "proj": 13.3,
      "last_week": 3.5,
      "owned_pct": 93.8,
-     "owned_change": -0.11,
+     "owned_change": -0.07,
      "outlook": "",
      "slot": "WR"
     },
@@ -96,8 +96,8 @@
      "injury": "ACTIVE",
      "proj": 7.8,
      "last_week": 6.4,
-     "owned_pct": 65.7,
-     "owned_change": -0.99,
+     "owned_pct": 65.3,
+     "owned_change": -1.29,
      "outlook": "",
      "slot": "BN"
     },
@@ -109,8 +109,8 @@
      "injury": "ACTIVE",
      "proj": 11.0,
      "last_week": 14.0,
-     "owned_pct": 82.5,
-     "owned_change": 0.64,
+     "owned_pct": 82.8,
+     "owned_change": 0.96,
      "outlook": "",
      "slot": "RB"
     },
@@ -122,8 +122,8 @@
      "injury": "ACTIVE",
      "proj": 0.0,
      "last_week": 2.9,
-     "owned_pct": 14.3,
-     "owned_change": -0.36,
+     "owned_pct": 14.2,
+     "owned_change": -0.49,
      "outlook": "",
      "slot": "BN"
     },
@@ -135,8 +135,8 @@
      "injury": "ACTIVE",
      "proj": 18.3,
      "last_week": 16.4,
-     "owned_pct": 96.1,
-     "owned_change": -0.15,
+     "owned_pct": 96.0,
+     "owned_change": -0.16,
      "outlook": "",
      "slot": "BN"
     },
@@ -148,8 +148,8 @@
      "injury": "ACTIVE",
      "proj": 0.0,
      "last_week": 8.4,
-     "owned_pct": 63.4,
-     "owned_change": -1.7,
+     "owned_pct": 62.7,
+     "owned_change": -2.16,
      "outlook": "",
      "slot": "BN"
     },
@@ -161,8 +161,8 @@
      "injury": "ACTIVE",
      "proj": 18.7,
      "last_week": 15.8,
-     "owned_pct": 89.7,
-     "owned_change": 1.15,
+     "owned_pct": 90.1,
+     "owned_change": 1.63,
      "outlook": "",
      "slot": "QB"
     },
@@ -174,8 +174,8 @@
      "injury": "QUESTIONABLE",
      "proj": 13.6,
      "last_week": 0.0,
-     "owned_pct": 90.6,
-     "owned_change": 0.9,
+     "owned_pct": 90.9,
+     "owned_change": 1.17,
      "outlook": "",
      "slot": "RB"
     },
@@ -187,8 +187,8 @@
      "injury": "ACTIVE",
      "proj": 3.5,
      "last_week": -4.0,
-     "owned_pct": 51.8,
-     "owned_change": -3.25,
+     "owned_pct": 50.5,
+     "owned_change": -4.29,
      "outlook": "",
      "slot": "BN"
     },
@@ -200,8 +200,8 @@
      "injury": "ACTIVE",
      "proj": 11.0,
      "last_week": 11.0,
-     "owned_pct": 88.2,
-     "owned_change": 1.73,
+     "owned_pct": 88.9,
+     "owned_change": 2.4,
      "outlook": "",
      "slot": "K"
     },
@@ -213,8 +213,8 @@
      "injury": "ACTIVE",
      "proj": 6.9,
      "last_week": 19.6,
-     "owned_pct": 91.3,
-     "owned_change": -1.29,
+     "owned_pct": 90.5,
+     "owned_change": -1.92,
      "outlook": "",
      "slot": "BN"
     },
@@ -223,11 +223,11 @@
      "name": "KC Concepcion",
      "pos": "WR",
      "team": "CLE",
-     "injury": "ACTIVE",
+     "injury": "QUESTIONABLE",
      "proj": 10.1,
      "last_week": 11.3,
      "owned_pct": 72.1,
-     "owned_change": -0.07,
+     "owned_change": -0.03,
      "outlook": "",
      "slot": "FLEX"
     },
@@ -239,8 +239,8 @@
      "injury": "ACTIVE",
      "proj": 6.5,
      "last_week": 8.1,
-     "owned_pct": 5.7,
-     "owned_change": 5.6,
+     "owned_pct": 7.5,
+     "owned_change": 7.38,
      "outlook": "",
      "slot": "TE"
     },
@@ -252,8 +252,8 @@
      "injury": "ACTIVE",
      "proj": 7.1,
      "last_week": 7.0,
-     "owned_pct": 41.3,
-     "owned_change": 4.63,
+     "owned_pct": 43.5,
+     "owned_change": 6.86,
      "outlook": "",
      "slot": "D/ST"
     }
@@ -279,8 +279,8 @@
      "injury": "INJURY_RESERVE",
      "proj": 0.0,
      "last_week": 0.0,
-     "owned_pct": 74.2,
-     "owned_change": -3.08,
+     "owned_pct": 72.8,
+     "owned_change": -3.28,
      "outlook": "",
      "slot": "IR"
     },
@@ -293,7 +293,7 @@
      "proj": 0.0,
      "last_week": 0.0,
      "owned_pct": 99.7,
-     "owned_change": 0.09,
+     "owned_change": 0.11,
      "outlook": "",
      "slot": "BN"
     },
@@ -302,11 +302,11 @@
      "name": "Malik Nabers",
      "pos": "WR",
      "team": "NYG",
-     "injury": "ACTIVE",
+     "injury": "QUESTIONABLE",
      "proj": 16.1,
      "last_week": 11.7,
      "owned_pct": 99.4,
-     "owned_change": 0.1,
+     "owned_change": 0.12,
      "outlook": "",
      "slot": "WR"
     },
@@ -318,8 +318,8 @@
      "injury": "QUESTIONABLE",
      "proj": 11.3,
      "last_week": 7.3,
-     "owned_pct": 95.0,
-     "owned_change": -0.78,
+     "owned_pct": 94.8,
+     "owned_change": -0.95,
      "outlook": "",
      "slot": "RB"
     },
@@ -328,11 +328,11 @@
      "name": "Carnell Tate",
      "pos": "WR",
      "team": "TEN",
-     "injury": "ACTIVE",
+     "injury": "QUESTIONABLE",
      "proj": 13.3,
      "last_week": 22.1,
-     "owned_pct": 87.0,
-     "owned_change": 1.21,
+     "owned_pct": 87.4,
+     "owned_change": 1.6,
      "outlook": "",
      "slot": "WR"
     },
@@ -341,7 +341,7 @@
      "name": "Caleb Williams",
      "pos": "QB",
      "team": "CHI",
-     "injury": "QUESTIONABLE",
+     "injury": "ACTIVE",
      "proj": 15.5,
      "last_week": 25.3,
      "owned_pct": 90.7,
@@ -357,8 +357,8 @@
      "injury": "ACTIVE",
      "proj": 17.1,
      "last_week": 14.2,
-     "owned_pct": 93.3,
-     "owned_change": 0.45,
+     "owned_pct": 93.5,
+     "owned_change": 0.69,
      "outlook": "",
      "slot": "RB"
     },
@@ -371,7 +371,7 @@
      "proj": 8.6,
      "last_week": 15.9,
      "owned_pct": 74.8,
-     "owned_change": 0.39,
+     "owned_change": 0.45,
      "outlook": "",
      "slot": "BN"
     },
@@ -383,8 +383,8 @@
      "injury": "ACTIVE",
      "proj": 2.4,
      "last_week": 0.0,
-     "owned_pct": 51.1,
-     "owned_change": -2.16,
+     "owned_pct": 50.3,
+     "owned_change": -2.73,
      "outlook": "",
      "slot": "BN"
     },
@@ -396,8 +396,8 @@
      "injury": "INJURY_RESERVE",
      "proj": 0.0,
      "last_week": 0.0,
-     "owned_pct": 36.7,
-     "owned_change": -0.28,
+     "owned_pct": 36.5,
+     "owned_change": -0.33,
      "outlook": "",
      "slot": "BN"
     },
@@ -409,8 +409,8 @@
      "injury": "ACTIVE",
      "proj": 7.6,
      "last_week": 8.0,
-     "owned_pct": 88.4,
-     "owned_change": 4.33,
+     "owned_pct": 89.9,
+     "owned_change": 5.81,
      "outlook": "",
      "slot": "BN"
     },
@@ -423,7 +423,7 @@
      "proj": 13.5,
      "last_week": 18.3,
      "owned_pct": 88.9,
-     "owned_change": -0.11,
+     "owned_change": -0.05,
      "outlook": "",
      "slot": "FLEX"
     },
@@ -435,8 +435,8 @@
      "injury": "ACTIVE",
      "proj": 0.0,
      "last_week": 4.0,
-     "owned_pct": 7.7,
-     "owned_change": -0.55,
+     "owned_pct": 7.4,
+     "owned_change": -0.82,
      "outlook": "",
      "slot": "D/ST"
     },
@@ -448,8 +448,8 @@
      "injury": "ACTIVE",
      "proj": 0.0,
      "last_week": 11.0,
-     "owned_pct": 25.3,
-     "owned_change": -6.77,
+     "owned_pct": 22.8,
+     "owned_change": -8.87,
      "outlook": "",
      "slot": "K"
     },
@@ -461,8 +461,8 @@
      "injury": "ACTIVE",
      "proj": 6.5,
      "last_week": 2.1,
-     "owned_pct": 31.2,
-     "owned_change": -4.41,
+     "owned_pct": 29.6,
+     "owned_change": -5.54,
      "outlook": "",
      "slot": "BN"
     },
@@ -474,8 +474,8 @@
      "injury": "ACTIVE",
      "proj": 8.0,
      "last_week": 11.0,
-     "owned_pct": 6.1,
-     "owned_change": 1.68,
+     "owned_pct": 7.5,
+     "owned_change": 3.1,
      "outlook": "",
      "slot": "BN"
     },
@@ -487,8 +487,8 @@
      "injury": "ACTIVE",
      "proj": 0.0,
      "last_week": 8.0,
-     "owned_pct": 3.9,
-     "owned_change": -0.32,
+     "owned_pct": 3.8,
+     "owned_change": -0.42,
      "outlook": "",
      "slot": "TE"
     }
@@ -527,8 +527,8 @@
      "injury": "ACTIVE",
      "proj": 0.0,
      "last_week": 2.3,
-     "owned_pct": 95.0,
-     "owned_change": -0.54,
+     "owned_pct": 94.8,
+     "owned_change": -0.65,
      "outlook": "",
      "slot": "BN"
     },
@@ -550,11 +550,11 @@
      "name": "Harold Fannin Jr.",
      "pos": "TE",
      "team": "CLE",
-     "injury": "ACTIVE",
+     "injury": "QUESTIONABLE",
      "proj": 10.2,
      "last_week": 10.9,
-     "owned_pct": 92.2,
-     "owned_change": 0.21,
+     "owned_pct": 92.3,
+     "owned_change": 0.27,
      "outlook": "",
      "slot": "TE"
     },
@@ -563,11 +563,11 @@
      "name": "Mike Evans",
      "pos": "WR",
      "team": "SF",
-     "injury": "ACTIVE",
+     "injury": "QUESTIONABLE",
      "proj": 14.5,
      "last_week": 5.9,
-     "owned_pct": 93.2,
-     "owned_change": 0.16,
+     "owned_pct": 93.4,
+     "owned_change": 0.31,
      "outlook": "",
      "slot": "WR"
     },
@@ -580,7 +580,7 @@
      "proj": 17.3,
      "last_week": 25.5,
      "owned_pct": 95.8,
-     "owned_change": 0.14,
+     "owned_change": 0.17,
      "outlook": "",
      "slot": "QB"
     },
@@ -592,8 +592,8 @@
      "injury": "ACTIVE",
      "proj": 9.7,
      "last_week": 17.0,
-     "owned_pct": 88.8,
-     "owned_change": 0.88,
+     "owned_pct": 89.0,
+     "owned_change": 1.16,
      "outlook": "",
      "slot": "K"
     },
@@ -605,21 +605,8 @@
      "injury": "ACTIVE",
      "proj": 6.8,
      "last_week": 0.6,
-     "owned_pct": 34.1,
-     "owned_change": -0.9,
-     "outlook": "",
-     "slot": "BN"
-    },
-    {
-     "id": 4428718,
-     "name": "Tre Tucker",
-     "pos": "WR",
-     "team": "LV",
-     "injury": "ACTIVE",
-     "proj": 0.0,
-     "last_week": 3.4,
-     "owned_pct": 45.4,
-     "owned_change": -2.37,
+     "owned_pct": 33.9,
+     "owned_change": -1.05,
      "outlook": "",
      "slot": "BN"
     },
@@ -632,7 +619,7 @@
      "proj": 14.0,
      "last_week": 19.9,
      "owned_pct": 99.2,
-     "owned_change": 0.07,
+     "owned_change": 0.09,
      "outlook": "",
      "slot": "WR"
     },
@@ -645,22 +632,9 @@
      "proj": 13.9,
      "last_week": 5.6,
      "owned_pct": 95.4,
-     "owned_change": -0.3,
+     "owned_change": -0.33,
      "outlook": "",
      "slot": "RB"
-    },
-    {
-     "id": 4723820,
-     "name": "Omar Cooper Jr.",
-     "pos": "WR",
-     "team": "NYJ",
-     "injury": "OUT",
-     "proj": 0.0,
-     "last_week": 0.0,
-     "owned_pct": 32.0,
-     "owned_change": -2.49,
-     "outlook": "",
-     "slot": "BN"
     },
     {
      "id": 4569618,
@@ -671,7 +645,7 @@
      "proj": 0.0,
      "last_week": 11.4,
      "owned_pct": 97.2,
-     "owned_change": -0.3,
+     "owned_change": -0.38,
      "outlook": "",
      "slot": "BN"
     },
@@ -683,8 +657,8 @@
      "injury": "ACTIVE",
      "proj": 9.5,
      "last_week": 7.9,
-     "owned_pct": 36.9,
-     "owned_change": -1.1,
+     "owned_pct": 36.5,
+     "owned_change": -1.36,
      "outlook": "",
      "slot": "FLEX"
     },
@@ -696,34 +670,60 @@
      "injury": "ACTIVE",
      "proj": 0.0,
      "last_week": 1.9,
-     "owned_pct": 15.2,
-     "owned_change": -1.02,
+     "owned_pct": 14.8,
+     "owned_change": -1.27,
      "outlook": "",
      "slot": "BN"
     },
     {
-     "id": -16024,
-     "name": "Chargers D/ST",
+     "id": -16002,
+     "name": "Bills D/ST",
      "pos": "D/ST",
-     "team": "LAC",
+     "team": "BUF",
      "injury": "ACTIVE",
-     "proj": 4.4,
-     "last_week": 1.0,
-     "owned_pct": 18.8,
-     "owned_change": -2.75,
+     "proj": 7.5,
+     "last_week": 6.0,
+     "owned_pct": 65.1,
+     "owned_change": 9.63,
      "outlook": "",
      "slot": "D/ST"
     },
     {
-     "id": -16019,
-     "name": "Giants D/ST",
+     "id": 4431268,
+     "name": "Chimere Dike",
+     "pos": "WR",
+     "team": "TEN",
+     "injury": "QUESTIONABLE",
+     "proj": 9.7,
+     "last_week": 8.9,
+     "owned_pct": 8.6,
+     "owned_change": 3.66,
+     "outlook": "",
+     "slot": "BN"
+    },
+    {
+     "id": -16021,
+     "name": "Eagles D/ST",
      "pos": "D/ST",
-     "team": "NYG",
+     "team": "PHI",
      "injury": "ACTIVE",
-     "proj": 3.3,
-     "last_week": 6.0,
-     "owned_pct": 30.5,
-     "owned_change": -11.14,
+     "proj": 7.5,
+     "last_week": 7.0,
+     "owned_pct": 50.6,
+     "owned_change": 24.07,
+     "outlook": "",
+     "slot": "BN"
+    },
+    {
+     "id": -16012,
+     "name": "Chiefs D/ST",
+     "pos": "D/ST",
+     "team": "KC",
+     "injury": "ACTIVE",
+     "proj": 4.8,
+     "last_week": 11.0,
+     "owned_pct": 62.4,
+     "owned_change": -2.86,
      "outlook": "",
      "slot": "BN"
     }
@@ -762,8 +762,8 @@
      "injury": "ACTIVE",
      "proj": 23.0,
      "last_week": 29.7,
-     "owned_pct": 98.8,
-     "owned_change": 0.17,
+     "owned_pct": 98.9,
+     "owned_change": 0.23,
      "outlook": "",
      "slot": "RB"
     },
@@ -775,8 +775,8 @@
      "injury": "ACTIVE",
      "proj": 12.4,
      "last_week": 7.5,
-     "owned_pct": 94.1,
-     "owned_change": -0.26,
+     "owned_pct": 94.0,
+     "owned_change": -0.29,
      "outlook": "",
      "slot": "WR"
     },
@@ -788,8 +788,8 @@
      "injury": "ACTIVE",
      "proj": 7.8,
      "last_week": 1.4,
-     "owned_pct": 60.7,
-     "owned_change": -1.6,
+     "owned_pct": 60.1,
+     "owned_change": -2.07,
      "outlook": "",
      "slot": "BN"
     },
@@ -801,8 +801,8 @@
      "injury": "ACTIVE",
      "proj": 16.7,
      "last_week": 4.9,
-     "owned_pct": 97.1,
-     "owned_change": 0.28,
+     "owned_pct": 97.2,
+     "owned_change": 0.36,
      "outlook": "",
      "slot": "BN"
     },
@@ -811,11 +811,11 @@
      "name": "Jonathon Brooks",
      "pos": "RB",
      "team": "CAR",
-     "injury": "INJURY_RESERVE",
+     "injury": "ACTIVE",
      "proj": 3.7,
      "last_week": 0.0,
-     "owned_pct": 30.1,
-     "owned_change": -0.27,
+     "owned_pct": 29.9,
+     "owned_change": -0.43,
      "outlook": "",
      "slot": "IR"
     },
@@ -827,8 +827,8 @@
      "injury": "ACTIVE",
      "proj": 11.2,
      "last_week": 11.1,
-     "owned_pct": 95.1,
-     "owned_change": 0.18,
+     "owned_pct": 95.2,
+     "owned_change": 0.28,
      "outlook": "",
      "slot": "TE"
     },
@@ -840,8 +840,8 @@
      "injury": "QUESTIONABLE",
      "proj": 12.4,
      "last_week": 16.9,
-     "owned_pct": 83.0,
-     "owned_change": 0.46,
+     "owned_pct": 83.2,
+     "owned_change": 0.66,
      "outlook": "",
      "slot": "BN"
     },
@@ -853,8 +853,8 @@
      "injury": "OUT",
      "proj": 0.0,
      "last_week": 13.2,
-     "owned_pct": 51.8,
-     "owned_change": -7.88,
+     "owned_pct": 48.8,
+     "owned_change": -9.94,
      "outlook": "",
      "slot": "QB"
     },
@@ -866,8 +866,8 @@
      "injury": "ACTIVE",
      "proj": 0.0,
      "last_week": 2.6,
-     "owned_pct": 25.2,
-     "owned_change": -0.81,
+     "owned_pct": 24.8,
+     "owned_change": -1.08,
      "outlook": "",
      "slot": "BN"
     },
@@ -879,8 +879,8 @@
      "injury": "ACTIVE",
      "proj": 6.0,
      "last_week": 1.1,
-     "owned_pct": 42.5,
-     "owned_change": -2.23,
+     "owned_pct": 41.6,
+     "owned_change": -2.9,
      "outlook": "",
      "slot": "BN"
     },
@@ -892,8 +892,8 @@
      "injury": "ACTIVE",
      "proj": 7.9,
      "last_week": 16.1,
-     "owned_pct": 44.6,
-     "owned_change": 2.77,
+     "owned_pct": 45.5,
+     "owned_change": 3.68,
      "outlook": "",
      "slot": "BN"
     },
@@ -905,8 +905,8 @@
      "injury": "ACTIVE",
      "proj": 13.4,
      "last_week": 4.0,
-     "owned_pct": 98.0,
-     "owned_change": -0.34,
+     "owned_pct": 97.9,
+     "owned_change": -0.39,
      "outlook": "",
      "slot": "RB"
     },
@@ -918,8 +918,8 @@
      "injury": "ACTIVE",
      "proj": 4.7,
      "last_week": 20.0,
-     "owned_pct": 48.5,
-     "owned_change": -12.86,
+     "owned_pct": 43.8,
+     "owned_change": -16.97,
      "outlook": "",
      "slot": "D/ST"
     },
@@ -928,11 +928,11 @@
      "name": "Jakobi Meyers",
      "pos": "WR",
      "team": "JAX",
-     "injury": "ACTIVE",
+     "injury": "QUESTIONABLE",
      "proj": 13.1,
      "last_week": 12.0,
-     "owned_pct": 81.0,
-     "owned_change": 0.61,
+     "owned_pct": 81.3,
+     "owned_change": 1.02,
      "outlook": "",
      "slot": "FLEX"
     },
@@ -944,8 +944,8 @@
      "injury": "ACTIVE",
      "proj": 8.2,
      "last_week": 3.0,
-     "owned_pct": 13.7,
-     "owned_change": -0.38,
+     "owned_pct": 13.5,
+     "owned_change": -0.49,
      "outlook": "",
      "slot": "K"
     },
@@ -957,8 +957,8 @@
      "injury": "ACTIVE",
      "proj": 17.9,
      "last_week": 15.0,
-     "owned_pct": 35.1,
-     "owned_change": 16.12,
+     "owned_pct": 40.8,
+     "owned_change": 21.76,
      "outlook": "",
      "slot": "BN"
     }
@@ -984,7 +984,7 @@
      "injury": "ACTIVE",
      "proj": 28.4,
      "last_week": 48.2,
-     "owned_pct": 99.9,
+     "owned_pct": 100.0,
      "owned_change": 0.02,
      "outlook": "",
      "slot": "RB"
@@ -997,8 +997,8 @@
      "injury": "INJURY_RESERVE",
      "proj": 0.0,
      "last_week": 0.0,
-     "owned_pct": 73.8,
-     "owned_change": -2.52,
+     "owned_pct": 72.9,
+     "owned_change": -2.97,
      "outlook": "",
      "slot": "BN"
     },
@@ -1011,7 +1011,7 @@
      "proj": 13.7,
      "last_week": 13.7,
      "owned_pct": 97.7,
-     "owned_change": -0.05,
+     "owned_change": -0.01,
      "outlook": "",
      "slot": "WR"
     },
@@ -1023,8 +1023,8 @@
      "injury": "ACTIVE",
      "proj": 11.9,
      "last_week": 26.7,
-     "owned_pct": 88.3,
-     "owned_change": 1.07,
+     "owned_pct": 88.6,
+     "owned_change": 1.3,
      "outlook": "",
      "slot": "WR"
     },
@@ -1036,8 +1036,8 @@
      "injury": "INJURY_RESERVE",
      "proj": 0.0,
      "last_week": 0.0,
-     "owned_pct": 72.4,
-     "owned_change": -0.66,
+     "owned_pct": 72.2,
+     "owned_change": -0.78,
      "outlook": "",
      "slot": "IR"
     },
@@ -1050,7 +1050,7 @@
      "proj": 19.2,
      "last_week": 44.0,
      "owned_pct": 98.4,
-     "owned_change": 0.14,
+     "owned_change": 0.19,
      "outlook": "",
      "slot": "RB"
     },
@@ -1062,8 +1062,8 @@
      "injury": "ACTIVE",
      "proj": 12.6,
      "last_week": 15.7,
-     "owned_pct": 68.8,
-     "owned_change": 4.01,
+     "owned_pct": 70.2,
+     "owned_change": 5.39,
      "outlook": "",
      "slot": "FLEX"
     },
@@ -1075,8 +1075,8 @@
      "injury": "ACTIVE",
      "proj": 6.0,
      "last_week": 0.0,
-     "owned_pct": 54.5,
-     "owned_change": -1.27,
+     "owned_pct": 53.9,
+     "owned_change": -1.71,
      "outlook": "",
      "slot": "BN"
     },
@@ -1088,8 +1088,8 @@
      "injury": "ACTIVE",
      "proj": 5.7,
      "last_week": 1.0,
-     "owned_pct": 86.1,
-     "owned_change": -3.75,
+     "owned_pct": 84.6,
+     "owned_change": -5.06,
      "outlook": "",
      "slot": "D/ST"
     },
@@ -1101,8 +1101,8 @@
      "injury": "ACTIVE",
      "proj": 14.6,
      "last_week": 20.2,
-     "owned_pct": 70.3,
-     "owned_change": -0.69,
+     "owned_pct": 70.1,
+     "owned_change": -0.78,
      "outlook": "",
      "slot": "QB"
     },
@@ -1114,8 +1114,8 @@
      "injury": "ACTIVE",
      "proj": 9.7,
      "last_week": 4.0,
-     "owned_pct": 88.8,
-     "owned_change": -1.31,
+     "owned_pct": 88.4,
+     "owned_change": -1.71,
      "outlook": "",
      "slot": "K"
     },
@@ -1127,8 +1127,8 @@
      "injury": "QUESTIONABLE",
      "proj": 9.0,
      "last_week": 6.3,
-     "owned_pct": 57.9,
-     "owned_change": -1.15,
+     "owned_pct": 57.0,
+     "owned_change": -1.95,
      "outlook": "",
      "slot": "BN"
     },
@@ -1137,11 +1137,11 @@
      "name": "Antonio Williams",
      "pos": "WR",
      "team": "WSH",
-     "injury": "DOUBTFUL",
+     "injury": "OUT",
      "proj": 0.0,
      "last_week": 7.2,
-     "owned_pct": 43.9,
-     "owned_change": -13.45,
+     "owned_pct": 40.2,
+     "owned_change": -14.9,
      "outlook": "",
      "slot": "BN"
     },
@@ -1153,8 +1153,8 @@
      "injury": "ACTIVE",
      "proj": 9.5,
      "last_week": 6.8,
-     "owned_pct": 66.0,
-     "owned_change": 1.39,
+     "owned_pct": 66.8,
+     "owned_change": 2.29,
      "outlook": "",
      "slot": "TE"
     },
@@ -1167,7 +1167,7 @@
      "proj": 7.5,
      "last_week": 11.7,
      "owned_pct": 3.4,
-     "owned_change": -0.02,
+     "owned_change": 0.01,
      "outlook": "",
      "slot": "BN"
     },
@@ -1179,8 +1179,8 @@
      "injury": "ACTIVE",
      "proj": 0.0,
      "last_week": 12.0,
-     "owned_pct": 32.3,
-     "owned_change": -3.17,
+     "owned_pct": 31.3,
+     "owned_change": -3.77,
      "outlook": "",
      "slot": "BN"
     },
@@ -1192,8 +1192,8 @@
      "injury": "ACTIVE",
      "proj": 15.7,
      "last_week": 24.4,
-     "owned_pct": 34.0,
-     "owned_change": 7.83,
+     "owned_pct": 36.2,
+     "owned_change": 9.95,
      "outlook": "",
      "slot": "BN"
     }
@@ -1233,7 +1233,7 @@
      "proj": 15.0,
      "last_week": 18.7,
      "owned_pct": 99.9,
-     "owned_change": 0.09,
+     "owned_change": 0.1,
      "outlook": "",
      "slot": "TE"
     },
@@ -1245,8 +1245,8 @@
      "injury": "QUESTIONABLE",
      "proj": 16.7,
      "last_week": 0.0,
-     "owned_pct": 95.4,
-     "owned_change": 0.19,
+     "owned_pct": 95.5,
+     "owned_change": 0.28,
      "outlook": "",
      "slot": "RB"
     },
@@ -1258,8 +1258,8 @@
      "injury": "ACTIVE",
      "proj": 12.0,
      "last_week": 3.6,
-     "owned_pct": 80.9,
-     "owned_change": -2.02,
+     "owned_pct": 80.1,
+     "owned_change": -2.65,
      "outlook": "",
      "slot": "QB"
     },
@@ -1271,8 +1271,8 @@
      "injury": "QUESTIONABLE",
      "proj": 0.0,
      "last_week": 0.0,
-     "owned_pct": 96.6,
-     "owned_change": -0.16,
+     "owned_pct": 96.5,
+     "owned_change": -0.2,
      "outlook": "",
      "slot": "BN"
     },
@@ -1285,7 +1285,7 @@
      "proj": 10.0,
      "last_week": 9.0,
      "owned_pct": 98.0,
-     "owned_change": -0.12,
+     "owned_change": -0.17,
      "outlook": "",
      "slot": "K"
     },
@@ -1297,8 +1297,8 @@
      "injury": "ACTIVE",
      "proj": 11.6,
      "last_week": 28.2,
-     "owned_pct": 77.3,
-     "owned_change": 3.95,
+     "owned_pct": 78.7,
+     "owned_change": 5.31,
      "outlook": "",
      "slot": "FLEX"
     },
@@ -1311,7 +1311,7 @@
      "proj": 14.8,
      "last_week": 11.7,
      "owned_pct": 99.1,
-     "owned_change": 0.09,
+     "owned_change": 0.12,
      "outlook": "",
      "slot": "WR"
     },
@@ -1323,8 +1323,8 @@
      "injury": "OUT",
      "proj": 0.0,
      "last_week": 0.0,
-     "owned_pct": 8.5,
-     "owned_change": -1.07,
+     "owned_pct": 8.1,
+     "owned_change": -1.3,
      "outlook": "",
      "slot": "BN"
     },
@@ -1336,8 +1336,8 @@
      "injury": "ACTIVE",
      "proj": 6.1,
      "last_week": 21.8,
-     "owned_pct": 53.3,
-     "owned_change": 0.37,
+     "owned_pct": 52.8,
+     "owned_change": 0.12,
      "outlook": "",
      "slot": "BN"
     },
@@ -1349,21 +1349,8 @@
      "injury": "ACTIVE",
      "proj": 7.1,
      "last_week": 2.0,
-     "owned_pct": 31.3,
-     "owned_change": 6.53,
-     "outlook": "",
-     "slot": "BN"
-    },
-    {
-     "id": 4430802,
-     "name": "Darnell Washington",
-     "pos": "TE",
-     "team": "PIT",
-     "injury": "ACTIVE",
-     "proj": 5.2,
-     "last_week": 0.0,
-     "owned_pct": 5.7,
-     "owned_change": -0.38,
+     "owned_pct": 36.1,
+     "owned_change": 11.36,
      "outlook": "",
      "slot": "BN"
     },
@@ -1376,7 +1363,7 @@
      "proj": 18.2,
      "last_week": 19.5,
      "owned_pct": 99.9,
-     "owned_change": 0.13,
+     "owned_change": 0.14,
      "outlook": "",
      "slot": "RB"
     },
@@ -1388,8 +1375,8 @@
      "injury": "ACTIVE",
      "proj": 7.4,
      "last_week": -4.0,
-     "owned_pct": 53.1,
-     "owned_change": 11.1,
+     "owned_pct": 56.5,
+     "owned_change": 14.61,
      "outlook": "",
      "slot": "D/ST"
     },
@@ -1401,8 +1388,8 @@
      "injury": "ACTIVE",
      "proj": 7.7,
      "last_week": 2.4,
-     "owned_pct": 5.5,
-     "owned_change": -0.25,
+     "owned_pct": 5.4,
+     "owned_change": -0.29,
      "outlook": "",
      "slot": "BN"
     },
@@ -1414,10 +1401,23 @@
      "injury": "ACTIVE",
      "proj": 10.7,
      "last_week": 10.8,
-     "owned_pct": 28.5,
-     "owned_change": 10.46,
+     "owned_pct": 32.5,
+     "owned_change": 14.42,
      "outlook": "",
      "slot": "WR"
+    },
+    {
+     "id": 4576297,
+     "name": "AJ Barner",
+     "pos": "TE",
+     "team": "SEA",
+     "injury": "ACTIVE",
+     "proj": 9.5,
+     "last_week": 5.6,
+     "owned_pct": 25.8,
+     "owned_change": 15.1,
+     "outlook": "",
+     "slot": "BN"
     }
    ]
   },
@@ -1442,7 +1442,7 @@
      "proj": 18.4,
      "last_week": 0.0,
      "owned_pct": 99.8,
-     "owned_change": 0.19,
+     "owned_change": 0.2,
      "outlook": "",
      "slot": "RB"
     },
@@ -1454,8 +1454,8 @@
      "injury": "ACTIVE",
      "proj": 13.0,
      "last_week": 11.9,
-     "owned_pct": 85.7,
-     "owned_change": 0.42,
+     "owned_pct": 85.9,
+     "owned_change": 0.67,
      "outlook": "",
      "slot": "RB"
     },
@@ -1467,8 +1467,8 @@
      "injury": "ACTIVE",
      "proj": 9.4,
      "last_week": 10.3,
-     "owned_pct": 84.1,
-     "owned_change": -0.63,
+     "owned_pct": 83.8,
+     "owned_change": -0.83,
      "outlook": "",
      "slot": "BN"
     },
@@ -1480,8 +1480,8 @@
      "injury": "ACTIVE",
      "proj": 22.8,
      "last_week": 7.1,
-     "owned_pct": 96.2,
-     "owned_change": 0.08,
+     "owned_pct": 96.3,
+     "owned_change": 0.24,
      "outlook": "",
      "slot": "BN"
     },
@@ -1494,7 +1494,7 @@
      "proj": 14.0,
      "last_week": 16.5,
      "owned_pct": 97.3,
-     "owned_change": 0.1,
+     "owned_change": 0.13,
      "outlook": "",
      "slot": "WR"
     },
@@ -1506,8 +1506,8 @@
      "injury": "QUESTIONABLE",
      "proj": 20.4,
      "last_week": 0.0,
-     "owned_pct": 98.0,
-     "owned_change": 0.44,
+     "owned_pct": 98.1,
+     "owned_change": 0.54,
      "outlook": "",
      "slot": "QB"
     },
@@ -1519,8 +1519,8 @@
      "injury": "ACTIVE",
      "proj": 4.8,
      "last_week": 3.0,
-     "owned_pct": 84.3,
-     "owned_change": -0.6,
+     "owned_pct": 84.1,
+     "owned_change": -0.82,
      "outlook": "",
      "slot": "BN"
     },
@@ -1532,10 +1532,10 @@
      "injury": "ACTIVE",
      "proj": 0.0,
      "last_week": 14.0,
-     "owned_pct": 64.6,
-     "owned_change": -5.22,
+     "owned_pct": 62.1,
+     "owned_change": -7.51,
      "outlook": "",
-     "slot": "K"
+     "slot": "BN"
     },
     {
      "id": 4373626,
@@ -1545,8 +1545,8 @@
      "injury": "ACTIVE",
      "proj": 12.6,
      "last_week": 16.6,
-     "owned_pct": 57.4,
-     "owned_change": 7.62,
+     "owned_pct": 60.6,
+     "owned_change": 10.88,
      "outlook": "",
      "slot": "FLEX"
     },
@@ -1558,8 +1558,8 @@
      "injury": "ACTIVE",
      "proj": 0.0,
      "last_week": 15.5,
-     "owned_pct": 42.8,
-     "owned_change": -1.16,
+     "owned_pct": 42.3,
+     "owned_change": -1.57,
      "outlook": "",
      "slot": "BN"
     },
@@ -1568,11 +1568,11 @@
      "name": "Austin Ekeler",
      "pos": "RB",
      "team": "WSH",
-     "injury": "ACTIVE",
+     "injury": "QUESTIONABLE",
      "proj": 9.4,
      "last_week": 5.9,
-     "owned_pct": 12.6,
-     "owned_change": 2.01,
+     "owned_pct": 14.3,
+     "owned_change": 3.73,
      "outlook": "",
      "slot": "BN"
     },
@@ -1584,8 +1584,8 @@
      "injury": "ACTIVE",
      "proj": 6.8,
      "last_week": 16.0,
-     "owned_pct": 68.9,
-     "owned_change": 2.38,
+     "owned_pct": 69.6,
+     "owned_change": 3.13,
      "outlook": "",
      "slot": "D/ST"
     },
@@ -1598,7 +1598,7 @@
      "proj": 13.4,
      "last_week": 16.2,
      "owned_pct": 99.1,
-     "owned_change": 0.04,
+     "owned_change": 0.06,
      "outlook": "",
      "slot": "WR"
     },
@@ -1610,8 +1610,8 @@
      "injury": "ACTIVE",
      "proj": 13.7,
      "last_week": 13.5,
-     "owned_pct": 99.0,
-     "owned_change": 0.16,
+     "owned_pct": 99.1,
+     "owned_change": 0.21,
      "outlook": "",
      "slot": "TE"
     },
@@ -1623,10 +1623,23 @@
      "injury": "ACTIVE",
      "proj": 6.8,
      "last_week": 1.9,
-     "owned_pct": 2.8,
-     "owned_change": 0.35,
+     "owned_pct": 2.9,
+     "owned_change": 0.46,
      "outlook": "",
      "slot": "BN"
+    },
+    {
+     "id": 16339,
+     "name": "Brandon McManus",
+     "pos": "K",
+     "team": "LAR",
+     "injury": "ACTIVE",
+     "proj": 8.0,
+     "last_week": 17.0,
+     "owned_pct": 1.9,
+     "owned_change": 1.4,
+     "outlook": "",
+     "slot": "K"
     }
    ]
   },
@@ -1650,8 +1663,8 @@
      "injury": "ACTIVE",
      "proj": 0.0,
      "last_week": 13.8,
-     "owned_pct": 98.6,
-     "owned_change": -0.07,
+     "owned_pct": 98.5,
+     "owned_change": -0.08,
      "outlook": "",
      "slot": "BN"
     },
@@ -1664,7 +1677,7 @@
      "proj": 0.0,
      "last_week": 22.0,
      "owned_pct": 98.5,
-     "owned_change": -0.05,
+     "owned_change": -0.06,
      "outlook": "",
      "slot": "BN"
     },
@@ -1677,7 +1690,7 @@
      "proj": 13.8,
      "last_week": 0.0,
      "owned_pct": 98.8,
-     "owned_change": 0.09,
+     "owned_change": 0.11,
      "outlook": "",
      "slot": "WR"
     },
@@ -1689,8 +1702,8 @@
      "injury": "INJURY_RESERVE",
      "proj": 0.0,
      "last_week": 0.0,
-     "owned_pct": 42.2,
-     "owned_change": -0.74,
+     "owned_pct": 41.9,
+     "owned_change": -0.93,
      "outlook": "",
      "slot": "BN"
     },
@@ -1703,7 +1716,7 @@
      "proj": 20.5,
      "last_week": 19.1,
      "owned_pct": 99.6,
-     "owned_change": 0.1,
+     "owned_change": 0.11,
      "outlook": "",
      "slot": "QB"
     },
@@ -1715,8 +1728,8 @@
      "injury": "INJURY_RESERVE",
      "proj": 7.7,
      "last_week": 0.0,
-     "owned_pct": 48.9,
-     "owned_change": 0.97,
+     "owned_pct": 49.6,
+     "owned_change": 1.85,
      "outlook": "",
      "slot": "IR"
     },
@@ -1728,8 +1741,8 @@
      "injury": "ACTIVE",
      "proj": 10.4,
      "last_week": 6.3,
-     "owned_pct": 64.8,
-     "owned_change": 0.67,
+     "owned_pct": 65.2,
+     "owned_change": 1.13,
      "outlook": "",
      "slot": "WR"
     },
@@ -1742,7 +1755,7 @@
      "proj": 10.7,
      "last_week": 4.0,
      "owned_pct": 97.1,
-     "owned_change": -0.01,
+     "owned_change": 0.02,
      "outlook": "",
      "slot": "TE"
     },
@@ -1751,13 +1764,13 @@
      "name": "Jerry Jeudy",
      "pos": "WR",
      "team": "CLE",
-     "injury": "ACTIVE",
+     "injury": "QUESTIONABLE",
      "proj": 5.0,
      "last_week": 18.0,
-     "owned_pct": 7.7,
-     "owned_change": 0.2,
+     "owned_pct": 7.8,
+     "owned_change": 0.29,
      "outlook": "",
-     "slot": "FLEX"
+     "slot": "BN"
     },
     {
      "id": -16033,
@@ -1767,8 +1780,8 @@
      "injury": "ACTIVE",
      "proj": 0.0,
      "last_week": 7.0,
-     "owned_pct": 45.7,
-     "owned_change": -1.87,
+     "owned_pct": 44.6,
+     "owned_change": -2.81,
      "outlook": "",
      "slot": "BN"
     },
@@ -1780,8 +1793,8 @@
      "injury": "ACTIVE",
      "proj": 10.0,
      "last_week": 10.0,
-     "owned_pct": 55.9,
-     "owned_change": 3.19,
+     "owned_pct": 58.0,
+     "owned_change": 5.26,
      "outlook": "",
      "slot": "K"
     },
@@ -1793,8 +1806,8 @@
      "injury": "ACTIVE",
      "proj": 16.1,
      "last_week": 24.5,
-     "owned_pct": 89.5,
-     "owned_change": -0.15,
+     "owned_pct": 89.4,
+     "owned_change": -0.25,
      "outlook": "",
      "slot": "BN"
     },
@@ -1806,8 +1819,8 @@
      "injury": "ACTIVE",
      "proj": 7.5,
      "last_week": 8.8,
-     "owned_pct": 46.2,
-     "owned_change": 1.22,
+     "owned_pct": 46.8,
+     "owned_change": 1.78,
      "outlook": "",
      "slot": "BN"
     },
@@ -1819,8 +1832,8 @@
      "injury": "ACTIVE",
      "proj": 0.0,
      "last_week": 14.5,
-     "owned_pct": 34.2,
-     "owned_change": -0.36,
+     "owned_pct": 33.9,
+     "owned_change": -0.53,
      "outlook": "",
      "slot": "BN"
     },
@@ -1832,23 +1845,10 @@
      "injury": "ACTIVE",
      "proj": 9.0,
      "last_week": 6.4,
-     "owned_pct": 25.4,
-     "owned_change": 2.79,
+     "owned_pct": 26.9,
+     "owned_change": 4.29,
      "outlook": "",
      "slot": "RB"
-    },
-    {
-     "id": -16017,
-     "name": "Patriots D/ST",
-     "pos": "D/ST",
-     "team": "NE",
-     "injury": "ACTIVE",
-     "proj": 3.6,
-     "last_week": 11.0,
-     "owned_pct": 30.8,
-     "owned_change": -1.66,
-     "outlook": "",
-     "slot": "D/ST"
     },
     {
      "id": 4682648,
@@ -1858,10 +1858,23 @@
      "injury": "ACTIVE",
      "proj": 10.1,
      "last_week": 24.0,
-     "owned_pct": 23.0,
-     "owned_change": 15.23,
+     "owned_pct": 28.1,
+     "owned_change": 20.24,
      "outlook": "",
-     "slot": "BN"
+     "slot": "FLEX"
+    },
+    {
+     "id": -16008,
+     "name": "Lions D/ST",
+     "pos": "D/ST",
+     "team": "DET",
+     "injury": "ACTIVE",
+     "proj": 5.1,
+     "last_week": 0.0,
+     "owned_pct": 46.5,
+     "owned_change": -0.38,
+     "outlook": "",
+     "slot": "D/ST"
     }
    ]
   },
@@ -1886,7 +1899,7 @@
      "proj": 18.7,
      "last_week": 21.6,
      "owned_pct": 99.9,
-     "owned_change": 0.11,
+     "owned_change": 0.12,
      "outlook": "",
      "slot": "WR"
     },
@@ -1898,8 +1911,8 @@
      "injury": "ACTIVE",
      "proj": 10.3,
      "last_week": 3.9,
-     "owned_pct": 95.0,
-     "owned_change": -0.47,
+     "owned_pct": 94.9,
+     "owned_change": -0.61,
      "outlook": "",
      "slot": "WR"
     },
@@ -1908,11 +1921,11 @@
      "name": "Kyren Williams",
      "pos": "RB",
      "team": "LAR",
-     "injury": "QUESTIONABLE",
+     "injury": "ACTIVE",
      "proj": 16.0,
      "last_week": 16.5,
      "owned_pct": 98.5,
-     "owned_change": -0.01,
+     "owned_change": 0.0,
      "outlook": "",
      "slot": "RB"
     },
@@ -1924,8 +1937,8 @@
      "injury": "ACTIVE",
      "proj": 10.8,
      "last_week": 5.8,
-     "owned_pct": 84.9,
-     "owned_change": -0.6,
+     "owned_pct": 84.7,
+     "owned_change": -0.69,
      "outlook": "",
      "slot": "BN"
     },
@@ -1937,8 +1950,8 @@
      "injury": "ACTIVE",
      "proj": 8.9,
      "last_week": 6.9,
-     "owned_pct": 84.9,
-     "owned_change": -1.23,
+     "owned_pct": 84.5,
+     "owned_change": -1.55,
      "outlook": "",
      "slot": "FLEX"
     },
@@ -1950,8 +1963,8 @@
      "injury": "ACTIVE",
      "proj": 14.6,
      "last_week": 7.2,
-     "owned_pct": 95.1,
-     "owned_change": -0.25,
+     "owned_pct": 95.0,
+     "owned_change": -0.33,
      "outlook": "",
      "slot": "QB"
     },
@@ -1963,8 +1976,8 @@
      "injury": "ACTIVE",
      "proj": 9.4,
      "last_week": 3.4,
-     "owned_pct": 87.5,
-     "owned_change": 0.26,
+     "owned_pct": 87.6,
+     "owned_change": 0.42,
      "outlook": "",
      "slot": "TE"
     },
@@ -1976,8 +1989,8 @@
      "injury": "ACTIVE",
      "proj": 7.3,
      "last_week": 2.3,
-     "owned_pct": 75.3,
-     "owned_change": -1.76,
+     "owned_pct": 74.7,
+     "owned_change": -2.23,
      "outlook": "",
      "slot": "BN"
     },
@@ -1989,8 +2002,8 @@
      "injury": "ACTIVE",
      "proj": 15.8,
      "last_week": 10.0,
-     "owned_pct": 82.3,
-     "owned_change": 2.3,
+     "owned_pct": 83.3,
+     "owned_change": 3.3,
      "outlook": "",
      "slot": "RB"
     },
@@ -2002,8 +2015,8 @@
      "injury": "ACTIVE",
      "proj": 7.1,
      "last_week": 8.8,
-     "owned_pct": 61.9,
-     "owned_change": -1.4,
+     "owned_pct": 61.4,
+     "owned_change": -1.77,
      "outlook": "",
      "slot": "BN"
     },
@@ -2015,8 +2028,8 @@
      "injury": "ACTIVE",
      "proj": 4.1,
      "last_week": 2.3,
-     "owned_pct": 53.1,
-     "owned_change": -2.39,
+     "owned_pct": 52.1,
+     "owned_change": -3.17,
      "outlook": "",
      "slot": "BN"
     },
@@ -2028,8 +2041,8 @@
      "injury": "ACTIVE",
      "proj": 11.4,
      "last_week": 15.0,
-     "owned_pct": 92.5,
-     "owned_change": 1.23,
+     "owned_pct": 93.0,
+     "owned_change": 1.74,
      "outlook": "",
      "slot": "K"
     },
@@ -2041,8 +2054,8 @@
      "injury": "ACTIVE",
      "proj": 7.7,
      "last_week": 4.0,
-     "owned_pct": 45.6,
-     "owned_change": -2.45,
+     "owned_pct": 44.7,
+     "owned_change": -3.2,
      "outlook": "",
      "slot": "BN"
     },
@@ -2054,8 +2067,8 @@
      "injury": "ACTIVE",
      "proj": 5.3,
      "last_week": 2.0,
-     "owned_pct": 77.2,
-     "owned_change": -7.32,
+     "owned_pct": 74.3,
+     "owned_change": -9.88,
      "outlook": "",
      "slot": "D/ST"
     },
@@ -2067,8 +2080,8 @@
      "injury": "ACTIVE",
      "proj": 7.5,
      "last_week": 10.4,
-     "owned_pct": 52.0,
-     "owned_change": -1.61,
+     "owned_pct": 51.4,
+     "owned_change": -2.11,
      "outlook": "",
      "slot": "BN"
     },
@@ -2080,8 +2093,8 @@
      "injury": "ACTIVE",
      "proj": 6.8,
      "last_week": 2.1,
-     "owned_pct": 36.6,
-     "owned_change": -1.28,
+     "owned_pct": 36.2,
+     "owned_change": -1.51,
      "outlook": "",
      "slot": "BN"
     }
@@ -2120,8 +2133,8 @@
      "injury": "QUESTIONABLE",
      "proj": 12.8,
      "last_week": 0.7,
-     "owned_pct": 96.0,
-     "owned_change": -0.64,
+     "owned_pct": 95.8,
+     "owned_change": -0.76,
      "outlook": "",
      "slot": "BN"
     },
@@ -2134,7 +2147,7 @@
      "proj": 20.4,
      "last_week": 3.5,
      "owned_pct": 99.9,
-     "owned_change": 0.22,
+     "owned_change": 0.24,
      "outlook": "",
      "slot": "QB"
     },
@@ -2146,8 +2159,8 @@
      "injury": "ACTIVE",
      "proj": 11.4,
      "last_week": 8.6,
-     "owned_pct": 92.6,
-     "owned_change": -0.45,
+     "owned_pct": 92.5,
+     "owned_change": -0.55,
      "outlook": "",
      "slot": "RB"
     },
@@ -2160,7 +2173,7 @@
      "proj": 12.8,
      "last_week": 14.0,
      "owned_pct": 93.2,
-     "owned_change": 0.04,
+     "owned_change": 0.1,
      "outlook": "",
      "slot": "FLEX"
     },
@@ -2172,8 +2185,8 @@
      "injury": "ACTIVE",
      "proj": 8.3,
      "last_week": 4.9,
-     "owned_pct": 74.2,
-     "owned_change": 1.18,
+     "owned_pct": 74.7,
+     "owned_change": 1.7,
      "outlook": "",
      "slot": "BN"
     },
@@ -2185,8 +2198,8 @@
      "injury": "ACTIVE",
      "proj": 8.5,
      "last_week": 6.8,
-     "owned_pct": 63.2,
-     "owned_change": -3.15,
+     "owned_pct": 62.1,
+     "owned_change": -4.05,
      "outlook": "",
      "slot": "BN"
     },
@@ -2198,8 +2211,8 @@
      "injury": "ACTIVE",
      "proj": 14.4,
      "last_week": 42.0,
-     "owned_pct": 90.1,
-     "owned_change": 1.12,
+     "owned_pct": 90.5,
+     "owned_change": 1.48,
      "outlook": "",
      "slot": "RB"
     },
@@ -2211,8 +2224,8 @@
      "injury": "ACTIVE",
      "proj": 10.8,
      "last_week": 14.4,
-     "owned_pct": 95.5,
-     "owned_change": 0.32,
+     "owned_pct": 95.6,
+     "owned_change": 0.44,
      "outlook": "",
      "slot": "TE"
     },
@@ -2224,8 +2237,8 @@
      "injury": "INJURY_RESERVE",
      "proj": 0.0,
      "last_week": 0.0,
-     "owned_pct": 34.8,
-     "owned_change": -0.9,
+     "owned_pct": 34.4,
+     "owned_change": -1.11,
      "outlook": "",
      "slot": "IR"
     },
@@ -2237,8 +2250,8 @@
      "injury": "QUESTIONABLE",
      "proj": 10.9,
      "last_week": 0.0,
-     "owned_pct": 71.8,
-     "owned_change": -0.82,
+     "owned_pct": 71.6,
+     "owned_change": -0.97,
      "outlook": "",
      "slot": "BN"
     },
@@ -2250,8 +2263,8 @@
      "injury": "ACTIVE",
      "proj": 13.7,
      "last_week": 13.6,
-     "owned_pct": 89.0,
-     "owned_change": 0.26,
+     "owned_pct": 89.2,
+     "owned_change": 0.47,
      "outlook": "",
      "slot": "WR"
     },
@@ -2263,8 +2276,8 @@
      "injury": "ACTIVE",
      "proj": 6.0,
      "last_week": 17.0,
-     "owned_pct": 89.3,
-     "owned_change": 0.43,
+     "owned_pct": 89.5,
+     "owned_change": 0.59,
      "outlook": "",
      "slot": "D/ST"
     },
@@ -2276,21 +2289,8 @@
      "injury": "ACTIVE",
      "proj": 10.9,
      "last_week": 13.5,
-     "owned_pct": 60.8,
-     "owned_change": 1.54,
-     "outlook": "",
-     "slot": "BN"
-    },
-    {
-     "id": 4429086,
-     "name": "Michael Mayer",
-     "pos": "TE",
-     "team": "LV",
-     "injury": "ACTIVE",
-     "proj": 0.0,
-     "last_week": 18.3,
-     "owned_pct": 26.4,
-     "owned_change": -2.74,
+     "owned_pct": 61.6,
+     "owned_change": 2.34,
      "outlook": "",
      "slot": "BN"
     },
@@ -2302,8 +2302,8 @@
      "injury": "ACTIVE",
      "proj": 8.0,
      "last_week": 9.0,
-     "owned_pct": 26.2,
-     "owned_change": 0.36,
+     "owned_pct": 26.6,
+     "owned_change": 0.69,
      "outlook": "",
      "slot": "K"
     },
@@ -2315,8 +2315,21 @@
      "injury": "ACTIVE",
      "proj": 7.8,
      "last_week": 1.7,
-     "owned_pct": 39.1,
-     "owned_change": -3.42,
+     "owned_pct": 38.1,
+     "owned_change": -3.77,
+     "outlook": "",
+     "slot": "BN"
+    },
+    {
+     "id": 5081397,
+     "name": "Dylan Sampson",
+     "pos": "RB",
+     "team": "CLE",
+     "injury": "ACTIVE",
+     "proj": 9.3,
+     "last_week": 6.1,
+     "owned_pct": 31.2,
+     "owned_change": -1.29,
      "outlook": "",
      "slot": "BN"
     }
@@ -2342,8 +2355,8 @@
      "injury": "ACTIVE",
      "proj": 13.4,
      "last_week": 19.9,
-     "owned_pct": 92.0,
-     "owned_change": 0.23,
+     "owned_pct": 92.1,
+     "owned_change": 0.38,
      "outlook": "",
      "slot": "BN"
     },
@@ -2356,7 +2369,7 @@
      "proj": 0.0,
      "last_week": 0.0,
      "owned_pct": 79.7,
-     "owned_change": -0.12,
+     "owned_change": -0.13,
      "outlook": "",
      "slot": "BN"
     },
@@ -2368,8 +2381,8 @@
      "injury": "ACTIVE",
      "proj": 11.7,
      "last_week": 20.4,
-     "owned_pct": 90.5,
-     "owned_change": 0.64,
+     "owned_pct": 90.7,
+     "owned_change": 0.86,
      "outlook": "",
      "slot": "FLEX"
     },
@@ -2381,8 +2394,8 @@
      "injury": "ACTIVE",
      "proj": 10.2,
      "last_week": 4.4,
-     "owned_pct": 73.1,
-     "owned_change": 0.32,
+     "owned_pct": 73.4,
+     "owned_change": 0.66,
      "outlook": "",
      "slot": "BN"
     },
@@ -2394,8 +2407,8 @@
      "injury": "OUT",
      "proj": 0.0,
      "last_week": 0.0,
-     "owned_pct": 68.8,
-     "owned_change": -1.9,
+     "owned_pct": 68.0,
+     "owned_change": -2.36,
      "outlook": "",
      "slot": "BN"
     },
@@ -2407,8 +2420,8 @@
      "injury": "INJURY_RESERVE",
      "proj": 0.0,
      "last_week": 0.0,
-     "owned_pct": 36.8,
-     "owned_change": -0.78,
+     "owned_pct": 36.4,
+     "owned_change": -0.87,
      "outlook": "",
      "slot": "IR"
     },
@@ -2420,8 +2433,8 @@
      "injury": "ACTIVE",
      "proj": 15.3,
      "last_week": 28.5,
-     "owned_pct": 87.1,
-     "owned_change": 2.92,
+     "owned_pct": 87.7,
+     "owned_change": 3.52,
      "outlook": "",
      "slot": "RB"
     },
@@ -2433,8 +2446,8 @@
      "injury": "ACTIVE",
      "proj": 6.7,
      "last_week": 3.3,
-     "owned_pct": 44.8,
-     "owned_change": -2.02,
+     "owned_pct": 44.0,
+     "owned_change": -2.58,
      "outlook": "",
      "slot": "WR"
     },
@@ -2446,8 +2459,8 @@
      "injury": "ACTIVE",
      "proj": 0.0,
      "last_week": 14.0,
-     "owned_pct": 27.1,
-     "owned_change": -5.31,
+     "owned_pct": 24.7,
+     "owned_change": -7.23,
      "outlook": "",
      "slot": "D/ST"
     },
@@ -2459,8 +2472,8 @@
      "injury": "ACTIVE",
      "proj": 7.0,
      "last_week": 5.0,
-     "owned_pct": 15.2,
-     "owned_change": -0.44,
+     "owned_pct": 15.0,
+     "owned_change": -0.66,
      "outlook": "",
      "slot": "K"
     },
@@ -2472,8 +2485,8 @@
      "injury": "ACTIVE",
      "proj": 6.4,
      "last_week": 0.0,
-     "owned_pct": 34.1,
-     "owned_change": -4.96,
+     "owned_pct": 32.5,
+     "owned_change": -6.06,
      "outlook": "",
      "slot": "BN"
     },
@@ -2485,8 +2498,8 @@
      "injury": "QUESTIONABLE",
      "proj": 8.9,
      "last_week": 10.8,
-     "owned_pct": 54.1,
-     "owned_change": -0.53,
+     "owned_pct": 53.9,
+     "owned_change": -0.66,
      "outlook": "",
      "slot": "TE"
     },
@@ -2498,8 +2511,8 @@
      "injury": "ACTIVE",
      "proj": 15.4,
      "last_week": 9.2,
-     "owned_pct": 71.4,
-     "owned_change": -2.06,
+     "owned_pct": 70.8,
+     "owned_change": -2.54,
      "outlook": "",
      "slot": "QB"
     },
@@ -2511,8 +2524,8 @@
      "injury": "ACTIVE",
      "proj": 10.3,
      "last_week": 12.6,
-     "owned_pct": 84.7,
-     "owned_change": 0.5,
+     "owned_pct": 84.9,
+     "owned_change": 0.66,
      "outlook": "",
      "slot": "BN"
     },
@@ -2524,8 +2537,8 @@
      "injury": "ACTIVE",
      "proj": 0.0,
      "last_week": 12.3,
-     "owned_pct": 90.2,
-     "owned_change": -0.36,
+     "owned_pct": 90.0,
+     "owned_change": -0.51,
      "outlook": "",
      "slot": "BN"
     },
@@ -2537,8 +2550,8 @@
      "injury": "QUESTIONABLE",
      "proj": 16.7,
      "last_week": 43.0,
-     "owned_pct": 96.5,
-     "owned_change": 0.94,
+     "owned_pct": 96.7,
+     "owned_change": 1.14,
      "outlook": "",
      "slot": "WR"
     },
@@ -2551,7 +2564,7 @@
      "proj": 14.7,
      "last_week": 33.3,
      "owned_pct": 99.5,
-     "owned_change": 0.05,
+     "owned_change": 0.06,
      "outlook": "",
      "slot": "RB"
     }
@@ -2578,7 +2591,7 @@
      "proj": 20.9,
      "last_week": 26.3,
      "owned_pct": 99.9,
-     "owned_change": 0.09,
+     "owned_change": 0.1,
      "outlook": "",
      "slot": "FLEX"
     },
@@ -2590,8 +2603,8 @@
      "injury": "ACTIVE",
      "proj": 15.1,
      "last_week": 16.8,
-     "owned_pct": 99.0,
-     "owned_change": 0.13,
+     "owned_pct": 99.1,
+     "owned_change": 0.18,
      "outlook": "",
      "slot": "WR"
     },
@@ -2604,7 +2617,7 @@
      "proj": 14.4,
      "last_week": 29.2,
      "owned_pct": 97.6,
-     "owned_change": 0.12,
+     "owned_change": 0.16,
      "outlook": "",
      "slot": "RB"
     },
@@ -2616,8 +2629,8 @@
      "injury": "ACTIVE",
      "proj": 4.8,
      "last_week": 2.6,
-     "owned_pct": 51.3,
-     "owned_change": -2.07,
+     "owned_pct": 50.5,
+     "owned_change": -2.71,
      "outlook": "",
      "slot": "BN"
     },
@@ -2629,8 +2642,8 @@
      "injury": "QUESTIONABLE",
      "proj": 10.5,
      "last_week": 0.0,
-     "owned_pct": 62.1,
-     "owned_change": 1.32,
+     "owned_pct": 62.7,
+     "owned_change": 1.93,
      "outlook": "",
      "slot": "BN"
     },
@@ -2642,8 +2655,8 @@
      "injury": "ACTIVE",
      "proj": 8.0,
      "last_week": 3.3,
-     "owned_pct": 74.8,
-     "owned_change": 0.21,
+     "owned_pct": 74.9,
+     "owned_change": 0.37,
      "outlook": "",
      "slot": "BN"
     },
@@ -2655,8 +2668,8 @@
      "injury": "ACTIVE",
      "proj": 5.9,
      "last_week": 26.0,
-     "owned_pct": 86.0,
-     "owned_change": 0.68,
+     "owned_pct": 86.1,
+     "owned_change": 0.77,
      "outlook": "",
      "slot": "D/ST"
     },
@@ -2668,8 +2681,8 @@
      "injury": "ACTIVE",
      "proj": 8.5,
      "last_week": 6.0,
-     "owned_pct": 52.1,
-     "owned_change": 0.48,
+     "owned_pct": 52.5,
+     "owned_change": 0.94,
      "outlook": "",
      "slot": "K"
     },
@@ -2682,7 +2695,7 @@
      "proj": 0.0,
      "last_week": 0.0,
      "owned_pct": 2.2,
-     "owned_change": -0.08,
+     "owned_change": -0.09,
      "outlook": "",
      "slot": "IR"
     },
@@ -2694,8 +2707,8 @@
      "injury": "ACTIVE",
      "proj": 12.1,
      "last_week": 18.3,
-     "owned_pct": 88.5,
-     "owned_change": 1.77,
+     "owned_pct": 89.2,
+     "owned_change": 2.43,
      "outlook": "",
      "slot": "TE"
     },
@@ -2720,8 +2733,8 @@
      "injury": "ACTIVE",
      "proj": 15.3,
      "last_week": 15.2,
-     "owned_pct": 92.9,
-     "owned_change": 0.3,
+     "owned_pct": 93.0,
+     "owned_change": 0.43,
      "outlook": "",
      "slot": "RB"
     },
@@ -2733,8 +2746,8 @@
      "injury": "ACTIVE",
      "proj": 15.1,
      "last_week": 1.5,
-     "owned_pct": 68.4,
-     "owned_change": -3.54,
+     "owned_pct": 67.3,
+     "owned_change": -4.35,
      "outlook": "",
      "slot": "BN"
     },
@@ -2746,8 +2759,8 @@
      "injury": "INJURY_RESERVE",
      "proj": 0.0,
      "last_week": 17.4,
-     "owned_pct": 29.9,
-     "owned_change": -19.95,
+     "owned_pct": 25.0,
+     "owned_change": -19.74,
      "outlook": "",
      "slot": "BN"
     },
@@ -2760,7 +2773,7 @@
      "proj": 20.3,
      "last_week": 20.4,
      "owned_pct": 99.9,
-     "owned_change": 0.13,
+     "owned_change": 0.14,
      "outlook": "",
      "slot": "WR"
     }
@@ -2776,8 +2789,8 @@
    "injury": "ACTIVE",
    "proj": 4.9,
    "last_week": null,
-   "owned_pct": 74.8,
-   "owned_change": -1.68,
+   "owned_pct": 73.8,
+   "owned_change": -2.58,
    "outlook": ""
   },
   {
@@ -2785,23 +2798,11 @@
    "name": "Dallas Goedert",
    "pos": "TE",
    "team": "PHI",
-   "injury": "QUESTIONABLE",
+   "injury": "DOUBTFUL",
    "proj": 0.0,
    "last_week": null,
-   "owned_pct": 70.3,
-   "owned_change": -2.96,
-   "outlook": ""
-  },
-  {
-   "id": -16012,
-   "name": "Chiefs D/ST",
-   "pos": "D/ST",
-   "team": "KC",
-   "injury": "ACTIVE",
-   "proj": 4.8,
-   "last_week": null,
-   "owned_pct": 63.4,
-   "owned_change": -1.97,
+   "owned_pct": 68.9,
+   "owned_change": -4.04,
    "outlook": ""
   },
   {
@@ -2812,20 +2813,8 @@
    "injury": "ACTIVE",
    "proj": 9.8,
    "last_week": null,
-   "owned_pct": 62.3,
-   "owned_change": 1.11,
-   "outlook": ""
-  },
-  {
-   "id": -16002,
-   "name": "Bills D/ST",
-   "pos": "D/ST",
-   "team": "BUF",
-   "injury": "ACTIVE",
-   "proj": 7.5,
-   "last_week": null,
-   "owned_pct": 62.0,
-   "owned_change": 6.49,
+   "owned_pct": 63.0,
+   "owned_change": 1.88,
    "outlook": ""
   },
   {
@@ -2836,8 +2825,8 @@
    "injury": "ACTIVE",
    "proj": 7.8,
    "last_week": null,
-   "owned_pct": 57.5,
-   "owned_change": -1.38,
+   "owned_pct": 56.7,
+   "owned_change": -2.08,
    "outlook": ""
   },
   {
@@ -2848,8 +2837,8 @@
    "injury": "ACTIVE",
    "proj": 0.0,
    "last_week": null,
-   "owned_pct": 54.5,
-   "owned_change": -2.49,
+   "owned_pct": 53.5,
+   "owned_change": -3.19,
    "outlook": ""
   },
   {
@@ -2860,8 +2849,8 @@
    "injury": "ACTIVE",
    "proj": 7.2,
    "last_week": null,
-   "owned_pct": 48.2,
-   "owned_change": 1.42,
+   "owned_pct": 48.7,
+   "owned_change": 1.94,
    "outlook": ""
   },
   {
@@ -2872,32 +2861,20 @@
    "injury": "ACTIVE",
    "proj": 0.0,
    "last_week": null,
-   "owned_pct": 46.8,
-   "owned_change": -3.36,
+   "owned_pct": 45.0,
+   "owned_change": -4.75,
    "outlook": ""
   },
   {
-   "id": -16008,
-   "name": "Lions D/ST",
-   "pos": "D/ST",
-   "team": "DET",
+   "id": 4428718,
+   "name": "Tre Tucker",
+   "pos": "WR",
+   "team": "LV",
    "injury": "ACTIVE",
-   "proj": 5.1,
+   "proj": 0.0,
    "last_week": null,
-   "owned_pct": 46.5,
-   "owned_change": -0.52,
-   "outlook": ""
-  },
-  {
-   "id": -16021,
-   "name": "Eagles D/ST",
-   "pos": "D/ST",
-   "team": "PHI",
-   "injury": "ACTIVE",
-   "proj": 7.5,
-   "last_week": null,
-   "owned_pct": 43.3,
-   "owned_change": 16.88,
+   "owned_pct": 44.6,
+   "owned_change": -2.96,
    "outlook": ""
   },
   {
@@ -2908,20 +2885,20 @@
    "injury": "ACTIVE",
    "proj": 10.1,
    "last_week": null,
-   "owned_pct": 38.7,
-   "owned_change": 1.48,
+   "owned_pct": 40.5,
+   "owned_change": 3.31,
    "outlook": ""
   },
   {
-   "id": 4685261,
-   "name": "Germie Bernard",
-   "pos": "WR",
-   "team": "PIT",
+   "id": 5081335,
+   "name": "Drew Stevens",
+   "pos": "K",
+   "team": "WSH",
    "injury": "ACTIVE",
-   "proj": 7.0,
+   "proj": 10.6,
    "last_week": null,
-   "owned_pct": 35.9,
-   "owned_change": -1.79,
+   "owned_pct": 38.8,
+   "owned_change": 30.65,
    "outlook": ""
   },
   {
@@ -2932,8 +2909,20 @@
    "injury": "ACTIVE",
    "proj": 8.2,
    "last_week": null,
-   "owned_pct": 35.6,
-   "owned_change": 0.57,
+   "owned_pct": 35.8,
+   "owned_change": 0.83,
+   "outlook": ""
+  },
+  {
+   "id": 4685261,
+   "name": "Germie Bernard",
+   "pos": "WR",
+   "team": "PIT",
+   "injury": "ACTIVE",
+   "proj": 7.0,
+   "last_week": null,
+   "owned_pct": 35.1,
+   "owned_change": -2.35,
    "outlook": ""
   },
   {
@@ -2944,20 +2933,8 @@
    "injury": "ACTIVE",
    "proj": 7.2,
    "last_week": null,
-   "owned_pct": 35.2,
-   "owned_change": -0.53,
-   "outlook": ""
-  },
-  {
-   "id": 4035687,
-   "name": "Michael Pittman Jr.",
-   "pos": "WR",
-   "team": "PIT",
-   "injury": "ACTIVE",
-   "proj": 5.8,
-   "last_week": null,
-   "owned_pct": 35.0,
-   "owned_change": -1.33,
+   "owned_pct": 35.1,
+   "owned_change": -0.61,
    "outlook": ""
   },
   {
@@ -2968,8 +2945,32 @@
    "injury": "INJURY_RESERVE",
    "proj": 0.0,
    "last_week": null,
-   "owned_pct": 34.8,
-   "owned_change": -0.68,
+   "owned_pct": 34.5,
+   "owned_change": -0.84,
+   "outlook": ""
+  },
+  {
+   "id": 4035687,
+   "name": "Michael Pittman Jr.",
+   "pos": "WR",
+   "team": "PIT",
+   "injury": "ACTIVE",
+   "proj": 5.8,
+   "last_week": null,
+   "owned_pct": 34.4,
+   "owned_change": -1.41,
+   "outlook": ""
+  },
+  {
+   "id": 4360698,
+   "name": "Joe Milton III",
+   "pos": "QB",
+   "team": "PHI",
+   "injury": "ACTIVE",
+   "proj": 16.1,
+   "last_week": null,
+   "owned_pct": 33.8,
+   "owned_change": 28.73,
    "outlook": ""
   },
   {
@@ -2980,8 +2981,8 @@
    "injury": "ACTIVE",
    "proj": 15.3,
    "last_week": null,
-   "owned_pct": 33.5,
-   "owned_change": -2.05,
+   "owned_pct": 32.9,
+   "owned_change": -2.41,
    "outlook": ""
   },
   {
@@ -2992,8 +2993,8 @@
    "injury": "ACTIVE",
    "proj": 4.2,
    "last_week": null,
-   "owned_pct": 33.2,
-   "owned_change": -1.47,
+   "owned_pct": 32.6,
+   "owned_change": -1.9,
    "outlook": ""
   },
   {
@@ -3004,8 +3005,8 @@
    "injury": "QUESTIONABLE",
    "proj": 12.6,
    "last_week": null,
-   "owned_pct": 32.4,
-   "owned_change": -0.94,
+   "owned_pct": 32.1,
+   "owned_change": -1.14,
    "outlook": ""
   },
   {
@@ -3016,20 +3017,20 @@
    "injury": "ACTIVE",
    "proj": 9.1,
    "last_week": null,
-   "owned_pct": 32.3,
-   "owned_change": -1.52,
+   "owned_pct": 32.1,
+   "owned_change": -1.56,
    "outlook": ""
   },
   {
-   "id": 5081397,
-   "name": "Dylan Sampson",
-   "pos": "RB",
-   "team": "CLE",
-   "injury": "ACTIVE",
-   "proj": 9.3,
+   "id": 4723820,
+   "name": "Omar Cooper Jr.",
+   "pos": "WR",
+   "team": "NYJ",
+   "injury": "OUT",
+   "proj": 0.0,
    "last_week": null,
-   "owned_pct": 31.5,
-   "owned_change": -1.16,
+   "owned_pct": 31.1,
+   "owned_change": -3.12,
    "outlook": ""
   },
   {
@@ -3041,19 +3042,19 @@
    "proj": 7.2,
    "last_week": null,
    "owned_pct": 31.1,
-   "owned_change": -0.1,
+   "owned_change": -0.17,
    "outlook": ""
   },
   {
-   "id": 5081335,
-   "name": "Drew Stevens",
-   "pos": "K",
-   "team": "WSH",
+   "id": -16017,
+   "name": "Patriots D/ST",
+   "pos": "D/ST",
+   "team": "NE",
    "injury": "ACTIVE",
-   "proj": 10.6,
+   "proj": 3.6,
    "last_week": null,
-   "owned_pct": 30.4,
-   "owned_change": 22.4,
+   "owned_pct": 30.1,
+   "owned_change": -2.14,
    "outlook": ""
   },
   {
@@ -3064,8 +3065,8 @@
    "injury": "ACTIVE",
    "proj": 7.0,
    "last_week": null,
-   "owned_pct": 30.0,
-   "owned_change": 0.35,
+   "owned_pct": 30.1,
+   "owned_change": 0.47,
    "outlook": ""
   },
   {
@@ -3076,8 +3077,8 @@
    "injury": "QUESTIONABLE",
    "proj": 4.6,
    "last_week": null,
-   "owned_pct": 29.9,
-   "owned_change": -0.26,
+   "owned_pct": 29.7,
+   "owned_change": -0.39,
    "outlook": ""
   },
   {
@@ -3089,7 +3090,7 @@
    "proj": 8.6,
    "last_week": null,
    "owned_pct": 29.3,
-   "owned_change": -0.08,
+   "owned_change": -0.03,
    "outlook": ""
   },
   {
@@ -3100,20 +3101,8 @@
    "injury": "QUESTIONABLE",
    "proj": 4.8,
    "last_week": null,
-   "owned_pct": 29.3,
-   "owned_change": -1.35,
-   "outlook": ""
-  },
-  {
-   "id": 4249087,
-   "name": "Matt Gay",
-   "pos": "K",
-   "team": "LV",
-   "injury": "ACTIVE",
-   "proj": 0.0,
-   "last_week": null,
-   "owned_pct": 28.7,
-   "owned_change": -2.87,
+   "owned_pct": 28.6,
+   "owned_change": -1.87,
    "outlook": ""
   },
   {
@@ -3124,20 +3113,32 @@
    "injury": "INJURY_RESERVE",
    "proj": 0.0,
    "last_week": null,
-   "owned_pct": 28.5,
-   "owned_change": -0.26,
+   "owned_pct": 28.4,
+   "owned_change": -0.35,
    "outlook": ""
   },
   {
-   "id": 4360698,
-   "name": "Joe Milton III",
-   "pos": "QB",
-   "team": "PHI",
+   "id": 4249087,
+   "name": "Matt Gay",
+   "pos": "K",
+   "team": "LV",
    "injury": "ACTIVE",
-   "proj": 16.1,
+   "proj": 0.0,
    "last_week": null,
-   "owned_pct": 28.5,
-   "owned_change": 23.54,
+   "owned_pct": 27.0,
+   "owned_change": -4.43,
+   "outlook": ""
+  },
+  {
+   "id": -16019,
+   "name": "Giants D/ST",
+   "pos": "D/ST",
+   "team": "NYG",
+   "injury": "ACTIVE",
+   "proj": 3.3,
+   "last_week": null,
+   "owned_pct": 26.9,
+   "owned_change": -13.63,
    "outlook": ""
   },
   {
@@ -3148,20 +3149,20 @@
    "injury": "INJURY_RESERVE",
    "proj": 0.0,
    "last_week": null,
-   "owned_pct": 25.8,
-   "owned_change": -0.11,
+   "owned_pct": 25.7,
+   "owned_change": -0.15,
    "outlook": ""
   },
   {
-   "id": 2576925,
-   "name": "Darren Waller",
+   "id": 4429086,
+   "name": "Michael Mayer",
    "pos": "TE",
-   "team": "CAR",
+   "team": "LV",
    "injury": "ACTIVE",
-   "proj": 6.7,
+   "proj": 0.0,
    "last_week": null,
-   "owned_pct": 25.1,
-   "owned_change": -2.42,
+   "owned_pct": 25.4,
+   "owned_change": -3.47,
    "outlook": ""
   },
   {
@@ -3172,44 +3173,20 @@
    "injury": "INJURY_RESERVE",
    "proj": 0.0,
    "last_week": null,
-   "owned_pct": 25.1,
-   "owned_change": -0.21,
+   "owned_pct": 24.9,
+   "owned_change": -0.27,
    "outlook": ""
   },
   {
-   "id": 4569603,
-   "name": "Malik Washington",
-   "pos": "WR",
-   "team": "MIA",
-   "injury": "INJURY_RESERVE",
-   "proj": 0.0,
+   "id": 2576925,
+   "name": "Darren Waller",
+   "pos": "TE",
+   "team": "CAR",
+   "injury": "QUESTIONABLE",
+   "proj": 6.7,
    "last_week": null,
-   "owned_pct": 23.7,
-   "owned_change": -5.51,
-   "outlook": ""
-  },
-  {
-   "id": 3917315,
-   "name": "Kyler Murray",
-   "pos": "QB",
-   "team": "MIN",
-   "injury": "ACTIVE",
-   "proj": 0.0,
-   "last_week": null,
-   "owned_pct": 23.4,
-   "owned_change": -0.89,
-   "outlook": ""
-  },
-  {
-   "id": 4685415,
-   "name": "Travis Hunter",
-   "pos": "WR",
-   "team": "JAX",
-   "injury": "ACTIVE",
-   "proj": 4.7,
-   "last_week": null,
-   "owned_pct": 23.2,
-   "owned_change": -0.07,
+   "owned_pct": 24.2,
+   "owned_change": -3.14,
    "outlook": ""
   },
   {
@@ -3220,8 +3197,44 @@
    "injury": "ACTIVE",
    "proj": 16.6,
    "last_week": null,
-   "owned_pct": 22.0,
-   "owned_change": 1.13,
+   "owned_pct": 23.5,
+   "owned_change": 2.71,
+   "outlook": ""
+  },
+  {
+   "id": 4685415,
+   "name": "Travis Hunter",
+   "pos": "WR",
+   "team": "JAX",
+   "injury": "ACTIVE",
+   "proj": 4.7,
+   "last_week": null,
+   "owned_pct": 23.1,
+   "owned_change": -0.07,
+   "outlook": ""
+  },
+  {
+   "id": 3917315,
+   "name": "Kyler Murray",
+   "pos": "QB",
+   "team": "MIN",
+   "injury": "ACTIVE",
+   "proj": 0.0,
+   "last_week": null,
+   "owned_pct": 23.0,
+   "owned_change": -1.07,
+   "outlook": ""
+  },
+  {
+   "id": 4569603,
+   "name": "Malik Washington",
+   "pos": "WR",
+   "team": "MIA",
+   "injury": "INJURY_RESERVE",
+   "proj": 0.0,
+   "last_week": null,
+   "owned_pct": 21.7,
+   "owned_change": -5.98,
    "outlook": ""
   },
   {
@@ -3232,20 +3245,8 @@
    "injury": "ACTIVE",
    "proj": 4.8,
    "last_week": null,
-   "owned_pct": 21.0,
-   "owned_change": -0.26,
-   "outlook": ""
-  },
-  {
-   "id": 4576297,
-   "name": "AJ Barner",
-   "pos": "TE",
-   "team": "SEA",
-   "injury": "ACTIVE",
-   "proj": 9.5,
-   "last_week": null,
-   "owned_pct": 20.4,
-   "owned_change": 9.83,
+   "owned_pct": 20.9,
+   "owned_change": -0.35,
    "outlook": ""
   },
   {
@@ -3256,20 +3257,8 @@
    "injury": "ACTIVE",
    "proj": null,
    "last_week": null,
-   "owned_pct": 20.3,
-   "owned_change": 0.15,
-   "outlook": ""
-  },
-  {
-   "id": 4689114,
-   "name": "Jaxson Dart",
-   "pos": "QB",
-   "team": "NYG",
-   "injury": "INJURY_RESERVE",
-   "proj": 0.0,
-   "last_week": null,
-   "owned_pct": 19.4,
-   "owned_change": -0.09,
+   "owned_pct": 20.4,
+   "owned_change": 0.34,
    "outlook": ""
   },
   {
@@ -3280,8 +3269,20 @@
    "injury": "ACTIVE",
    "proj": 8.3,
    "last_week": null,
-   "owned_pct": 19.1,
-   "owned_change": 2.61,
+   "owned_pct": 19.8,
+   "owned_change": 3.33,
+   "outlook": ""
+  },
+  {
+   "id": 4689114,
+   "name": "Jaxson Dart",
+   "pos": "QB",
+   "team": "NYG",
+   "injury": "INJURY_RESERVE",
+   "proj": 0.0,
+   "last_week": null,
+   "owned_pct": 19.3,
+   "owned_change": -0.12,
    "outlook": ""
   },
   {
@@ -3292,8 +3293,20 @@
    "injury": "ACTIVE",
    "proj": 0.0,
    "last_week": null,
-   "owned_pct": 18.3,
-   "owned_change": -2.1,
+   "owned_pct": 17.6,
+   "owned_change": -2.45,
+   "outlook": ""
+  },
+  {
+   "id": -16024,
+   "name": "Chargers D/ST",
+   "pos": "D/ST",
+   "team": "LAC",
+   "injury": "ACTIVE",
+   "proj": 4.4,
+   "last_week": null,
+   "owned_pct": 17.6,
+   "owned_change": -3.65,
    "outlook": ""
   },
   {
@@ -3316,8 +3329,8 @@
    "injury": "INJURY_RESERVE",
    "proj": 0.0,
    "last_week": null,
-   "owned_pct": 16.5,
-   "owned_change": -0.09,
+   "owned_pct": 16.4,
+   "owned_change": -0.13,
    "outlook": ""
   },
   {
@@ -3329,7 +3342,7 @@
    "proj": 7.0,
    "last_week": null,
    "owned_pct": 16.4,
-   "owned_change": -0.12,
+   "owned_change": -0.14,
    "outlook": ""
   },
   {
@@ -3340,8 +3353,8 @@
    "injury": "INJURY_RESERVE",
    "proj": 0.0,
    "last_week": null,
-   "owned_pct": 16.0,
-   "owned_change": -0.32,
+   "owned_pct": 15.8,
+   "owned_change": -0.43,
    "outlook": ""
   },
   {
@@ -3352,20 +3365,8 @@
    "injury": "INJURY_RESERVE",
    "proj": 0.0,
    "last_week": null,
-   "owned_pct": 15.9,
-   "owned_change": -0.22,
-   "outlook": ""
-  },
-  {
-   "id": 8439,
-   "name": "Aaron Rodgers",
-   "pos": "QB",
-   "team": "FA",
-   "injury": "ACTIVE",
-   "proj": 0.0,
-   "last_week": null,
    "owned_pct": 15.8,
-   "owned_change": -2.51,
+   "owned_change": -0.28,
    "outlook": ""
   },
   {
@@ -3376,8 +3377,8 @@
    "injury": "QUESTIONABLE",
    "proj": 8.8,
    "last_week": null,
-   "owned_pct": 15.4,
-   "owned_change": -0.38,
+   "owned_pct": 15.3,
+   "owned_change": -0.42,
    "outlook": ""
   },
   {
@@ -3389,7 +3390,19 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 15.3,
-   "owned_change": -0.08,
+   "owned_change": -0.13,
+   "outlook": ""
+  },
+  {
+   "id": 8439,
+   "name": "Aaron Rodgers",
+   "pos": "QB",
+   "team": "FA",
+   "injury": "ACTIVE",
+   "proj": 0.0,
+   "last_week": null,
+   "owned_pct": 15.0,
+   "owned_change": -2.95,
    "outlook": ""
   },
   {
@@ -3400,20 +3413,8 @@
    "injury": "ACTIVE",
    "proj": 5.7,
    "last_week": null,
-   "owned_pct": 14.4,
-   "owned_change": -0.72,
-   "outlook": ""
-  },
-  {
-   "id": -16006,
-   "name": "Cowboys D/ST",
-   "pos": "D/ST",
-   "team": "DAL",
-   "injury": "ACTIVE",
-   "proj": 4.8,
-   "last_week": null,
-   "owned_pct": 14.2,
-   "owned_change": -1.89,
+   "owned_pct": 14.1,
+   "owned_change": -0.94,
    "outlook": ""
   },
   {
@@ -3424,20 +3425,20 @@
    "injury": "INJURY_RESERVE",
    "proj": 0.0,
    "last_week": null,
-   "owned_pct": 13.8,
-   "owned_change": -0.24,
+   "owned_pct": 13.7,
+   "owned_change": -0.3,
    "outlook": ""
   },
   {
-   "id": 4431431,
-   "name": "Corey Kiner",
-   "pos": "RB",
-   "team": "NE",
+   "id": -16006,
+   "name": "Cowboys D/ST",
+   "pos": "D/ST",
+   "team": "DAL",
    "injury": "ACTIVE",
-   "proj": 4.3,
+   "proj": 4.8,
    "last_week": null,
-   "owned_pct": 13.7,
-   "owned_change": -1.38,
+   "owned_pct": 13.3,
+   "owned_change": -2.61,
    "outlook": ""
   },
   {
@@ -3448,8 +3449,20 @@
    "injury": "ACTIVE",
    "proj": 0.0,
    "last_week": null,
-   "owned_pct": 13.5,
-   "owned_change": -0.5,
+   "owned_pct": 13.3,
+   "owned_change": -0.69,
+   "outlook": ""
+  },
+  {
+   "id": 4431431,
+   "name": "Corey Kiner",
+   "pos": "RB",
+   "team": "NE",
+   "injury": "ACTIVE",
+   "proj": 4.3,
+   "last_week": null,
+   "owned_pct": 13.1,
+   "owned_change": -1.77,
    "outlook": ""
   },
   {
@@ -3460,20 +3473,8 @@
    "injury": "ACTIVE",
    "proj": 4.2,
    "last_week": null,
-   "owned_pct": 13.4,
-   "owned_change": -0.7,
-   "outlook": ""
-  },
-  {
-   "id": 4569682,
-   "name": "Audric Estime",
-   "pos": "RB",
-   "team": "NO",
-   "injury": "ACTIVE",
-   "proj": 4.7,
-   "last_week": null,
-   "owned_pct": 12.5,
-   "owned_change": -0.88,
+   "owned_pct": 13.1,
+   "owned_change": -0.96,
    "outlook": ""
   },
   {
@@ -3484,80 +3485,20 @@
    "injury": "INJURY_RESERVE",
    "proj": 0.0,
    "last_week": null,
-   "owned_pct": 12.3,
-   "owned_change": -0.09,
+   "owned_pct": 12.4,
+   "owned_change": 0.06,
    "outlook": ""
   },
   {
-   "id": 3116406,
-   "name": "Tyreek Hill",
-   "pos": "WR",
-   "team": "FA",
-   "injury": "QUESTIONABLE",
-   "proj": null,
-   "last_week": null,
-   "owned_pct": 11.3,
-   "owned_change": -0.55,
-   "outlook": ""
-  },
-  {
-   "id": 2578570,
-   "name": "Jacoby Brissett",
-   "pos": "QB",
-   "team": "BAL",
-   "injury": "ACTIVE",
-   "proj": 0.0,
-   "last_week": null,
-   "owned_pct": 11.2,
-   "owned_change": -0.64,
-   "outlook": ""
-  },
-  {
-   "id": 4040761,
-   "name": "Devin Singletary",
+   "id": 4569682,
+   "name": "Audric Estime",
    "pos": "RB",
-   "team": "NYG",
+   "team": "NO",
    "injury": "ACTIVE",
-   "proj": 6.1,
+   "proj": 4.7,
    "last_week": null,
-   "owned_pct": 10.9,
-   "owned_change": 0.41,
-   "outlook": ""
-  },
-  {
-   "id": 4883647,
-   "name": "Elic Ayomanor",
-   "pos": "WR",
-   "team": "TEN",
-   "injury": "ACTIVE",
-   "proj": 7.0,
-   "last_week": null,
-   "owned_pct": 10.4,
-   "owned_change": -0.79,
-   "outlook": ""
-  },
-  {
-   "id": 4430968,
-   "name": "Kimani Vidal",
-   "pos": "RB",
-   "team": "LAC",
-   "injury": "DOUBTFUL",
-   "proj": 0.0,
-   "last_week": null,
-   "owned_pct": 9.8,
-   "owned_change": -1.07,
-   "outlook": ""
-  },
-  {
-   "id": 4428850,
-   "name": "Dontayvion Wicks",
-   "pos": "WR",
-   "team": "PHI",
-   "injury": "INJURY_RESERVE",
-   "proj": 0.0,
-   "last_week": null,
-   "owned_pct": 9.7,
-   "owned_change": -0.37,
+   "owned_pct": 12.2,
+   "owned_change": -1.17,
    "outlook": ""
   },
   {
@@ -3568,8 +3509,80 @@
    "injury": "ACTIVE",
    "proj": 8.1,
    "last_week": null,
-   "owned_pct": 9.7,
-   "owned_change": 2.63,
+   "owned_pct": 11.5,
+   "owned_change": 4.42,
+   "outlook": ""
+  },
+  {
+   "id": 4040761,
+   "name": "Devin Singletary",
+   "pos": "RB",
+   "team": "NYG",
+   "injury": "ACTIVE",
+   "proj": 6.1,
+   "last_week": null,
+   "owned_pct": 11.2,
+   "owned_change": 0.76,
+   "outlook": ""
+  },
+  {
+   "id": 3116406,
+   "name": "Tyreek Hill",
+   "pos": "WR",
+   "team": "FA",
+   "injury": "QUESTIONABLE",
+   "proj": null,
+   "last_week": null,
+   "owned_pct": 11.1,
+   "owned_change": -0.65,
+   "outlook": ""
+  },
+  {
+   "id": 2578570,
+   "name": "Jacoby Brissett",
+   "pos": "QB",
+   "team": "BAL",
+   "injury": "ACTIVE",
+   "proj": 0.0,
+   "last_week": null,
+   "owned_pct": 10.9,
+   "owned_change": -0.82,
+   "outlook": ""
+  },
+  {
+   "id": 4883647,
+   "name": "Elic Ayomanor",
+   "pos": "WR",
+   "team": "TEN",
+   "injury": "ACTIVE",
+   "proj": 7.0,
+   "last_week": null,
+   "owned_pct": 10.1,
+   "owned_change": -1.06,
+   "outlook": ""
+  },
+  {
+   "id": 4428850,
+   "name": "Dontayvion Wicks",
+   "pos": "WR",
+   "team": "PHI",
+   "injury": "INJURY_RESERVE",
+   "proj": 0.0,
+   "last_week": null,
+   "owned_pct": 9.5,
+   "owned_change": -0.48,
+   "outlook": ""
+  },
+  {
+   "id": 4430968,
+   "name": "Kimani Vidal",
+   "pos": "RB",
+   "team": "LAC",
+   "injury": "DOUBTFUL",
+   "proj": 0.0,
+   "last_week": null,
+   "owned_pct": 9.3,
+   "owned_change": -1.3,
    "outlook": ""
   },
   {
@@ -3580,20 +3593,8 @@
    "injury": "ACTIVE",
    "proj": 9.1,
    "last_week": null,
-   "owned_pct": 9.3,
-   "owned_change": -0.78,
-   "outlook": ""
-  },
-  {
-   "id": 2573401,
-   "name": "Tyler Higbee",
-   "pos": "TE",
-   "team": "LAR",
-   "injury": "QUESTIONABLE",
-   "proj": 6.1,
-   "last_week": null,
-   "owned_pct": 8.3,
-   "owned_change": -1.18,
+   "owned_pct": 9.0,
+   "owned_change": -1.07,
    "outlook": ""
   },
   {
@@ -3604,20 +3605,20 @@
    "injury": "ACTIVE",
    "proj": 13.9,
    "last_week": null,
-   "owned_pct": 8.3,
-   "owned_change": -0.02,
+   "owned_pct": 8.5,
+   "owned_change": 0.22,
    "outlook": ""
   },
   {
-   "id": 3917792,
-   "name": "Daniel Jones",
-   "pos": "QB",
-   "team": "ATL",
+   "id": 2573401,
+   "name": "Tyler Higbee",
+   "pos": "TE",
+   "team": "LAR",
    "injury": "ACTIVE",
-   "proj": 0.0,
+   "proj": 6.1,
    "last_week": null,
-   "owned_pct": 7.8,
-   "owned_change": -0.19,
+   "owned_pct": 8.0,
+   "owned_change": -1.36,
    "outlook": ""
   },
   {
@@ -3629,31 +3630,19 @@
    "proj": 7.6,
    "last_week": null,
    "owned_pct": 7.7,
-   "owned_change": 0.03,
+   "owned_change": 0.15,
    "outlook": ""
   },
   {
-   "id": 4570037,
-   "name": "Terrance Ferguson",
-   "pos": "TE",
-   "team": "LAR",
-   "injury": "INJURY_RESERVE",
+   "id": 3917792,
+   "name": "Daniel Jones",
+   "pos": "QB",
+   "team": "ATL",
+   "injury": "ACTIVE",
    "proj": 0.0,
    "last_week": null,
-   "owned_pct": 7.5,
-   "owned_change": -0.58,
-   "outlook": ""
-  },
-  {
-   "id": 4600981,
-   "name": "Pat Bryant",
-   "pos": "WR",
-   "team": "DEN",
-   "injury": "ACTIVE",
-   "proj": 6.8,
-   "last_week": null,
-   "owned_pct": 7.5,
-   "owned_change": -0.75,
+   "owned_pct": 7.7,
+   "owned_change": -0.24,
    "outlook": ""
   },
   {
@@ -3664,32 +3653,8 @@
    "injury": "INJURY_RESERVE",
    "proj": 0.0,
    "last_week": null,
-   "owned_pct": 7.5,
-   "owned_change": -0.05,
-   "outlook": ""
-  },
-  {
-   "id": 4360238,
-   "name": "Dameon Pierce",
-   "pos": "RB",
-   "team": "PHI",
-   "injury": "ACTIVE",
-   "proj": 0.0,
-   "last_week": null,
-   "owned_pct": 7.3,
-   "owned_change": -0.58,
-   "outlook": ""
-  },
-  {
-   "id": 4431268,
-   "name": "Chimere Dike",
-   "pos": "WR",
-   "team": "TEN",
-   "injury": "ACTIVE",
-   "proj": 9.7,
-   "last_week": null,
-   "owned_pct": 7.3,
-   "owned_change": 2.37,
+   "owned_pct": 7.4,
+   "owned_change": -0.06,
    "outlook": ""
   },
   {
@@ -3700,8 +3665,56 @@
    "injury": "QUESTIONABLE",
    "proj": 8.7,
    "last_week": null,
+   "owned_pct": 7.4,
+   "owned_change": 0.35,
+   "outlook": ""
+  },
+  {
+   "id": 4570037,
+   "name": "Terrance Ferguson",
+   "pos": "TE",
+   "team": "LAR",
+   "injury": "INJURY_RESERVE",
+   "proj": 0.0,
+   "last_week": null,
+   "owned_pct": 7.3,
+   "owned_change": -0.54,
+   "outlook": ""
+  },
+  {
+   "id": 4600981,
+   "name": "Pat Bryant",
+   "pos": "WR",
+   "team": "DEN",
+   "injury": "ACTIVE",
+   "proj": 6.8,
+   "last_week": null,
    "owned_pct": 7.2,
-   "owned_change": 0.14,
+   "owned_change": -0.95,
+   "outlook": ""
+  },
+  {
+   "id": 4360238,
+   "name": "Dameon Pierce",
+   "pos": "RB",
+   "team": "PHI",
+   "injury": "ACTIVE",
+   "proj": 0.0,
+   "last_week": null,
+   "owned_pct": 7.0,
+   "owned_change": -0.61,
+   "outlook": ""
+  },
+  {
+   "id": 4367209,
+   "name": "Greg Dulcich",
+   "pos": "TE",
+   "team": "MIA",
+   "injury": "ACTIVE",
+   "proj": 7.4,
+   "last_week": null,
+   "owned_pct": 6.8,
+   "owned_change": 4.62,
    "outlook": ""
   },
   {
@@ -3712,8 +3725,8 @@
    "injury": "DOUBTFUL",
    "proj": 0.0,
    "last_week": null,
-   "owned_pct": 7.0,
-   "owned_change": -0.86,
+   "owned_pct": 6.6,
+   "owned_change": -1.1,
    "outlook": ""
   },
   {
@@ -3725,7 +3738,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 6.5,
-   "owned_change": -0.19,
+   "owned_change": -0.24,
    "outlook": ""
   },
   {
@@ -3733,11 +3746,23 @@
    "name": "Mac Jones",
    "pos": "QB",
    "team": "SF",
-   "injury": "ACTIVE",
+   "injury": "QUESTIONABLE",
    "proj": 0.0,
    "last_week": null,
-   "owned_pct": 6.2,
-   "owned_change": -0.76,
+   "owned_pct": 5.9,
+   "owned_change": -0.88,
+   "outlook": ""
+  },
+  {
+   "id": 4431545,
+   "name": "Will Shipley",
+   "pos": "RB",
+   "team": "PHI",
+   "injury": "ACTIVE",
+   "proj": 5.2,
+   "last_week": null,
+   "owned_pct": 5.8,
+   "owned_change": 2.88,
    "outlook": ""
   },
   {
@@ -3748,8 +3773,20 @@
    "injury": "ACTIVE",
    "proj": 6.4,
    "last_week": null,
-   "owned_pct": 5.9,
-   "owned_change": -0.78,
+   "owned_pct": 5.7,
+   "owned_change": -0.92,
+   "outlook": ""
+  },
+  {
+   "id": 4430802,
+   "name": "Darnell Washington",
+   "pos": "TE",
+   "team": "PIT",
+   "injury": "ACTIVE",
+   "proj": 5.2,
+   "last_week": null,
+   "owned_pct": 5.5,
+   "owned_change": -0.51,
    "outlook": ""
   },
   {
@@ -3760,68 +3797,8 @@
    "injury": "ACTIVE",
    "proj": 3.3,
    "last_week": null,
-   "owned_pct": 5.9,
-   "owned_change": -1.03,
-   "outlook": ""
-  },
-  {
-   "id": 3924327,
-   "name": "Drew Lock",
-   "pos": "QB",
-   "team": "SEA",
-   "injury": "INJURY_RESERVE",
-   "proj": 0.0,
-   "last_week": null,
-   "owned_pct": 5.9,
-   "owned_change": -0.79,
-   "outlook": ""
-  },
-  {
-   "id": 4819231,
-   "name": "Kaleb Johnson",
-   "pos": "RB",
-   "team": "GB",
-   "injury": "ACTIVE",
-   "proj": 3.2,
-   "last_week": null,
-   "owned_pct": 5.8,
-   "owned_change": -1.0,
-   "outlook": ""
-  },
-  {
-   "id": 4242512,
-   "name": "Malik Willis",
-   "pos": "QB",
-   "team": "MIA",
-   "injury": "INJURY_RESERVE",
-   "proj": 0.0,
-   "last_week": null,
    "owned_pct": 5.5,
-   "owned_change": -0.14,
-   "outlook": ""
-  },
-  {
-   "id": 4568263,
-   "name": "Ryan Fitzgerald",
-   "pos": "K",
-   "team": "CAR",
-   "injury": "ACTIVE",
-   "proj": 7.3,
-   "last_week": null,
-   "owned_pct": 5.5,
-   "owned_change": -0.1,
-   "outlook": ""
-  },
-  {
-   "id": 4367209,
-   "name": "Greg Dulcich",
-   "pos": "TE",
-   "team": "MIA",
-   "injury": "ACTIVE",
-   "proj": 7.4,
-   "last_week": null,
-   "owned_pct": 5.5,
-   "owned_change": 3.26,
+   "owned_change": -1.28,
    "outlook": ""
   },
   {
@@ -3833,19 +3810,55 @@
    "proj": 8.0,
    "last_week": null,
    "owned_pct": 5.5,
-   "owned_change": 0.05,
+   "owned_change": 0.1,
    "outlook": ""
   },
   {
-   "id": 4603186,
-   "name": "Jack Bech",
-   "pos": "WR",
-   "team": "LV",
-   "injury": "ACTIVE",
+   "id": 3924327,
+   "name": "Drew Lock",
+   "pos": "QB",
+   "team": "SEA",
+   "injury": "INJURY_RESERVE",
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 5.5,
-   "owned_change": -2.99,
+   "owned_change": -1.08,
+   "outlook": ""
+  },
+  {
+   "id": 4242512,
+   "name": "Malik Willis",
+   "pos": "QB",
+   "team": "MIA",
+   "injury": "INJURY_RESERVE",
+   "proj": 0.0,
+   "last_week": null,
+   "owned_pct": 5.5,
+   "owned_change": -0.15,
+   "outlook": ""
+  },
+  {
+   "id": 4568263,
+   "name": "Ryan Fitzgerald",
+   "pos": "K",
+   "team": "CAR",
+   "injury": "ACTIVE",
+   "proj": 7.3,
+   "last_week": null,
+   "owned_pct": 5.5,
+   "owned_change": -0.15,
+   "outlook": ""
+  },
+  {
+   "id": 4819231,
+   "name": "Kaleb Johnson",
+   "pos": "RB",
+   "team": "GB",
+   "injury": "ACTIVE",
+   "proj": 3.2,
+   "last_week": null,
+   "owned_pct": 5.5,
+   "owned_change": -1.2,
    "outlook": ""
   },
   {
@@ -3856,56 +3869,8 @@
    "injury": "ACTIVE",
    "proj": 7.2,
    "last_week": null,
-   "owned_pct": 5.2,
-   "owned_change": -0.1,
-   "outlook": ""
-  },
-  {
-   "id": 4870847,
-   "name": "Ja'Kobi Lane",
-   "pos": "WR",
-   "team": "BAL",
-   "injury": "ACTIVE",
-   "proj": 0.0,
-   "last_week": null,
-   "owned_pct": 5.0,
-   "owned_change": -0.48,
-   "outlook": ""
-  },
-  {
-   "id": 4431545,
-   "name": "Will Shipley",
-   "pos": "RB",
-   "team": "PHI",
-   "injury": "ACTIVE",
-   "proj": 5.2,
-   "last_week": null,
-   "owned_pct": 4.9,
-   "owned_change": 2.02,
-   "outlook": ""
-  },
-  {
-   "id": 4362478,
-   "name": "Emari Demercado",
-   "pos": "RB",
-   "team": "HOU",
-   "injury": "ACTIVE",
-   "proj": 0.0,
-   "last_week": null,
-   "owned_pct": 4.8,
-   "owned_change": -0.8,
-   "outlook": ""
-  },
-  {
-   "id": 4599739,
-   "name": "Kendre Miller",
-   "pos": "RB",
-   "team": "FA",
-   "injury": "ACTIVE",
-   "proj": 0.0,
-   "last_week": null,
-   "owned_pct": 4.7,
-   "owned_change": -0.22,
+   "owned_pct": 5.1,
+   "owned_change": -0.12,
    "outlook": ""
   },
   {
@@ -3916,8 +3881,80 @@
    "injury": "INJURY_RESERVE",
    "proj": 0.0,
    "last_week": null,
+   "owned_pct": 4.9,
+   "owned_change": 0.48,
+   "outlook": ""
+  },
+  {
+   "id": 4870847,
+   "name": "Ja'Kobi Lane",
+   "pos": "WR",
+   "team": "BAL",
+   "injury": "ACTIVE",
+   "proj": 0.0,
+   "last_week": null,
+   "owned_pct": 4.8,
+   "owned_change": -0.56,
+   "outlook": ""
+  },
+  {
+   "id": 4603186,
+   "name": "Jack Bech",
+   "pos": "WR",
+   "team": "LV",
+   "injury": "ACTIVE",
+   "proj": 0.0,
+   "last_week": null,
+   "owned_pct": 4.7,
+   "owned_change": -3.22,
+   "outlook": ""
+  },
+  {
+   "id": 4432762,
+   "name": "Shedeur Sanders",
+   "pos": "QB",
+   "team": "CLE",
+   "injury": "ACTIVE",
+   "proj": 13.1,
+   "last_week": null,
+   "owned_pct": 4.6,
+   "owned_change": 3.45,
+   "outlook": ""
+  },
+  {
+   "id": 4599739,
+   "name": "Kendre Miller",
+   "pos": "RB",
+   "team": "FA",
+   "injury": "ACTIVE",
+   "proj": 0.0,
+   "last_week": null,
+   "owned_pct": 4.6,
+   "owned_change": -0.29,
+   "outlook": ""
+  },
+  {
+   "id": 4362478,
+   "name": "Emari Demercado",
+   "pos": "RB",
+   "team": "HOU",
+   "injury": "ACTIVE",
+   "proj": 0.0,
+   "last_week": null,
    "owned_pct": 4.5,
-   "owned_change": 0.12,
+   "owned_change": -1.02,
+   "outlook": ""
+  },
+  {
+   "id": 3050478,
+   "name": "Jake Elliott",
+   "pos": "K",
+   "team": "PHI",
+   "injury": "ACTIVE",
+   "proj": 8.1,
+   "last_week": null,
+   "owned_pct": 4.5,
+   "owned_change": 0.85,
    "outlook": ""
   },
   {
@@ -3928,8 +3965,8 @@
    "injury": "ACTIVE",
    "proj": 0.0,
    "last_week": null,
-   "owned_pct": 4.3,
-   "owned_change": 0.06,
+   "owned_pct": 4.4,
+   "owned_change": 0.19,
    "outlook": ""
   },
   {
@@ -3941,31 +3978,19 @@
    "proj": 5.2,
    "last_week": null,
    "owned_pct": 4.3,
-   "owned_change": -0.07,
+   "owned_change": -0.09,
    "outlook": ""
   },
   {
-   "id": 3930086,
-   "name": "Dawson Knox",
-   "pos": "TE",
-   "team": "BUF",
-   "injury": "ACTIVE",
-   "proj": 3.8,
+   "id": 4360516,
+   "name": "Tyrone Tracy Jr.",
+   "pos": "RB",
+   "team": "NYG",
+   "injury": "INJURY_RESERVE",
+   "proj": 0.0,
    "last_week": null,
-   "owned_pct": 4.2,
-   "owned_change": -0.56,
-   "outlook": ""
-  },
-  {
-   "id": 3050478,
-   "name": "Jake Elliott",
-   "pos": "K",
-   "team": "PHI",
-   "injury": "ACTIVE",
-   "proj": 8.1,
-   "last_week": null,
-   "owned_pct": 4.2,
-   "owned_change": 0.52,
+   "owned_pct": 4.1,
+   "owned_change": 1.14,
    "outlook": ""
   },
   {
@@ -3977,43 +4002,19 @@
    "proj": 4.0,
    "last_week": null,
    "owned_pct": 4.1,
-   "owned_change": -0.19,
+   "owned_change": -0.25,
    "outlook": ""
   },
   {
-   "id": 4360516,
-   "name": "Tyrone Tracy Jr.",
-   "pos": "RB",
-   "team": "NYG",
-   "injury": "INJURY_RESERVE",
-   "proj": 0.0,
-   "last_week": null,
-   "owned_pct": 3.6,
-   "owned_change": 0.66,
-   "outlook": ""
-  },
-  {
-   "id": 4432762,
-   "name": "Shedeur Sanders",
-   "pos": "QB",
-   "team": "CLE",
+   "id": 3930086,
+   "name": "Dawson Knox",
+   "pos": "TE",
+   "team": "BUF",
    "injury": "ACTIVE",
-   "proj": 13.1,
+   "proj": 3.8,
    "last_week": null,
-   "owned_pct": 3.6,
-   "owned_change": 2.47,
-   "outlook": ""
-  },
-  {
-   "id": 3886598,
-   "name": "Jauan Jennings",
-   "pos": "WR",
-   "team": "MIN",
-   "injury": "ACTIVE",
-   "proj": 0.0,
-   "last_week": null,
-   "owned_pct": 3.6,
-   "owned_change": -0.73,
+   "owned_pct": 4.0,
+   "owned_change": -0.68,
    "outlook": ""
   },
   {
@@ -4024,32 +4025,20 @@
    "injury": "ACTIVE",
    "proj": 7.1,
    "last_week": null,
-   "owned_pct": 3.2,
-   "owned_change": 0.2,
+   "owned_pct": 3.4,
+   "owned_change": 0.34,
    "outlook": ""
   },
   {
-   "id": 4586312,
-   "name": "Jaylin Noel",
+   "id": 3886598,
+   "name": "Jauan Jennings",
    "pos": "WR",
-   "team": "HOU",
-   "injury": "INJURY_RESERVE",
-   "proj": 0.0,
-   "last_week": null,
-   "owned_pct": 3.2,
-   "owned_change": -0.08,
-   "outlook": ""
-  },
-  {
-   "id": -16013,
-   "name": "Raiders D/ST",
-   "pos": "D/ST",
-   "team": "LV",
+   "team": "MIN",
    "injury": "ACTIVE",
    "proj": 0.0,
    "last_week": null,
-   "owned_pct": 3.2,
-   "owned_change": -0.2,
+   "owned_pct": 3.3,
+   "owned_change": -0.78,
    "outlook": ""
   },
   {
@@ -4061,7 +4050,43 @@
    "proj": 7.9,
    "last_week": null,
    "owned_pct": 3.2,
-   "owned_change": -0.15,
+   "owned_change": -0.02,
+   "outlook": ""
+  },
+  {
+   "id": 4586312,
+   "name": "Jaylin Noel",
+   "pos": "WR",
+   "team": "HOU",
+   "injury": "INJURY_RESERVE",
+   "proj": 0.0,
+   "last_week": null,
+   "owned_pct": 3.2,
+   "owned_change": -0.09,
+   "outlook": ""
+  },
+  {
+   "id": 15683,
+   "name": "Justin Tucker",
+   "pos": "K",
+   "team": "KC",
+   "injury": "ACTIVE",
+   "proj": 7.6,
+   "last_week": null,
+   "owned_pct": 3.2,
+   "owned_change": 2.8,
+   "outlook": ""
+  },
+  {
+   "id": -16013,
+   "name": "Raiders D/ST",
+   "pos": "D/ST",
+   "team": "LV",
+   "injury": "ACTIVE",
+   "proj": 0.0,
+   "last_week": null,
+   "owned_pct": 3.1,
+   "owned_change": -0.24,
    "outlook": ""
   },
   {
@@ -4069,11 +4094,23 @@
    "name": "Roschon Johnson",
    "pos": "RB",
    "team": "CHI",
-   "injury": "QUESTIONABLE",
+   "injury": "ACTIVE",
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 3.1,
-   "owned_change": -0.09,
+   "owned_change": -0.13,
+   "outlook": ""
+  },
+  {
+   "id": 3124084,
+   "name": "Joey Slye",
+   "pos": "K",
+   "team": "TEN",
+   "injury": "ACTIVE",
+   "proj": 9.3,
+   "last_week": null,
+   "owned_pct": 3.0,
+   "owned_change": 1.86,
    "outlook": ""
   },
   {
@@ -4084,8 +4121,8 @@
    "injury": "ACTIVE",
    "proj": 5.5,
    "last_week": null,
-   "owned_pct": 3.0,
-   "owned_change": -0.45,
+   "owned_pct": 2.9,
+   "owned_change": -0.51,
    "outlook": ""
   },
   {
@@ -4097,7 +4134,19 @@
    "proj": 4.7,
    "last_week": null,
    "owned_pct": 2.9,
-   "owned_change": 0.01,
+   "owned_change": 0.05,
+   "outlook": ""
+  },
+  {
+   "id": 3116407,
+   "name": "Mason Rudolph",
+   "pos": "QB",
+   "team": "PIT",
+   "injury": "ACTIVE",
+   "proj": 13.6,
+   "last_week": null,
+   "owned_pct": 2.7,
+   "owned_change": 0.39,
    "outlook": ""
   },
   {
@@ -4109,31 +4158,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 2.7,
-   "owned_change": -0.05,
-   "outlook": ""
-  },
-  {
-   "id": 3116407,
-   "name": "Mason Rudolph",
-   "pos": "QB",
-   "team": "PIT",
-   "injury": "ACTIVE",
-   "proj": 13.6,
-   "last_week": null,
-   "owned_pct": 2.5,
-   "owned_change": 0.19,
-   "outlook": ""
-  },
-  {
-   "id": 4361409,
-   "name": "Jahan Dotson",
-   "pos": "WR",
-   "team": "ATL",
-   "injury": "QUESTIONABLE",
-   "proj": 7.8,
-   "last_week": null,
-   "owned_pct": 2.5,
-   "owned_change": -0.08,
+   "owned_change": -0.07,
    "outlook": ""
   },
   {
@@ -4144,20 +4169,20 @@
    "injury": "ACTIVE",
    "proj": 6.0,
    "last_week": null,
-   "owned_pct": 2.4,
-   "owned_change": 0.07,
+   "owned_pct": 2.5,
+   "owned_change": 0.18,
    "outlook": ""
   },
   {
-   "id": 15683,
-   "name": "Justin Tucker",
-   "pos": "K",
-   "team": "KC",
-   "injury": "ACTIVE",
-   "proj": 7.6,
+   "id": 4361409,
+   "name": "Jahan Dotson",
+   "pos": "WR",
+   "team": "ATL",
+   "injury": "QUESTIONABLE",
+   "proj": 7.8,
    "last_week": null,
    "owned_pct": 2.4,
-   "owned_change": 2.04,
+   "owned_change": -0.1,
    "outlook": ""
   },
   {
@@ -4169,7 +4194,7 @@
    "proj": 4.0,
    "last_week": null,
    "owned_pct": 2.4,
-   "owned_change": -0.03,
+   "owned_change": -0.04,
    "outlook": ""
   },
   {
@@ -4181,7 +4206,7 @@
    "proj": 2.0,
    "last_week": null,
    "owned_pct": 2.3,
-   "owned_change": -0.03,
+   "owned_change": -0.04,
    "outlook": ""
   },
   {
@@ -4192,8 +4217,8 @@
    "injury": "QUESTIONABLE",
    "proj": 1.5,
    "last_week": null,
-   "owned_pct": 2.3,
-   "owned_change": -0.05,
+   "owned_pct": 2.2,
+   "owned_change": -0.06,
    "outlook": ""
   },
   {
@@ -4205,7 +4230,7 @@
    "proj": 4.5,
    "last_week": null,
    "owned_pct": 2.2,
-   "owned_change": -0.06,
+   "owned_change": -0.05,
    "outlook": ""
   },
   {
@@ -4217,7 +4242,7 @@
    "proj": 5.3,
    "last_week": null,
    "owned_pct": 2.2,
-   "owned_change": -0.04,
+   "owned_change": -0.05,
    "outlook": ""
   },
   {
@@ -4229,19 +4254,31 @@
    "proj": 2.8,
    "last_week": null,
    "owned_pct": 2.0,
-   "owned_change": -0.03,
+   "owned_change": -0.04,
    "outlook": ""
   },
   {
-   "id": 3124084,
-   "name": "Joey Slye",
-   "pos": "K",
-   "team": "TEN",
+   "id": 4912274,
+   "name": "Sione Vaki",
+   "pos": "RB",
+   "team": "DET",
    "injury": "ACTIVE",
-   "proj": 9.3,
+   "proj": 5.4,
+   "last_week": null,
+   "owned_pct": 2.0,
+   "owned_change": 0.34,
+   "outlook": ""
+  },
+  {
+   "id": -16022,
+   "name": "Cardinals D/ST",
+   "pos": "D/ST",
+   "team": "ARI",
+   "injury": "ACTIVE",
+   "proj": 6.4,
    "last_week": null,
    "owned_pct": 1.9,
-   "owned_change": 0.79,
+   "owned_change": 1.42,
    "outlook": ""
   },
   {
@@ -4253,19 +4290,7 @@
    "proj": 3.4,
    "last_week": null,
    "owned_pct": 1.9,
-   "owned_change": -0.07,
-   "outlook": ""
-  },
-  {
-   "id": 4241555,
-   "name": "Elijah Mitchell",
-   "pos": "RB",
-   "team": "FA",
-   "injury": "ACTIVE",
-   "proj": 0.0,
-   "last_week": null,
-   "owned_pct": 1.9,
-   "owned_change": -0.21,
+   "owned_change": -0.09,
    "outlook": ""
   },
   {
@@ -4276,32 +4301,8 @@
    "injury": "ACTIVE",
    "proj": 2.1,
    "last_week": null,
-   "owned_pct": 1.9,
-   "owned_change": -0.11,
-   "outlook": ""
-  },
-  {
-   "id": 4912274,
-   "name": "Sione Vaki",
-   "pos": "RB",
-   "team": "DET",
-   "injury": "ACTIVE",
-   "proj": 5.4,
-   "last_week": null,
-   "owned_pct": 1.9,
-   "owned_change": 0.21,
-   "outlook": ""
-  },
-  {
-   "id": 4608810,
-   "name": "Tez Johnson",
-   "pos": "WR",
-   "team": "TB",
-   "injury": "ACTIVE",
-   "proj": 5.3,
-   "last_week": null,
    "owned_pct": 1.8,
-   "owned_change": -0.09,
+   "owned_change": -0.12,
    "outlook": ""
   },
   {
@@ -4313,7 +4314,31 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 1.8,
-   "owned_change": 0.0,
+   "owned_change": -0.01,
+   "outlook": ""
+  },
+  {
+   "id": 4608810,
+   "name": "Tez Johnson",
+   "pos": "WR",
+   "team": "TB",
+   "injury": "ACTIVE",
+   "proj": 5.3,
+   "last_week": null,
+   "owned_pct": 1.8,
+   "owned_change": -0.11,
+   "outlook": ""
+  },
+  {
+   "id": 4241555,
+   "name": "Elijah Mitchell",
+   "pos": "RB",
+   "team": "FA",
+   "injury": "ACTIVE",
+   "proj": 0.0,
+   "last_week": null,
+   "owned_pct": 1.8,
+   "owned_change": -0.3,
    "outlook": ""
   },
   {
@@ -4325,19 +4350,19 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 1.8,
-   "owned_change": -0.04,
+   "owned_change": -0.06,
    "outlook": ""
   },
   {
-   "id": 3043116,
-   "name": "Demarcus Robinson",
-   "pos": "WR",
-   "team": "SF",
+   "id": 4240391,
+   "name": "Tommy DeVito",
+   "pos": "QB",
+   "team": "NE",
    "injury": "ACTIVE",
-   "proj": 0.0,
+   "proj": 13.0,
    "last_week": null,
    "owned_pct": 1.6,
-   "owned_change": -0.12,
+   "owned_change": 0.2,
    "outlook": ""
   },
   {
@@ -4349,7 +4374,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 1.6,
-   "owned_change": 0.0,
+   "owned_change": -0.01,
    "outlook": ""
   },
   {
@@ -4361,19 +4386,19 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 1.6,
-   "owned_change": -0.04,
+   "owned_change": -0.05,
    "outlook": ""
   },
   {
-   "id": 4240391,
-   "name": "Tommy DeVito",
-   "pos": "QB",
-   "team": "NE",
+   "id": 3043116,
+   "name": "Demarcus Robinson",
+   "pos": "WR",
+   "team": "SF",
    "injury": "ACTIVE",
-   "proj": 13.0,
+   "proj": 0.0,
    "last_week": null,
-   "owned_pct": 1.5,
-   "owned_change": 0.09,
+   "owned_pct": 1.6,
+   "owned_change": -0.16,
    "outlook": ""
   },
   {
@@ -4389,15 +4414,15 @@
    "outlook": ""
   },
   {
-   "id": 16339,
-   "name": "Brandon McManus",
-   "pos": "K",
-   "team": "LAR",
+   "id": 3676833,
+   "name": "KaVontae Turpin",
+   "pos": "WR",
+   "team": "DAL",
    "injury": "ACTIVE",
-   "proj": 8.0,
+   "proj": 3.1,
    "last_week": null,
-   "owned_pct": 1.5,
-   "owned_change": 1.0,
+   "owned_pct": 1.4,
+   "owned_change": 0.33,
    "outlook": ""
   },
   {
@@ -4409,7 +4434,7 @@
    "proj": 2.5,
    "last_week": null,
    "owned_pct": 1.4,
-   "owned_change": 0.0,
+   "owned_change": 0.01,
    "outlook": ""
   },
   {
@@ -4422,18 +4447,6 @@
    "last_week": null,
    "owned_pct": 1.4,
    "owned_change": -0.02,
-   "outlook": ""
-  },
-  {
-   "id": 3676833,
-   "name": "KaVontae Turpin",
-   "pos": "WR",
-   "team": "DAL",
-   "injury": "ACTIVE",
-   "proj": 3.1,
-   "last_week": null,
-   "owned_pct": 1.4,
-   "owned_change": 0.27,
    "outlook": ""
   },
   {
@@ -4457,7 +4470,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 1.2,
-   "owned_change": -0.06,
+   "owned_change": -0.07,
    "outlook": ""
   },
   {
@@ -4469,7 +4482,7 @@
    "proj": 2.9,
    "last_week": null,
    "owned_pct": 1.2,
-   "owned_change": -0.06,
+   "owned_change": -0.08,
    "outlook": ""
   },
   {
@@ -4481,7 +4494,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 1.1,
-   "owned_change": -0.03,
+   "owned_change": -0.04,
    "outlook": ""
   },
   {
@@ -4493,7 +4506,7 @@
    "proj": 1.9,
    "last_week": null,
    "owned_pct": 1.1,
-   "owned_change": -0.03,
+   "owned_change": -0.04,
    "outlook": ""
   },
   {
@@ -4504,8 +4517,8 @@
    "injury": "ACTIVE",
    "proj": 9.6,
    "last_week": null,
-   "owned_pct": 1.1,
-   "owned_change": -0.09,
+   "owned_pct": 1.0,
+   "owned_change": -0.11,
    "outlook": ""
   },
   {
@@ -4517,19 +4530,7 @@
    "proj": 5.8,
    "last_week": null,
    "owned_pct": 1.0,
-   "owned_change": 0.01,
-   "outlook": ""
-  },
-  {
-   "id": -16022,
-   "name": "Cardinals D/ST",
-   "pos": "D/ST",
-   "team": "ARI",
-   "injury": "ACTIVE",
-   "proj": 6.4,
-   "last_week": null,
-   "owned_pct": 1.0,
-   "owned_change": 0.51,
+   "owned_change": 0.02,
    "outlook": ""
   },
   {
@@ -4537,7 +4538,7 @@
    "name": "Zachariah Branch",
    "pos": "WR",
    "team": "ATL",
-   "injury": "QUESTIONABLE",
+   "injury": "ACTIVE",
    "proj": 2.4,
    "last_week": null,
    "owned_pct": 1.0,
@@ -4545,11 +4546,23 @@
    "outlook": ""
   },
   {
+   "id": 4430841,
+   "name": "Carson Beck",
+   "pos": "QB",
+   "team": "ARI",
+   "injury": "DOUBTFUL",
+   "proj": 12.9,
+   "last_week": null,
+   "owned_pct": 0.9,
+   "owned_change": 0.09,
+   "outlook": ""
+  },
+  {
    "id": 3123076,
    "name": "David Njoku",
    "pos": "TE",
    "team": "LAC",
-   "injury": "ACTIVE",
+   "injury": "QUESTIONABLE",
    "proj": 4.8,
    "last_week": null,
    "owned_pct": 0.9,
@@ -4565,18 +4578,67 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 0.9,
-   "owned_change": -0.03,
+   "owned_change": -0.04,
    "outlook": ""
   }
  ],
  "transactions": [
   {
-   "id": "c1a48153-f898-461e-8b09-98cb762c84ec",
-   "type": "TRADE_UPHOLD",
-   "team": "Sam Roush disliker",
+   "id": "b3732e2a-5b5f-4a7a-b1c5-fc047a9369ba",
+   "type": "FREEAGENT",
+   "team": "San Francico Jets",
    "bid": 0,
-   "date": 1796192895374,
-   "items": []
+   "date": 1796227464123,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Chiefs D/ST",
+     "from_team": null,
+     "to_team": "San Francico Jets"
+    },
+    {
+     "type": "DROP",
+     "player": "Omar Cooper Jr.",
+     "from_team": "San Francico Jets",
+     "to_team": null
+    }
+   ]
+  },
+  {
+   "id": "e6d1378f-8dcb-4274-a6fb-02094dad7b90",
+   "type": "FREEAGENT",
+   "team": "Zapistas",
+   "bid": 0,
+   "date": 1796230265495,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Brandon McManus",
+     "from_team": null,
+     "to_team": "Zapistas"
+    }
+   ]
+  },
+  {
+   "id": "9af4af0a-8429-4123-a6cd-3980aa7074a1",
+   "type": "FREEAGENT",
+   "team": "Projected Last",
+   "bid": 0,
+   "date": 1796237810915,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Dylan Sampson",
+     "from_team": null,
+     "to_team": "Projected Last"
+    },
+    {
+     "type": "DROP",
+     "player": "Michael Mayer",
+     "from_team": "Projected Last",
+     "to_team": null
+    }
+   ]
   },
   {
    "id": "d0c0e462-f425-42e9-bb01-238d5be9cd1d",
@@ -4600,6 +4662,184 @@
    ]
   },
   {
+   "id": "eb4c8c57-aa10-4236-ac18-ce71c8ecb251",
+   "type": "FREEAGENT",
+   "team": "DAKNOTOP10",
+   "bid": 0,
+   "date": 1796241048251,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Lions D/ST",
+     "from_team": null,
+     "to_team": "DAKNOTOP10"
+    }
+   ]
+  },
+  {
+   "id": "74445fcf-ede3-40b0-ae49-5245c7fb5c7a",
+   "type": "TRADE_DECLINE",
+   "team": "Zapistas",
+   "bid": 0,
+   "date": 1796193223879,
+   "items": []
+  },
+  {
+   "id": "e17bd390-6a20-4a44-9804-16bfcb64bef4",
+   "type": "FREEAGENT",
+   "team": "San Francico Jets",
+   "bid": 0,
+   "date": 1796227236822,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Chimere Dike",
+     "from_team": null,
+     "to_team": "San Francico Jets"
+    },
+    {
+     "type": "DROP",
+     "player": "Tre Tucker",
+     "from_team": "San Francico Jets",
+     "to_team": null
+    }
+   ]
+  },
+  {
+   "id": "ff82cd3c-4724-48e6-8c6c-18a21fc7adbe",
+   "type": "FREEAGENT",
+   "team": "San Francico Jets",
+   "bid": 0,
+   "date": 1796227173477,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Bills D/ST",
+     "from_team": null,
+     "to_team": "San Francico Jets"
+    },
+    {
+     "type": "DROP",
+     "player": "Giants D/ST",
+     "from_team": "San Francico Jets",
+     "to_team": null
+    }
+   ]
+  },
+  {
+   "id": "24c688c8-b14e-4196-bc69-c2b1cb8ceb0a",
+   "type": "WAIVER",
+   "team": "Zapistas",
+   "bid": 20,
+   "date": 1796201199322,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Colby Parkinson",
+     "from_team": null,
+     "to_team": "Zapistas"
+    },
+    {
+     "type": "DROP",
+     "player": "Kaleb Johnson",
+     "from_team": "Zapistas",
+     "to_team": null
+    }
+   ]
+  },
+  {
+   "id": "3bf80e8b-fcd2-4553-9007-969b223204e8",
+   "type": "FREEAGENT",
+   "team": "Sam Roush disliker",
+   "bid": 0,
+   "date": 1796203020139,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Bengals D/ST",
+     "from_team": null,
+     "to_team": "Sam Roush disliker"
+    },
+    {
+     "type": "DROP",
+     "player": "Rams D/ST",
+     "from_team": "Sam Roush disliker",
+     "to_team": null
+    }
+   ]
+  },
+  {
+   "id": "c05d5ce2-ef4a-45a3-9f0a-3a77295fd5ba",
+   "type": "FUTURE_ROSTER",
+   "team": "San Francico Jets",
+   "bid": 0,
+   "date": 1796227746411,
+   "items": [
+    {
+     "type": "LINEUP",
+     "player": "Bills D/ST",
+     "from_team": null,
+     "to_team": null
+    },
+    {
+     "type": "LINEUP",
+     "player": "Chiefs D/ST",
+     "from_team": null,
+     "to_team": null
+    }
+   ]
+  },
+  {
+   "id": "daf6396d-35c3-4a38-8435-af255b201f9e",
+   "type": "FUTURE_ROSTER",
+   "team": "San Francico Jets",
+   "bid": 0,
+   "date": 1796227741455,
+   "items": [
+    {
+     "type": "LINEUP",
+     "player": "Chiefs D/ST",
+     "from_team": null,
+     "to_team": null
+    },
+    {
+     "type": "LINEUP",
+     "player": "Bills D/ST",
+     "from_team": null,
+     "to_team": null
+    }
+   ]
+  },
+  {
+   "id": "c1a48153-f898-461e-8b09-98cb762c84ec",
+   "type": "TRADE_UPHOLD",
+   "team": "Sam Roush disliker",
+   "bid": 0,
+   "date": 1796192895374,
+   "items": []
+  },
+  {
+   "id": "78ec2862-f5b5-4931-ae87-af60bdb0c971",
+   "type": "FREEAGENT",
+   "team": "San Francico Jets",
+   "bid": 0,
+   "date": 1796227444449,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "Eagles D/ST",
+     "from_team": null,
+     "to_team": "San Francico Jets"
+    },
+    {
+     "type": "DROP",
+     "player": "Chargers D/ST",
+     "from_team": "San Francico Jets",
+     "to_team": null
+    }
+   ]
+  },
+  {
    "id": "6a18d71f-cccc-415c-9c5e-6d049b95d88b",
    "type": "WAIVER",
    "team": "DAKNOTOP10",
@@ -4615,20 +4855,33 @@
    ]
   },
   {
-   "id": "74445fcf-ede3-40b0-ae49-5245c7fb5c7a",
-   "type": "TRADE_DECLINE",
-   "team": "Zapistas",
-   "bid": 0,
-   "date": 1796193223879,
-   "items": []
-  },
-  {
    "id": "740bd8a2-50e3-49b0-b0a4-fa939558c67a",
    "type": "TRADE_DECLINE",
    "team": "Tanking for Jeremiah",
    "bid": 0,
    "date": 1796184096738,
    "items": []
+  },
+  {
+   "id": "217ccc2c-e93c-4d71-afb6-77cd06e59096",
+   "type": "FREEAGENT",
+   "team": "Big D",
+   "bid": 0,
+   "date": 1796240983955,
+   "items": [
+    {
+     "type": "ADD",
+     "player": "AJ Barner",
+     "from_team": null,
+     "to_team": "Big D"
+    },
+    {
+     "type": "DROP",
+     "player": "Darnell Washington",
+     "from_team": "Big D",
+     "to_team": null
+    }
+   ]
   },
   {
    "id": "d198a5fc-a5ef-47ed-94ad-5aad3efd7764",
@@ -4652,22 +4905,22 @@
    ]
   },
   {
-   "id": "24c688c8-b14e-4196-bc69-c2b1cb8ceb0a",
-   "type": "WAIVER",
-   "team": "Zapistas",
-   "bid": 20,
-   "date": 1796201199322,
+   "id": "256d8aa5-f441-4c28-9b2d-aaebc29fa51f",
+   "type": "FUTURE_ROSTER",
+   "team": "San Francico Jets",
+   "bid": 0,
+   "date": 1796227765632,
    "items": [
     {
-     "type": "ADD",
-     "player": "Colby Parkinson",
+     "type": "LINEUP",
+     "player": "Eagles D/ST",
      "from_team": null,
-     "to_team": "Zapistas"
+     "to_team": null
     },
     {
-     "type": "DROP",
-     "player": "Kaleb Johnson",
-     "from_team": "Zapistas",
+     "type": "LINEUP",
+     "player": "Bills D/ST",
+     "from_team": null,
      "to_team": null
     }
    ]
@@ -4708,27 +4961,6 @@
    "bid": 0,
    "date": 1796184280152,
    "items": []
-  },
-  {
-   "id": "3bf80e8b-fcd2-4553-9007-969b223204e8",
-   "type": "FREEAGENT",
-   "team": "Sam Roush disliker",
-   "bid": 0,
-   "date": 1796203020139,
-   "items": [
-    {
-     "type": "ADD",
-     "player": "Bengals D/ST",
-     "from_team": null,
-     "to_team": "Sam Roush disliker"
-    },
-    {
-     "type": "DROP",
-     "player": "Rams D/ST",
-     "from_team": "Sam Roush disliker",
-     "to_team": null
-    }
-   ]
   }
  ]
 }
