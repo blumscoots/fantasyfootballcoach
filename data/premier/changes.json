@@ -1,5 +1,13 @@
 {
- "at": "2026-12-06T13:47:59+00:00",
- "events": [],
- "relevant": false
+ "at": "2026-12-06T22:16:16+00:00",
+ "events": [
+  "Playoff Dak added Kedon Slovis",
+  "Playoff Dak dropped Chimere Dike",
+  "Big D added Emanuel Wilson",
+  "Big D dropped Darius Cooper",
+  "Jayden Daniels (Zapistas): ACTIVE -> QUESTIONABLE",
+  "Christian Watson (Zapistas): QUESTIONABLE -> ACTIVE",
+  "Jordan Addison (Mr. Chow): QUESTIONABLE -> ACTIVE"
+ ],
+ "relevant": true
 }
