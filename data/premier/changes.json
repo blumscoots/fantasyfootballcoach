@@ -1,5 +1,18 @@
 {
- "at": "2026-12-09T01:58:49+00:00",
- "events": [],
- "relevant": false
+ "at": "2026-12-09T18:10:36+00:00",
+ "events": [
+  "Playoff Dak added Shedeur Sanders",
+  "Playoff Dak dropped Kedon Slovis",
+  "Big D added Harrison Wallace III",
+  "Big D dropped Konata Mumpfield",
+  "Zapistas added Audric Estime",
+  "Zapistas added Sione Vaki",
+  "Zapistas added Pat Bryant",
+  "Zapistas dropped Brandon McManus",
+  "Zapistas dropped Colby Parkinson",
+  "Zapistas dropped Austin Ekeler",
+  "Mr. Chow added Marvin Harrison Jr.",
+  "Mr. Chow dropped Deshaun Watson"
+ ],
+ "relevant": true
 }
