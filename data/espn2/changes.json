@@ -1,5 +1,11 @@
 {
- "at": "2026-12-11T16:11:11+00:00",
- "events": [],
- "relevant": false
+ "at": "2026-12-12T01:43:51+00:00",
+ "events": [
+  "Ollie Gordon II (Mr. Chow): QUESTIONABLE -> DOUBTFUL",
+  "Malik Nabers (Mr. Chow): QUESTIONABLE -> ACTIVE",
+  "Cam Skattebo (Mr. Chow): QUESTIONABLE -> ACTIVE",
+  "Harold Fannin Jr. (ranel): QUESTIONABLE -> ACTIVE",
+  "Kyren Williams (ranel): QUESTIONABLE -> ACTIVE"
+ ],
+ "relevant": true
 }
