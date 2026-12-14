@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14T03:54:26+00:00",
+ "fetched_at": "2026-12-14T05:27:59+00:00",
  "key": "espn2",
  "label": "Goldstein Gooners",
  "platform": "espn",
@@ -84,7 +84,7 @@
      "proj": 0.0,
      "last_week": 0.0,
      "owned_pct": 84.9,
-     "owned_change": -0.49,
+     "owned_change": -0.48,
      "outlook": "Colston Loveland is set to be out for Week 14 as the Bears play the Dolphins. Loveland suffered a sprained MCL in a Week 12 win over the Lions, and while he's not expected to land on IR, he won't return until later this season. His absence alongside Cole Kmet's should give tight ends Sam Roush and Stephen Carlson more opportunities in the short term.",
      "slot": "IR"
     },
@@ -123,7 +123,7 @@
      "proj": 17.5,
      "last_week": 26.5,
      "owned_pct": 91.5,
-     "owned_change": 0.44,
+     "owned_change": 0.43,
      "outlook": "Zach Charbonnet will look to build upon his best game of the season so far when Seattle hosts the Giants in Week 14. Charbonnet rumbled for 111 yards and two touchdowns on 23 carries this past Monday in a win over Dallas, and he added 14 yards on two catches. The performance marked his first 100-yard rushing tally since Week 17 of the 2025 campaign. The Giants have been vulnerable to the run this season, ranking 27th in the league with 4.55 yards per carry allowed to running backs.",
      "slot": "RB"
     },
@@ -136,7 +136,7 @@
      "proj": 12.0,
      "last_week": 17.4,
      "owned_pct": 77.3,
-     "owned_change": 0.4,
+     "owned_change": 0.38,
      "outlook": "KC Concepcion and the Browns will stay home for a Week 14 interconference tilt against the Falcons. He corralled all three targets for 84 yards, including a 66-yard TD, during Cleveland's Week 13 victory. In two starts with Shedeur Sanders under center, Concepcion has racked up a 7-169-2 receiving line on nine targets, with both of his scores coming from 60-plus yards out. The talented rookie will try to continue building chemistry with his new QB versus an Atlanta defense allowing 33.3 fantasy points per game (T-21st) to WRs.",
      "slot": "WR"
     },
@@ -149,7 +149,7 @@
      "proj": 11.2,
      "last_week": 2.9,
      "owned_pct": 69.0,
-     "owned_change": 0.19,
+     "owned_change": 0.18,
      "outlook": "In Week 14, the Falcons visit Denzel Boston and the Browns. He hauled in his lone target for 19 yards during Cleveland's Week 13 victory. Boston returned from a one-game absence due to a quadriceps injury, playing a season-low 46% of offensive snaps in rainy conditions. The rookie first-round pick will look to get more involved against an Atlanta defense allowing 235.1 passing yards per game, the sixth-most in the league.",
      "slot": "BN"
     },
@@ -162,7 +162,7 @@
      "proj": 6.6,
      "last_week": 6.0,
      "owned_pct": 78.6,
-     "owned_change": -2.18,
+     "owned_change": -2.16,
      "outlook": "Emmett Johnson returned to a bench role behind Kenneth Walker in Kansas City's Week 13 win over the Rams, losing two yards on his only carry but catching all three of his targets for 32 yards. The rookie proved his worth while Walker was sidelined with a groin injury, but as long as last season's Super Bowl MVP is healthy, Johnson won't see much volume. He's unlikely to make an impact in Week 14 against a Bengals defense that ranks 10th in fantasy points per game allowed to RBs and has yet to allow a receiving TD to the position.",
      "slot": "BN"
     },
@@ -175,7 +175,7 @@
      "proj": 8.4,
      "last_week": 10.0,
      "owned_pct": 32.1,
-     "owned_change": -0.39,
+     "owned_change": -0.38,
      "outlook": "Chase McLaughlin is expected to remain one of fantasy's top kickers during Tampa Bay's Week 14 matchup against the Ravens. McLaughlin was perfect during the Week 13 win over the Chargers, making two field goals and two extra points. On the season, the veteran kicker has converted on 24 of 26 field-goal tries and all 25 of his point-after attempts. Expect McLaughlin to thrive against the Ravens in Week 14, as Baltimore has allowed the second-most kicking points per game (9.5) in the NFL this season.",
      "slot": "K"
     },
@@ -201,7 +201,7 @@
      "proj": 5.7,
      "last_week": 10.0,
      "owned_pct": 88.8,
-     "owned_change": -0.36,
+     "owned_change": -0.35,
      "outlook": "",
      "slot": "D/ST"
     },
@@ -214,7 +214,7 @@
      "proj": 0.0,
      "last_week": 21.8,
      "owned_pct": 65.8,
-     "owned_change": -1.05,
+     "owned_change": -1.04,
      "outlook": "",
      "slot": "BN"
     },
@@ -227,7 +227,7 @@
      "proj": 9.5,
      "last_week": 4.4,
      "owned_pct": 41.0,
-     "owned_change": -1.26,
+     "owned_change": -1.23,
      "outlook": "Malachi Fields was largely held in check last game for the Giants. Following a breakout 140-yard performance, Fields managed two catches for just 24 yards in the 33-23 loss to the Niners. However, Fields has caught at least two balls in every game as a rookie, and has 15 targets in his last two outings alone. Unfortunately, a tall task lurks in Week 14 versus a Seahawks defense allowing the fewest passing yards in the NFL to date.",
      "slot": "BN"
     },
@@ -240,7 +240,7 @@
      "proj": 7.5,
      "last_week": 14.1,
      "owned_pct": 78.0,
-     "owned_change": 0.08,
+     "owned_change": 0.07,
      "outlook": "Dalton Kincaid brings perplexing usage into the Bills' Week 14 matchup with the Packers. Kincaid saw a 61% snap share in Week 13, his highest mark since the team's Week 7 bye after four straight weeks of declining playing time, with Buffalo preferring more blocking from the position. Green Bay is allowing the fourth-fewest fantasy points per game to tight ends, including four touchdown receptions in 12 games and 6.1 yards per catch, likely suggesting the Bills' passing game focuses on other areas.",
      "slot": "TE"
     }
@@ -371,7 +371,7 @@
      "proj": 11.0,
      "last_week": 17.6,
      "owned_pct": 68.4,
-     "owned_change": 0.11,
+     "owned_change": 0.1,
      "outlook": "RJ Harvey returned to the Broncos' backfield after a four-game absence in Week 13's rout of the Dolphins, gaining just 17 yards on the ground on four carries but posting a 5-49-1 line on five targets. Rookie Jonah Coleman is the clear No. 1 option for Denver, but Harvey appears to be the preferred pass-catching back of the two, giving him a path to consistent usage. Harvey will look to make an impact again in Week 14 against a Jets defense that ranks 24th in fantasy points per game allowed to RBs but tied for sixth in receptions allowed to the position.",
      "slot": "BN"
     },
@@ -384,7 +384,7 @@
      "proj": 6.9,
      "last_week": 9.0,
      "owned_pct": 30.4,
-     "owned_change": -0.09,
+     "owned_change": -0.08,
      "outlook": "Eddy Pineiro has had an up-and-down campaign as the 49ers' kicker heading into a Week 14 matchup against the Rams. After going 28-for-29 on FG tries over 14 regular-season games with San Francisco last year, Pineiro has been less impressive with a 12-for-16 mark this season while also missing five of his 46 PAT attempts. With that said, all four of his FG misses have come from 50-plus yards, so he's at least remained reliable from shorter distances. His leg could be important against a stingy Rams defense that has allowed the most FG tries (34) and the fewest extra-point attempts (12) in the league this season.",
      "slot": "K"
     },
@@ -423,7 +423,7 @@
      "proj": 3.9,
      "last_week": 10.0,
      "owned_pct": 34.8,
-     "owned_change": -1.82,
+     "owned_change": -1.79,
      "outlook": "",
      "slot": "BN"
     },
@@ -436,7 +436,7 @@
      "proj": 18.0,
      "last_week": null,
      "owned_pct": 47.7,
-     "owned_change": 1.9,
+     "owned_change": 1.85,
      "outlook": "Fernando Mendoza comes out of the Raiders' Week 13 bye having built up some confidence in his last two starts, posting a 4:1 TD:INT and winning his first NFL game in Week 12 against the Browns. The first overall pick in the 2026 draft was working without star tight end Brock Bowers in those two games as well, so getting him back will provide a big boost to the offense as a whole. Mendoza will face a Chargers defense in Week 14 that ranks 15th in fantasy points per game allowed to QBs.",
      "slot": "QB"
     },
@@ -449,7 +449,7 @@
      "proj": 7.1,
      "last_week": 11.0,
      "owned_pct": 66.5,
-     "owned_change": 2.32,
+     "owned_change": 2.26,
      "outlook": "",
      "slot": "D/ST"
     }
@@ -554,7 +554,7 @@
      "proj": 0.0,
      "last_week": 5.6,
      "owned_pct": 84.5,
-     "owned_change": -1.39,
+     "owned_change": -1.37,
      "outlook": "Ollie Gordon needs to prove his ankle is healthy if he's to better a beatable Bears defense when the Dolphins host in Week 14. Since assuming a starting role in Week 3, Gordon was held to a season-low 32 yards in Week 13 due to an injury that has his Sunday status in doubt. He's largely getting game-scripted out of volume with Miami unable to compete, but should he play, the Bears are allowing 4.8 yards per carry, setting Gordon up for an attractive volume play.",
      "slot": "BN"
     },
@@ -606,7 +606,7 @@
      "proj": 10.1,
      "last_week": null,
      "owned_pct": 66.7,
-     "owned_change": 1.27,
+     "owned_change": 1.23,
      "outlook": "Spencer Shrader has converted 27 of his 31 field-goal attempts this season, including an impressive nine of 12 attempts from at least 50 yards, while making 22 of 23 extra-point attempts. The Indianapolis kicker offers considerable distance-based fantasy upside against Philadelphia in Week 14, although the Colts' inconsistent offensive production could restrict his scoring opportunities. The Eagles have surrendered 9.3 fantasy points per game to kickers, the third-highest average in the NFL.",
      "slot": "BN"
     },
@@ -619,7 +619,7 @@
      "proj": 6.8,
      "last_week": 1.0,
      "owned_pct": 71.6,
-     "owned_change": 1.02,
+     "owned_change": 0.99,
      "outlook": "",
      "slot": "D/ST"
     },
@@ -632,7 +632,7 @@
      "proj": 7.7,
      "last_week": 0.0,
      "owned_pct": 46.1,
-     "owned_change": 2.13,
+     "owned_change": 2.11,
      "outlook": "Brenton Strange has caught 40 of his 48 targets for 439 yards and two touchdowns across 11 appearances this season, converting an impressive 83.3 percent of his targets into receptions. The Jacksonville tight end would offer a respectable PPR floor against Pittsburgh in Week 14 if he's cleared from the concussion that caused him to miss the Week 13 loss to the Bears. The Steelers have surrendered just 11.4 fantasy points per game to tight ends this season, so they've been slightly above average, making this a tough matchup not just for Strange, but for any Jaguars TE.",
      "slot": "BN"
     },
@@ -697,7 +697,7 @@
      "injury": "INJURY_RESERVE",
      "proj": 0.0,
      "last_week": 0.0,
-     "owned_pct": 77.8,
+     "owned_pct": 77.7,
      "owned_change": -0.47,
      "outlook": "",
      "slot": "IR"
@@ -724,7 +724,7 @@
      "proj": 11.9,
      "last_week": 17.2,
      "owned_pct": 87.3,
-     "owned_change": 0.1,
+     "owned_change": 0.09,
      "outlook": "Ladd McConkey is coming off his most productive game of the season, catching six of nine targets for 112 yards in the Chargers' Week 13 loss to the Buccaneers. The third-year wide receiver has been Justin Herbert's lone reliable downfield option in 2026, but with Mike McDaniel now out as offensive coordinator and longtime quarterbacks coach Shane Day replacing him, the team's other pass catchers might get more involved. McConkey will look to keep rolling in Week 14 against a Raiders secondary that ranks 24th in fantasy points per game allowed to WRs.",
      "slot": "WR"
     },
@@ -802,7 +802,7 @@
      "proj": 11.1,
      "last_week": 11.1,
      "owned_pct": 93.4,
-     "owned_change": 0.15,
+     "owned_change": 0.14,
      "outlook": "In Week 14, Harold Fannin Jr. and the Browns look to win a second consecutive game when they host the Falcons. He caught five of nine targets for 61 yards during Cleveland's Week 13 victory. Fannin paced his team in receptions and targets while finishing second in yardage behind KC Concepcion (84), as Shedeur Sanders relied heavily on his talented tight end. Across 12 outings this season, Fannin has compiled a 55-657-4 line on 78 targets, and he'll aim to boost those numbers versus an Atlanta defense giving up 13.2 fantasy points per game (T-17th) to the position.",
      "slot": "TE"
     },
@@ -815,7 +815,7 @@
      "proj": 12.3,
      "last_week": 13.4,
      "owned_pct": 88.0,
-     "owned_change": -0.08,
+     "owned_change": -0.09,
      "outlook": "Travis Etienne is expected to remain the Saints' top rusher during the Week 14 matchup against the Panthers. Etienne had his best game as a Saint in the Week 13 loss to the Packers, rushing for 118 yards on 17 carries. Despite Etienne's huge game, he still received fewer carries than Audric Estime (19 carries for 106 yards), which could be cause for concern going forward. It does appear that head coach Kellen Moore will rely more on the ground game without Tyler Shough (shoulder) for the foreseeable future, which positively impacts both running backs. Etienne should thrive in Week 14 against a struggling Panthers defense that's allowed 29.5 fantasy points per game to opposing RBs this year, the most in the NFL.",
      "slot": "FLEX"
     },
@@ -841,7 +841,7 @@
      "proj": 8.2,
      "last_week": 15.0,
      "owned_pct": 83.3,
-     "owned_change": 1.42,
+     "owned_change": 1.38,
      "outlook": "",
      "slot": "D/ST"
     },
@@ -854,7 +854,7 @@
      "proj": 10.7,
      "last_week": null,
      "owned_pct": 42.7,
-     "owned_change": 2.37,
+     "owned_change": 2.31,
      "outlook": "Jason Sanders continues to thrive as the Jets' drives fall short of the end zone ahead of a Week 14 matchup with the Broncos. Sanders has made a whopping 17 field goals over his last five games while adding just eight PATs, creating a potentially high ceiling with a limited floor. Denver is allowing just 6.9 fantasy points to kickers, but 24 field goal attempts in 12 games suggest Sanders can continue his current form, making him an underappreciated scoring threat.",
      "slot": "K"
     },
@@ -867,7 +867,7 @@
      "proj": 10.2,
      "last_week": null,
      "owned_pct": 43.0,
-     "owned_change": 0.03,
+     "owned_change": 0.01,
      "outlook": "In Week 14, Justice Hill and the Ravens welcome the Buccaneers to town. He had eight carries for 41 yards and a touchdown and caught two of three targets for 24 yards during Baltimore's overtime loss in Week 12. Hill now has a rushing score in two consecutive outings and in three of his last four. He'll aim to keep rolling in a difficult matchup against a Tampa Bay defense that's allowed the seventh-fewest rushing yards (942) to the position.",
      "slot": "BN"
     },
@@ -880,7 +880,7 @@
      "proj": 16.8,
      "last_week": 6.4,
      "owned_pct": 54.9,
-     "owned_change": 27.68,
+     "owned_change": 27.67,
      "outlook": "Sione Vaki could be in line for an elevated role as the Lions play the Titans in Week 14. Vaki rushed nine times for 50 yards and caught one pass for four yards in a Week 13 win over the Falcons. The backup's boost in usage was due to Jahmyr Gibbs suffering a low-ankle sprain, and he's currently day-to-day. If Gibbs ends up missing one week, Vaki could see a much bigger role alongside the possible return of Isiah Pacheco (back). Tennessee's defense has ranked 25th in fantasy points per game allowed to RBs in the last four weeks.",
      "slot": "RB"
     }
@@ -946,7 +946,7 @@
      "proj": 11.6,
      "last_week": 10.7,
      "owned_pct": 91.2,
-     "owned_change": -0.12,
+     "owned_change": -0.11,
      "outlook": "Emeka Egbuka is expected to remain the Buccaneers' top target during the Week 14 matchup against the Ravens. Egbuka has returned to his usual levels of production over the last two weeks, catching 12 of 16 targets for 131 yards and a touchdown. He ranks first on the Buccaneers in yards (427), targets (75) and receptions (45) across 10 appearances this season, which bodes well for his fantasy outlook going forward. Egbuka could be successful in Week 14 against a Ravens defense that's given up 33.5 fantasy points per game to opposing wideouts this season.",
      "slot": "FLEX"
     },
@@ -972,7 +972,7 @@
      "proj": 12.8,
      "last_week": 8.5,
      "owned_pct": 93.1,
-     "owned_change": -0.1,
+     "owned_change": -0.09,
      "outlook": "Luther Burden will look to be more than a short-area pass catcher in Week 14 as the Bears play the Dolphins. Burden brought in five of six targets in a Week 13 win over the Jaguars, but he took them for just 35 yards. The sophomore has now posted just 10 catches for 89 yards on 16 targets in his last three contests. He'll hopefully get plenty of chances to return to dominance against a Miami defense that's ranked middle-of-the-pack against fantasy WRs in the last four weeks.",
      "slot": "WR"
     },
@@ -985,7 +985,7 @@
      "proj": 7.1,
      "last_week": 7.4,
      "owned_pct": 73.4,
-     "owned_change": -0.65,
+     "owned_change": -0.63,
      "outlook": "Kyle Pitts is expected to remain one of Atlanta's top targets during the Week 14 matchup against the Browns. Pitts was relatively unproductive during the Week 13 loss to the Lions, catching three of six targets for 44 yards. He's really struggled over the team's last five games, securing just 15 of 26 targets for 142 yards and no scores, making him too unreliable to consistently be in fantasy lineups going forward. Despite this, Pitts in in for a favorable Week 14 matchup against a Browns defense that's given up 14.1 fantasy points per game to opposing tight ends this season.",
      "slot": "TE"
     },
@@ -998,7 +998,7 @@
      "proj": 6.6,
      "last_week": 0.0,
      "owned_pct": 53.2,
-     "owned_change": -0.67,
+     "owned_change": -0.66,
      "outlook": "Courtland Sutton failed to get a target in the Broncos' Week 13 rout of the Dolphins, continuing a trend that has seen the veteran wide receiver nearly disappear from the game plan while Pat Bryant's star rises. In three games since the team's bye, Sutton has caught just one of 10 targets for four yards, while Bryant has a 15-189-2 line on 19 targets. Sutton isn't likely to turn things around in Week 14 against a Jets secondary that ranks fifth in fantasy points per game allowed to WRs.",
      "slot": "BN"
     },
@@ -1011,7 +1011,7 @@
      "proj": 17.5,
      "last_week": 7.8,
      "owned_pct": 82.2,
-     "owned_change": 6.16,
+     "owned_change": 6.15,
      "outlook": "Kyle Monangai will seek to make use of his opportunities as the Bears play the Dolphins in Week 14. Monangai was the best out of Chicago's backfield in a Week 13 win over the Jaguars, taking 12 rushes for 55 yards while position mate D'Andre Swift took the same number of carries for 35 yards. The running back split makes it more likely that a shared backfield will be in store through the end of the season, and Monangai could continue to see elevated usage if he can outperform the veteran. Miami has ranked middle-of-the-pack in fantasy points allowed to RBs in the last four weeks.",
      "slot": "BN"
     },
@@ -1024,7 +1024,7 @@
      "proj": 8.0,
      "last_week": 13.0,
      "owned_pct": 93.0,
-     "owned_change": 0.6,
+     "owned_change": 0.58,
      "outlook": "",
      "slot": "D/ST"
     },
@@ -1037,7 +1037,7 @@
      "proj": 2.9,
      "last_week": 1.5,
      "owned_pct": 40.1,
-     "owned_change": -1.33,
+     "owned_change": -1.32,
      "outlook": "Alvin Kamara will likely play a small role on the Saints' offense during the Week 14 matchup against the Panthers. Kamara has now received just three offensive touches over New Orleans' last two games, playing behind Travis Etienne and Audric Estime. It's very unlikely Kamara is fantasy relevant in Week 14, despite an incredible matchup against a Panthers defense that's given up 5.0 yards per carry and 17 rushing touchdowns to opposing RBs this year.",
      "slot": "BN"
     },
@@ -1050,7 +1050,7 @@
      "proj": 8.3,
      "last_week": null,
      "owned_pct": 38.1,
-     "owned_change": -0.47,
+     "owned_change": -0.46,
      "outlook": "Tre Tucker has gone back to being a boom-or-bust option under Fernando Mendoza. In the rookie quarterback's first three starts for the Raiders, Tucker has caught just four of 14 targets for 83 yards, with 10 of those looks coming in Week 12 alone. The fourth-year wideout is still capable of big plays, but with Jack Bech drawing more attention from Mendoza and star tight end Brock Bowers closing in on his return to the lineup, Tucker could get squeezed for targets. He'll try to make an impact in Week 14 against a Chargers secondary that's tied for 18th in fantasy points per game allowed to WRs.",
      "slot": "BN"
     },
@@ -1076,7 +1076,7 @@
      "proj": 0.0,
      "last_week": 12.1,
      "owned_pct": 22.7,
-     "owned_change": -3.8,
+     "owned_change": -3.79,
      "outlook": "Darren Waller is expected to remain one of the Panthers' top pass-catching tight ends during the Week 14 matchup against the Saints. Waller caught all three of his targets for 31 yards and a touchdown during the Week 13 loss to the Vikings, while teammate Tommy Tremble led the Panthers' tight end corps with four receptions for 40 yards. With both Tremble and Waller being valuable contributors to this Panthers offense, it's tough to trust either as a fantasy starter going forward. Despite this, Waller is in for a favorable Week 14 matchup against a New Orleans defense that's given up 14.3 fantasy points per game to opposing TEs this season.",
      "slot": "BN"
     },
@@ -1089,7 +1089,7 @@
      "proj": 5.3,
      "last_week": 8.0,
      "owned_pct": 57.4,
-     "owned_change": -0.48,
+     "owned_change": -0.47,
      "outlook": "",
      "slot": "BN"
     }
@@ -1155,7 +1155,7 @@
      "proj": 0.0,
      "last_week": 10.4,
      "owned_pct": 91.0,
-     "owned_change": -0.63,
+     "owned_change": -0.62,
      "outlook": "Quinshon Judkins and the Browns aim to stay in the win column when the Falcons visit in Week 14. He rushed 12 times for 57 yards and caught two of three targets for 27 yards during Cleveland's Week 13 win. Judkins delivered one of his better performances in terms of yards per carry, as his 4.8 YPC is his best mark since he posted a 5.6 YPC in Week 7. Up next is a favorable matchup against Atlanta's 31st-ranked defense in fantasy points allowed per game (27.7) to RBs.",
      "slot": "BN"
     },
@@ -1168,7 +1168,7 @@
      "proj": 0.0,
      "last_week": null,
      "owned_pct": 68.7,
-     "owned_change": -0.34,
+     "owned_change": -0.33,
      "outlook": "",
      "slot": "IR"
     },
@@ -1181,7 +1181,7 @@
      "proj": 0.0,
      "last_week": 7.9,
      "owned_pct": 57.6,
-     "owned_change": -2.87,
+     "owned_change": -2.8,
      "outlook": "David Montgomery has accumulated 417 scrimmage yards and three touchdowns across eight appearances this season, although his average of 3.0 yards per carry represents a significant limitation to his fantasy production. The veteran, who suited up in Week 13 despite tending to a foot injury, should be available in Week 14 as well and offers decent flex upside as long as he maintains a substantial share of the backfield workload, with his receiving involvement providing additional appeal. The Commanders have surrendered 995 rushing yards and eight rushing touchdowns to running backs across 12 games, but they've also allowed the 11th-fewest fantasy points per game to RBs at 15.9.",
      "slot": "BN"
     },
@@ -1194,7 +1194,7 @@
      "proj": 15.1,
      "last_week": 30.7,
      "owned_pct": 92.5,
-     "owned_change": 0.24,
+     "owned_change": 0.23,
      "outlook": "Carnell Tate has emerged as Tennessee's most productive receiver this season, tallying 50 receptions for 799 yards and three touchdowns across 10 appearances. The rookie wideout is coming off a career-best performance in Week 13 against the Commanders, catching six of nine targets for 187 yards and a touchdown. Tate remains an attractive fantasy starter against Detroit in Week 14, especially because his target volume and downfield efficiency provide considerable upside even in an inconsistent offense due to the chemistry he's developed with second-year passer Cam Ward. The Lions have also allowed the sixth-most catches to opposing wideouts this season (151), further strengthening Tate' upside.",
      "slot": "FLEX"
     },
@@ -1233,7 +1233,7 @@
      "proj": 10.1,
      "last_week": 7.9,
      "owned_pct": 66.2,
-     "owned_change": -0.11,
+     "owned_change": -0.12,
      "outlook": "Woody Marks has recorded 611 scrimmage yards and two touchdowns across 11 appearances this season, averaging 3.6 yards per carry while catching 22 of his 32 targets for another 162 yards. He remains a potential PPR flex option against Washington in Week 14, although sharing the backfield with David Montgomery makes his projected workload less secure than fantasy managers would prefer. The Commanders have allowed the 11th-fewest fantasy points per game to RBs in 2026 at 15.9, so it's hard to rely on either Houston RB for this matchup, especially given the lack of clarity regarding who will get the majority of the backfield touches.",
      "slot": "BN"
     },
@@ -1246,7 +1246,7 @@
      "proj": 22.1,
      "last_week": 15.3,
      "owned_pct": 94.3,
-     "owned_change": 0.26,
+     "owned_change": 0.25,
      "outlook": "Jared Goff will look to continue mistake-free play as the Lions play the Titans in Week 14. Goff didn't log a monster performance in a Week 13 win over the Falcons, but he still put together a solid showing with 258 passing yards and one touchdown. The veteran has now surpassed 250 passing yards in four straight games, but he's dished multiple touchdowns in just two of his last six. He enters a favorable matchup against a Tennessee defense that's ranked 32nd in fantasy points allowed to quarterbacks.",
      "slot": "QB"
     },
@@ -1259,7 +1259,7 @@
      "proj": 15.7,
      "last_week": 23.8,
      "owned_pct": 87.6,
-     "owned_change": -0.25,
+     "owned_change": -0.24,
      "outlook": "Jordan Love will look to keep Green Bay's playoff hopes alive in Week 14 against the Bills. Love returned to menace mode in a Week 13 win over New Orleans, throwing for 344 yards with a 3:1 TD:INT. He's now surpassed 300 passing yards in five games this season, and he's tossed three touchdowns in three of his last five outings. He'll face a Buffalo defense that struggled against Tommy DeVito this past weekend, ceding 265 passing yards and two touchdowns to the Italian.",
      "slot": "BN"
     },
@@ -1272,7 +1272,7 @@
      "proj": 5.6,
      "last_week": 5.0,
      "owned_pct": 59.4,
-     "owned_change": -1.78,
+     "owned_change": -1.74,
      "outlook": "",
      "slot": "D/ST"
     },
@@ -1285,7 +1285,7 @@
      "proj": 17.2,
      "last_week": 13.0,
      "owned_pct": 91.6,
-     "owned_change": 0.29,
+     "owned_change": 0.28,
      "outlook": "Blake Corum continues to take hold of the Rams' No. 1 running-back role ahead of a Week 14 matchup versus San Francisco. Corum recorded his third straight game of 100-plus rushing yards last Thursday versus the Chiefs, as he put together a 19-107-0 rushing line. Meanwhile, fellow tailback Kyren Williams (toe) logged a season-low four carries and 14 yards, leaving little doubt about Corum having taken over as the team's lead back. With that said, Corum could be challenged to reach 100 yards again by a 49ers defense that ranks third in the NFL by allowing just 3.52 yards per carry to running backs.",
      "slot": "RB"
     },
@@ -1311,7 +1311,7 @@
      "proj": 7.8,
      "last_week": 5.8,
      "owned_pct": 49.0,
-     "owned_change": -1.31,
+     "owned_change": -1.29,
      "outlook": "Jordyn Tyson is expected to remain one of New Orleans' top wideouts during the Week 14 matchup against the Panthers. Tyson has been ineffective across the Saints' last three games, catching just five of nine targets for 82 yards and no touchdowns. Additionally, with Spencer Rattler taking over at quarterback for the injured Tyler Shough (shoulder), Tyson will likely receive fewer scoring opportunities as the season progresses. Tyson is in for a very favorable Week 14 matchup, however, as Carolina's defense has allowed 34.6 fantasy points per game to opposing wideouts this season.",
      "slot": "BN"
     }
@@ -1403,7 +1403,7 @@
      "proj": 8.9,
      "last_week": null,
      "owned_pct": 91.5,
-     "owned_change": 0.13,
+     "owned_change": 0.12,
      "outlook": "Tyler Warren has established himself as one of Indianapolis' primary receiving options this season, recording 47 receptions on 70 targets for 361 yards and two touchdowns. Warren should remain a viable PPR starter in Week 14 because of his substantial target share, although his modest 7.7 yards per reception limits his explosive upside. The matchup isn't exactly ideal, either, as the Eagles have allowed just 6.2 fantasy points per game to TEs this season, the sixth-lowest mark in the NFL.",
      "slot": "TE"
     },
@@ -1481,7 +1481,7 @@
      "proj": 10.1,
      "last_week": 3.0,
      "owned_pct": 89.9,
-     "owned_change": 0.08,
+     "owned_change": 0.07,
      "outlook": "Ka'imi Fairbairn has converted 25 of his 28 field-goal attempts and all 30 of his extra-point tries this season, including eight successful kicks from at least 50 yards. The Houston kicker remains an attractive fantasy starter against Washington in Week 14 because of his exceptional long-distance production and the Texans' ability to move the football through the air. Through Week 13, the Commanders had surrendered 7.4 fantasy points per game to kickers, right around league average.",
      "slot": "K"
     },
@@ -1533,7 +1533,7 @@
      "proj": 13.4,
      "last_week": 10.1,
      "owned_pct": 52.5,
-     "owned_change": 6.69,
+     "owned_change": 6.39,
      "outlook": "Dylan Sampson and the Browns remain home for a Week 14 matchup against the Falcons. He rushed four times for 25 yards and a 17-yard touchdown and caught one of two targets for six yards during Week 13's victory. The rushing TD was the first of Sampson's career, and although he was the only back to find the end zone, Quinshon Judkins handled 12 of the 20 carries out of the backfield for 57 yards. Sampson will remain a change-of-pace option versus an Atlanta defense allowing 27.7 fantasy points per game to RBs, which ranks 31st.",
      "slot": "RB"
     }
@@ -1560,7 +1560,7 @@
      "proj": 0.0,
      "last_week": 0.0,
      "owned_pct": 64.0,
-     "owned_change": -0.97,
+     "owned_change": -0.96,
      "outlook": "",
      "slot": "IR"
     },
@@ -1651,7 +1651,7 @@
      "proj": 0.0,
      "last_week": 4.0,
      "owned_pct": 84.6,
-     "owned_change": -2.29,
+     "owned_change": -2.28,
      "outlook": "",
      "slot": "K"
     },
@@ -1703,7 +1703,7 @@
      "proj": 6.0,
      "last_week": 8.5,
      "owned_pct": 49.9,
-     "owned_change": -0.57,
+     "owned_change": -0.56,
      "outlook": "Xavier Worthy put together one of his better performances of the season in Kansas City's Week 13 win over the Rams, catching three of four targets for 55 yards. The third-year speedster seems firmly behind Rashee Rice and Josh Downs in the pecking order for looks from Patrick Mahomes, and Worthy hasn't supplied many big plays on his limited volume, managing just two touchdowns and three receptions of 20-plus yards in 12 games. He'll try to make an impact in Week 14 against a Bengals secondary that ranks 13th in fantasy points per game allowed to WRs.",
      "slot": "BN"
     },
@@ -1716,7 +1716,7 @@
      "proj": 5.0,
      "last_week": 8.0,
      "owned_pct": 44.4,
-     "owned_change": -1.06,
+     "owned_change": -1.03,
      "outlook": "",
      "slot": "D/ST"
     },
@@ -1742,7 +1742,7 @@
      "proj": 17.7,
      "last_week": 20.2,
      "owned_pct": 75.1,
-     "owned_change": 0.27,
+     "owned_change": 0.26,
      "outlook": "Bryce Young will continue to lead the Panthers' offense into the Week 14 matchup against the Saints. Young was relatively productive despite a loss in Week 13 against the Vikings, throwing for 255 yards, two touchdowns and no interceptions. Young currently ranks sixth in the NFL in most pass attempts per game (36.3), so he's expected to keep airing it out as the season progresses. He could definitely find success in Week 14 against a Saints defense that just allowed Jordan Love to throw for 344 yards and three touchdowns a Week 13 loss to the Packers.",
      "slot": "BN"
     },
@@ -1755,7 +1755,7 @@
      "proj": 16.4,
      "last_week": 26.1,
      "owned_pct": 53.5,
-     "owned_change": 0.56,
+     "owned_change": 0.53,
      "outlook": "Cam Ward has averaged 208.3 passing yards per game while posting a 13:6 TD:INT this season, supplementing his passing production with 204 rushing yards and five touchdowns across 12 appearances. The second-year quarterback represents an intriguing streaming option against the Lions in Week 14 not only because of his dual-threat profile, but also because the matchup against Detroit is impossible to overlook. The Lions have surrendered 20.1 fantasy points per game to quarterbacks, the third-highest average in the NFL.",
      "slot": "QB"
     }
@@ -1821,7 +1821,7 @@
      "proj": 6.0,
      "last_week": 8.0,
      "owned_pct": 85.4,
-     "owned_change": -0.25,
+     "owned_change": -0.24,
      "outlook": "",
      "slot": "D/ST"
     },
@@ -1859,7 +1859,7 @@
      "injury": "ACTIVE",
      "proj": 0.0,
      "last_week": 5.3,
-     "owned_pct": 98.5,
+     "owned_pct": 98.4,
      "owned_change": -0.13,
      "outlook": "",
      "slot": "WR"
@@ -1873,7 +1873,7 @@
      "proj": 6.0,
      "last_week": 1.3,
      "owned_pct": 26.9,
-     "owned_change": -0.78,
+     "owned_change": -0.77,
      "outlook": "In Week 14, Germie Bernard and the Steelers visit the Jaguars for an AFC clash on Monday Night Football. He corralled one of two targets for seven yards and rushed once for minus-four yards during Pittsburgh's Week 13 win. With Michael Pittman Jr. and Roman Wilson both healthy again, Bernard has fallen down the receiver pecking order, as he's caught one pass in consecutive outings with the Steelers at full strength. Bernard has a winnable matchup against Jacksonville's 28th-ranked defense in fantasy points allowed per game (35.1) to WRs, but he's been too inconsistent to trust in lineups with the playoffs quickly approaching.",
      "slot": "BN"
     },
@@ -1925,7 +1925,7 @@
      "proj": 2.4,
      "last_week": 11.2,
      "owned_pct": 24.1,
-     "owned_change": -2.4,
+     "owned_change": -2.35,
      "outlook": "Devin Singletary found the end zone last game for the Giants.  Cam Skattebo missed the contest due to a calf injury, so Singletary led the backfield-by-committee.  Singletary rushed eight times for 21 yards, while also catching two passes for 11 yards and the score out of the backfield.  Skattebo would retain his role as the lead back if he can return to the field in Week 14 versus the Seahawks, though the matchup is not ideal for either rusher. Seattle is allowing just 88 rushing yards per tilt, which is third in the NFL.",
      "slot": "BN"
     },
@@ -1938,7 +1938,7 @@
      "proj": 0.0,
      "last_week": 3.2,
      "owned_pct": 43.6,
-     "owned_change": -3.42,
+     "owned_change": -3.4,
      "outlook": "Chris Rodriguez has scored seven rushing touchdowns on 82 carries and 316 rushing yards this season. He could handle an expanded workload in the Jaguars' backfield in Week 14 against the Steelers if Bhayshul Tuten remains unavailable, but the Jaguars also signed J.K. Dobbins on Monday, Dec. 7. Either way, the matchup against the Steelers is tough since Pittsburgh has allowed just 15.0 fantasy points per game to RBs this season (7th).",
      "slot": "RB"
     },
@@ -1951,7 +1951,7 @@
      "proj": 8.6,
      "last_week": 16.6,
      "owned_pct": 63.1,
-     "owned_change": 1.51,
+     "owned_change": 1.47,
      "outlook": "AJ Barner has become a goal-line weapon for the Seahawks ahead of their Week 14 matchup versus the Giants. Barner had just one catch (for 34 yards) on Monday in a win over the Cowboys, but he added two rushing touchdowns on three carries. The third-year tight end now has four rushing scores on the campaign, considerably boosting his outlook in what has been a quiet season on the pass-catching front. Barner does at least have multiple receptions in nine of 12 games, and he'll square off against a New York defense that ranks 14th in the NFL with 7.4 fantasy points per game allowed to tight ends.",
      "slot": "TE"
     },
@@ -1964,7 +1964,7 @@
      "proj": 9.8,
      "last_week": 10.0,
      "owned_pct": 43.1,
-     "owned_change": -0.85,
+     "owned_change": -0.83,
      "outlook": "Drew Stevens booted two more field goals last game for the Commanders. Stevens successfully made two field goals and two extra points in the 27-20 loss to the Titans. Stevens has made multiple field goals in all but three contests in 2026. In Week 14, Stevens will face a Texans squad allowing 21.5 points per tilt, which is 13th in the NFL.",
      "slot": "K"
     }
@@ -2004,7 +2004,7 @@
      "proj": 15.9,
      "last_week": 4.9,
      "owned_pct": 93.3,
-     "owned_change": 0.05,
+     "owned_change": 0.04,
      "outlook": "Omarion Hampton has solidified his spot as the Chargers' No. 1 running back over the last month, rushing for 343 yards and two touchdowns over the last four games while averaging 4.6 yards per carry. Offensive coordinator Mike McDaniel was fired after a Week 13 loss to the Buccaneers, and with interim OC Shane Day more focused on getting quarterback Justin Herbert right, Hampton's role isn't likely to change. He'll take aim at a Raiders defense in Week 14 that's tied for 26th in fantasy points per game allowed to RBs.",
      "slot": "BN"
     },
@@ -2030,7 +2030,7 @@
      "proj": 9.6,
      "last_week": 10.6,
      "owned_pct": 81.1,
-     "owned_change": -0.42,
+     "owned_change": -0.41,
      "outlook": "Jaylen Waddle failed to put together a revenge game against his former team, catching all five of his targets for just 44 yards in the Broncos' Week 13 rout of the Dolphins. Instead, Pat Bryant was Bo Nix's favorite downfield option on the day, leaving little production for the team's other wide receivers. Waddle hasn't caught more than five passes or topped 61 receiving yards in 10 straight games, posting a meager 34-355-2 line on 58 targets over that stretch. He'll be a risky play in Week 14 against a Jets secondary that ranks fifth in fantasy points per game allowed to WRs.",
      "slot": "BN"
     },
@@ -2043,7 +2043,7 @@
      "proj": 17.8,
      "last_week": 0.4,
      "owned_pct": 93.0,
-     "owned_change": -0.18,
+     "owned_change": -0.17,
      "outlook": "Jayden Daniels barely played last game for Washington due to an ankle injury. Daniels managed just nine snaps before departing due to the ailment. Fortunately, his MRI results came back clean, meaning Daniels appears to be in line to suit up in Week 14 versus the Texans. Houston has been surprisingly suspect against the pass in 2026, allowing 235.9 passing yards per tilt, which is 28th in the NFL.",
      "slot": "QB"
     },
@@ -2082,7 +2082,7 @@
      "proj": 5.4,
      "last_week": 2.8,
      "owned_pct": 24.6,
-     "owned_change": -0.41,
+     "owned_change": -0.4,
      "outlook": "Jonathon Brooks is expected to operate as the Panthers' No. 2 running back during the Week 14 matchup against the Saints. Brooks returned from a nine-game absence due to a groin injury during the Week 13 loss to the Vikings, accumulating eight scrimmage yards on four touches. While Brooks appeared to be in for a large offensive role early this season, Chuba Hubbard has been one of the NFL's most productive rushers, making it unlikely that Brooks establishes a valuable fantasy role before the end of the season. However, Brooks could thrive in Week 14 against a Saints' defense that's given up 15 total touchdowns to RBs this season.",
      "slot": "BN"
     },
@@ -2095,7 +2095,7 @@
      "proj": 10.9,
      "last_week": 16.6,
      "owned_pct": 79.3,
-     "owned_change": 0.12,
+     "owned_change": 0.11,
      "outlook": "Josh Downs is coming off his best performance since being traded to Kansas City, catching eight of 10 targets for 86 yards in a Week 13 win over the Rams. The former Colt could be emerging as Patrick Mahomes' top downfield option, and over four games with his new squad, Downs has posted a 17-211-1 line on 24 targets. He'll look to keep rolling in Week 14 against a Bengals secondary that ranks 13th in fantasy points per game allowed to WRs.",
      "slot": "WR"
     },
@@ -2108,7 +2108,7 @@
      "proj": 11.1,
      "last_week": 7.0,
      "owned_pct": 81.4,
-     "owned_change": 1.48,
+     "owned_change": 1.44,
      "outlook": "Jake Bates will aim to benefit in Week 14 as the Lions play the Titans. Bates went two-for-three on field-goal attempts and nailed both of his extra-point tries in a Week 13 win over the Falcons. He's gone 21-for-24 on field-goal boots and made all but one of his 39 XPAs this campaign. He'll face a Tennessee squad that's allowed the most fantasy points to kickers on the year.",
      "slot": "K"
     },
@@ -2121,7 +2121,7 @@
      "proj": 8.5,
      "last_week": 5.0,
      "owned_pct": 39.8,
-     "owned_change": -1.04,
+     "owned_change": -1.02,
      "outlook": "Dominic Zvada missed yet another kick last game for the Giants. Zvada failed on an extra point attempt in the 33-23 loss to the Niners. While he did connect on one field goal and two other extra points, Zvada has now missed eight total kicks through 12 contests. One has to wonder just how long special teams guru John Harbaugh will stick with his struggling kicker. In Week 14, opportunities will also be limited against a Seahawks squad allowing just 17.7 points per tilt, which is third in the NFL.",
      "slot": "BN"
     },
@@ -2147,7 +2147,7 @@
      "proj": 7.9,
      "last_week": 5.7,
      "owned_pct": 28.4,
-     "owned_change": -0.62,
+     "owned_change": -0.61,
      "outlook": "Samaje Perine and the Bengals face off against the 9-3 Chiefs at home in Week 14. He rushed seven times for 17 yards and a touchdown but was not targeted in the passing game during Cincinnati's Week 13 loss. Perine managed to lead his team in carries for the second straight week despite losing a fumble, but he finished third in yardage. He'll try to make more of his touches versus a Kansas City defense allowing the fourth-fewest fantasy points per game (19.0) to RBs.",
      "slot": "RB"
     },
@@ -2160,7 +2160,7 @@
      "proj": 0.0,
      "last_week": 0.0,
      "owned_pct": 23.5,
-     "owned_change": -0.9,
+     "owned_change": -0.88,
      "outlook": "Antonio Williams will not suit up in Week 14 for the Commanders. The rookie recently underwent knee surgery and will be sidelined for the foreseeable future. In his stead, look for Treylon Burks and Dyami Brown to gobble up additional looks in the passing game behind Stefon Diggs. Week 14 opponent Houston has been surprisingly suspect against the pass in 2026, allowing 235.9 passing yards per tilt, which is 28th in the NFL.",
      "slot": "FLEX"
     },
@@ -2173,7 +2173,7 @@
      "proj": 5.8,
      "last_week": 7.0,
      "owned_pct": 68.8,
-     "owned_change": -0.38,
+     "owned_change": -0.37,
      "outlook": "",
      "slot": "D/ST"
     }
@@ -2214,7 +2214,7 @@
    "proj": 5.4,
    "last_week": null,
    "owned_pct": 75.0,
-   "owned_change": -0.71,
+   "owned_change": -0.7,
    "outlook": ""
   },
   {
@@ -2226,7 +2226,7 @@
    "proj": 12.7,
    "last_week": null,
    "owned_pct": 72.8,
-   "owned_change": -0.82,
+   "owned_change": -0.81,
    "outlook": "Matthew Stafford hurt his shoulder last Thursday against the Chiefs but doesn't appear to be at risk of missing the Rams' Week 14 clash against San Francisco. That's good news for Los Angeles, as Stafford is the key to holding together a Los Angeles air attack that has been stunned by injuries to superstar WRs Puka Nacua (knee/toe) and Davante Adams (hamstring). The absence of the pair clearly hurt Stafford in Week 13 versus Kansas City, as he threw for a season-low 126 yards. San Francisco's defense against the pass hasn't been as good as the Chiefs' this year, but the 49ers did hold Stafford to just 155 yards with no touchdowns and one interception when the teams met in Week 1."
   },
   {
@@ -2250,7 +2250,7 @@
    "proj": 10.2,
    "last_week": null,
    "owned_pct": 64.8,
-   "owned_change": 0.0,
+   "owned_change": -0.01,
    "outlook": "Jordan Mason will look to get in the end zone again as the Vikings play the Patriots in Week 14. Mason rushed the ball 14 times for 55 yards and a touchdown in Minnesota's Week 13 win over the Panthers. While the former 49er continues to share the backfield with veteran Aaron Jones, the situation has been mutually advantageous in many weeks. New England has ranked middle-of-the-pack in fantasy points allowed to running backs this campaign."
   },
   {
@@ -2262,7 +2262,7 @@
    "proj": 3.7,
    "last_week": null,
    "owned_pct": 64.5,
-   "owned_change": -1.2,
+   "owned_change": -1.18,
    "outlook": ""
   },
   {
@@ -2274,7 +2274,7 @@
    "proj": 8.4,
    "last_week": null,
    "owned_pct": 62.7,
-   "owned_change": -0.69,
+   "owned_change": -0.68,
    "outlook": "Chig Okonkwo had a team-high six targets last game for Washington. Unfortunately, he could do little with the opportunities, catching two passes for 12 yards in the 27-20 loss to his former squad, the Tennessee Titans. However, Okonkwo has at least six targets in six of his last eight outings played.  With rookie wideout Antonio Williams sidelined in the short term following knee surgery, Okonkwo could also see some additional looks, including versus the Texans in Week 14. Houston has been surprisingly suspect against the pass in 2026, allowing 235.9 passing yards per tilt, which is 28th in the NFL."
   },
   {
@@ -2286,7 +2286,7 @@
    "proj": 10.0,
    "last_week": null,
    "owned_pct": 60.4,
-   "owned_change": 1.31,
+   "owned_change": 1.29,
    "outlook": "Cameron Dicker was busy once again in the Chargers' Week 13 loss to the Buccaneers, booting a season-high four field goals on four attempts but not getting any PATs. It's the fourth time in the last six games that Dicker has converted at least three FGs, but the team's offensive inefficiency could improve after OC Mike McDaniel was fired following the loss. Interim OC Shane Day's mandate will be to fix what's wrong with quarterback Justin Herbert, and if he's successful, it could lead to more extra points and fewer field goals for Dicker. He could get plenty of each in Week 14 against a Raiders team allowing 28.3 points per game, 29th in the league."
   },
   {
@@ -2297,8 +2297,8 @@
    "injury": "ACTIVE",
    "proj": 8.7,
    "last_week": null,
-   "owned_pct": 60.1,
-   "owned_change": -0.51,
+   "owned_pct": 60.2,
+   "owned_change": -0.47,
    "outlook": "Chris Boswell and the Steelers will attempt to win a third straight game when they visit the Jaguars on Monday Night Football in Week 14. He connected on both of his field goals and his lone extra point, including the game-winning 32-yarder as time expired, during Pittsburgh's Week 13 victory. Boswell has now made multiple FGs in three consecutive contests, and he'll aim to keep rolling versus a Jacksonville defense giving up the fourth-fewest points (17.8) in 2026."
   },
   {
@@ -2310,7 +2310,7 @@
    "proj": 6.1,
    "last_week": null,
    "owned_pct": 59.3,
-   "owned_change": -0.66,
+   "owned_change": -0.65,
    "outlook": ""
   },
   {
@@ -2322,7 +2322,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 58.5,
-   "owned_change": -1.28,
+   "owned_change": -1.25,
    "outlook": "Dallas Goedert tried his best to play last game for the Eagles, but a shoulder ailment forced him early from the loss to the Cardinals. Goedert would now seemingly be unlikely to play in Week 14 versus the Colts. Indy is allowing 222.5 passing yards per tilt, which is 17th in the league. Likewise, the Colts have surrendered 21 passing scores in 2026, which is tied for 24th in the NFL. The combination of Zach Ertz, Grant Calcaterra and Johnny Mundt should split Goedert's usual workload."
   },
   {
@@ -2334,7 +2334,7 @@
    "proj": 7.1,
    "last_week": null,
    "owned_pct": 57.4,
-   "owned_change": -1.22,
+   "owned_change": -1.21,
    "outlook": "Rico Dowdle and the Steelers visit Jacksonville for a Week 14 matchup on Monday Night Football. He rushed twice for no gain and caught his lone target for minus-seven yards before exiting Pittsburgh's Week 13 win with a concussion. Dowdle is reportedly progressing well, but he'll need to clear the NFL's five-step protocol before returning to game action. If he suits up, he'll face a tough test against the Jaguars' top-ranked run defense."
   },
   {
@@ -2346,7 +2346,7 @@
    "proj": 9.0,
    "last_week": null,
    "owned_pct": 54.4,
-   "owned_change": 0.02,
+   "owned_change": 0.03,
    "outlook": "Jason Myers will hope the Seahawks can build upon a big Week 13 offensive performance when Seattle faces the Giants in Week 14. After being held to 21 or fewer points in six straight games, Seattle exploded for 36 points against Dallas this past Monday. That included three field goals by Meyers -- the first time he made that many field goals in a game since Week 5 against San Francisco. Meyers' prospects aren't as great in Week 14, as the Giants are tied for the sixth in the league with just 21 field-goal attempts yielded this season."
   },
   {
@@ -2358,7 +2358,7 @@
    "proj": 9.5,
    "last_week": null,
    "owned_pct": 53.9,
-   "owned_change": 0.77,
+   "owned_change": 0.74,
    "outlook": "Marvin Harrison was targeted six times in Week 13 against the Steelers, ranking third on the team behind Xavier Hutchinson and Nico Collins, who each had seven targets. Harrison has caught 14 of 21 targets for 171 yards and two touchdowns over five contests with Houston. He should be in line for heavy involvement again in Week 14 against the Commanders, even if only as a flex option, since he's the No. 3 option at WR behind Collins and Hutchinson. Harrison has been trending in the right direction, though, with eight catches on 10 targets for 111 yards in his last two games."
   },
   {
@@ -2382,7 +2382,7 @@
    "proj": 5.5,
    "last_week": null,
    "owned_pct": 46.4,
-   "owned_change": -0.42,
+   "owned_change": -0.41,
    "outlook": "In Week 14, Mark Andrews and the Ravens battle the Buccaneers in a matchup between 4-8 teams. He corralled two of three targets for 20 yards during Baltimore's Week 12 loss in overtime. Andrews continues to trend downward in the fantasy landscape, as he's now had three or fewer receptions in six of his last seven outings. The 31-year-old will look to take advantage of a Tampa Bay defense allowing 14.6 fantasy points per game to TEs, which ranks 25th."
   },
   {
@@ -2406,7 +2406,7 @@
    "proj": 7.8,
    "last_week": null,
    "owned_pct": 43.7,
-   "owned_change": -0.53,
+   "owned_change": -0.52,
    "outlook": "Makai Lemon was held in check last game for the Eagles. The rookie finished with three catches for just 21 yards in the 39-38 loss to the Cards. Since the return of Devonta Smith from injury, Lemon's targets have taken a nosedive. He is averaging a little more than four targets per contest over the last three outings. By contrast, he had at least six targets in each of the six games prior to that.  In Week 14, the Eagles will face a subpar Colts pass defense. Indy is allowing 222.5 passing yards per tilt, which is 17th in the league. Likewise, the Colts have surrendered 21 passing scores in 2026, which is tied for 24th in the NFL."
   },
   {
@@ -2418,7 +2418,7 @@
    "proj": 8.7,
    "last_week": null,
    "owned_pct": 43.5,
-   "owned_change": -0.79,
+   "owned_change": -0.77,
    "outlook": ""
   },
   {
@@ -2430,7 +2430,7 @@
    "proj": 9.8,
    "last_week": null,
    "owned_pct": 42.8,
-   "owned_change": 0.58,
+   "owned_change": 0.55,
    "outlook": "Pat Bryant is coming off a career-best performance in the Broncos' Week 13 rout of the Dolphins, catching all eight of his targets for 115 yards and two touchdowns. The second-year wideout appears to be Bo Nix's favorite downfield option, and over four games since returning from an ankle injury, Bryant has amassed a 19-245-3 line on 24 targets. He'll look to keep rolling in a tough Week 14 matchup against a Jets secondary that ranks fifth in fantasy points per game allowed to WRs."
   },
   {
@@ -2442,7 +2442,7 @@
    "proj": 10.3,
    "last_week": null,
    "owned_pct": 40.9,
-   "owned_change": 0.1,
+   "owned_change": 0.09,
    "outlook": "Caleb Douglas continues to collect consistent volume ahead of the Dolphins' Week 14 matchup with the Bears. Douglas has at least six targets in six straight outings, four times garnering eight-plus despite a sputtering passing attack behind Kyle McCord. High targets remain paramount in a matchup against a secondary that's surrendering a targetable 8.4 yards per target to wide receivers, and the Bears have allowed 68 yards or more to wideouts five times in the last three weeks, setting Douglas up to be a capable WR3 option despite quarterback liabilities."
   },
   {
@@ -2454,7 +2454,7 @@
    "proj": 2.2,
    "last_week": null,
    "owned_pct": 40.7,
-   "owned_change": -1.08,
+   "owned_change": -1.07,
    "outlook": ""
   },
   {
@@ -2466,7 +2466,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 40.7,
-   "owned_change": -0.86,
+   "owned_change": -0.85,
    "outlook": ""
   },
   {
@@ -2478,7 +2478,7 @@
    "proj": 3.4,
    "last_week": null,
    "owned_pct": 40.4,
-   "owned_change": -0.78,
+   "owned_change": -0.76,
    "outlook": "The Jaguars signed J.K. Dobbins on Monday, Dec. 7, and he could be an option out of the backfield in Week 14 against a Steelers team that ranks fourth in rushing yards allowed to RBs this season. With Bhayshul Tuten (ankle/foot) having missed two straight games and facing an uncertain return timeline, Dobbins could be a candidate to steal touches from the likes of Chris Rodriguez and Ameer Abdullah. Dobbins was averaging 3.3 yards per carry over 10 games before being released by the Broncos."
   },
   {
@@ -2490,7 +2490,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 40.2,
-   "owned_change": -1.79,
+   "owned_change": -1.76,
    "outlook": ""
   },
   {
@@ -2514,7 +2514,7 @@
    "proj": 12.9,
    "last_week": null,
    "owned_pct": 38.8,
-   "owned_change": -1.37,
+   "owned_change": -1.34,
    "outlook": "Sam Darnold will look to keep Seattle in a heated NFC playoff race in Week 14 against the Giants. Darnold didn't need to do much this past Monday against Dallas, as he threw for a modest 137 yards with no touchdowns or interceptions as the Seahawks' running game led the team to an easy win. Still, the performance was notable because it was the first time since Week 1 (when he exited with an injury after just two pass attempts) that Darnold didn't throw an interception. That will make for an interesting challenge against the Giants, who are tied for eighth in the NFL with 11 pickoffs this season but also are tied for 26th with 22 passing touchdowns allowed."
   },
   {
@@ -2598,7 +2598,7 @@
    "proj": 9.5,
    "last_week": null,
    "owned_pct": 35.8,
-   "owned_change": 0.82,
+   "owned_change": 0.8,
    "outlook": "Cairo Santos will look to stay accurate as the Bears play the Dolphins in Week 14. Santos made two of three field-goal attempts and nailed all three XPAs in a Week 13 win over the Jaguars. The veteran kicker has now missed just one kick in his last five outings. Miami has ranked 29th in fantasy points allowed to kickers this campaign."
   },
   {
@@ -2610,7 +2610,7 @@
    "proj": 6.6,
    "last_week": null,
    "owned_pct": 34.4,
-   "owned_change": -0.74,
+   "owned_change": -0.73,
    "outlook": "Mike Gesicki and the Bengals battle the 9-3 Chiefs at home in Week 14. He hauled in his lone target for 12 yards during Cincinnati's Week 13 loss, and he's now tallied just one reception in three of his last four outings. Gesicki's involvement remained limited despite the absence of Tee Higgins (hamstring) for the second straight week. Kansas City's defense is elite, but they're tied for 27th in fantasy points allowed per game (15.7) to tight ends, making Gesicki an intriguing option at the position in Week 14."
   },
   {
@@ -2622,7 +2622,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 33.2,
-   "owned_change": -0.42,
+   "owned_change": -0.41,
    "outlook": "Chris Godwin is expected to remain the Buccaneers' top safety blanket during the Week 14 matchup against the Ravens. Godwin has been one of Tampa Bay's most productive receivers this season, catching 41 of 55 targets for 345 yards and no touchdowns. However, his large role in the team's offense hasn't translated to much fantasy production, with Baker Mayfield and the passing attack as a whole struggling for most of the year. Despite this, Godwin could still succeed against the Ravens in Week 14, as Baltimore has allowed 7.3 yards per pass attempt this season."
   },
   {
@@ -2634,7 +2634,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 33.1,
-   "owned_change": -0.27,
+   "owned_change": -0.26,
    "outlook": "Alec Pierce has been on injured reserve since Sept. 26. While head coach Shane Steichen has reiterated on multiple occasions that the wideout hasn't been shut down for the season, his return to game action doesn't appear imminent. Pierce doesn't seem on track to practice this week and is likely to be ruled out for Week 14 against the Eagles. That would mean names such as Laquon Treadwell, Anthony Gould and Deion Burks would be in line for bigger roles in the passing game once again."
   },
   {
@@ -2646,7 +2646,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 33.1,
-   "owned_change": -0.79,
+   "owned_change": -0.77,
    "outlook": ""
   },
   {
@@ -2658,7 +2658,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 32.3,
-   "owned_change": -1.4,
+   "owned_change": -1.38,
    "outlook": "Harrison Butker ceded the Kansas City kicking job to Justin Tucker in a Week 13 win over the Rams and watched as the former Raven converted three of four field goal attempts. That's a vast improvement on Butker's 65.2% success rate (15-for-23) on the season. Coach Andy Reid hasn't yet made a final decision on who his kicker will be for the rest of the season and into the playoffs, but Butker is expected to be inactive again in Week 14 against the Bengals while Tucker gets another look."
   },
   {
@@ -2670,7 +2670,7 @@
    "proj": 5.9,
    "last_week": null,
    "owned_pct": 31.6,
-   "owned_change": -0.51,
+   "owned_change": -0.5,
    "outlook": "Brian Thomas Jr. has endured a disappointing season from a fantasy perspective, averaging just 14.3 receiving yards and 2.8 targets per game while scoring three touchdowns across 12 appearances. While he could be in line for an expanded role if Parker Washington (shoulder) is out in Week 14 against the Steelers, he didn't record a single catch in Week 13 against the Bears. His limited season-long involvement makes him a speculative deep-league option against a Pittsburgh defense that ranks among the best in fantasy pass defense this season, allowing just 17.5 fantasy points per game to wideouts."
   },
   {
@@ -2682,7 +2682,7 @@
    "proj": 3.4,
    "last_week": null,
    "owned_pct": 31.5,
-   "owned_change": -2.11,
+   "owned_change": -2.06,
    "outlook": ""
   },
   {
@@ -2706,7 +2706,7 @@
    "proj": 5.3,
    "last_week": null,
    "owned_pct": 30.4,
-   "owned_change": -0.62,
+   "owned_change": -0.61,
    "outlook": "Kaelon Black remains rooted in a complementary role as the 49ers' No. 2 running back heading into a Week 14 matchup versus the Rams. Black turned seven touches into 31 yards this past Sunday against the Giants, marking his third straight game with seven or fewer touches. That's a sharp downturn after he logged double-digit totes three straight games from Week 7 to Week 10. While the Rams rank second in the NFL with just 3.44yards per carry allowed to RBs, Black did have one of his best performances of the campaign against Los Angeles, recording 70 yards on 15 touches in Week 1."
   },
   {
@@ -2718,7 +2718,7 @@
    "proj": 4.5,
    "last_week": null,
    "owned_pct": 30.3,
-   "owned_change": -0.52,
+   "owned_change": -0.51,
    "outlook": "Michael Pittman Jr. and the Steelers look to win a third consecutive contest when they visit the Jaguars on Monday Night Football in Week 14. He caught both of his targets for 29 yards during Pittsburgh's Week 13 victory. Pittman's limited involvement on offense continued, as he's now generated an underwhelming 10-125-0 line on 16 targets across five appearances in 2026. Up next is a favorable matchup versus a Jacksonville defense allowing 35.1 fantasy points per game to WRs, which ranks 28th."
   },
   {
@@ -2730,7 +2730,7 @@
    "proj": 8.0,
    "last_week": null,
    "owned_pct": 30.1,
-   "owned_change": 0.31,
+   "owned_change": 0.3,
    "outlook": "Emanuel Wilson appears to have captured Seattle's No. 2 RB role ahead of a Week 14 clash against the Giants. With Jadarian Price (knee) and George Holani (knee) out this past Monday in a win over Dallas, Wilson stepped up as Zach Charbonnet's backup and gained 102 yards on 15 touches. It was the third time this season that Wilson has gone over 100 total yards in a game, so there's reason to believe he can continue to succeed if given enough touches. He'll draw another favorable matchup in Week 14, as the Giants rank 15th in the NFL with 17.2 fantasy points per game allowed to running backs."
   },
   {
@@ -2742,7 +2742,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 30.0,
-   "owned_change": -0.36,
+   "owned_change": -0.35,
    "outlook": ""
   },
   {
@@ -2754,7 +2754,7 @@
    "proj": 9.5,
    "last_week": null,
    "owned_pct": 28.8,
-   "owned_change": 0.38,
+   "owned_change": 0.4,
    "outlook": "Josh Cameron has recorded 22 receptions on 36 targets for 307 yards and three touchdowns across 12 appearances this season, averaging nearly 14 yards per catch despite receiving only three targets per game. The Jacksonville receiver could benefit from an expanded offensive role against Pittsburgh in Week 14 if Parker Washington (shoulder) remains sidelined, especially after he ranked second on the team in targets behind Jakobi Meyers. The Steelers have allowed 17.5 fantasy points per game to wideouts, the fourth-fewest in the league, so this matchup should be far from ideal."
   },
   {
@@ -2778,7 +2778,7 @@
    "proj": 5.3,
    "last_week": null,
    "owned_pct": 28.3,
-   "owned_change": -0.5,
+   "owned_change": -0.49,
    "outlook": "Dalton Schultz has caught 41 of his 57 targets for 417 yards and two touchdowns across 12 appearances this season, averaging 3.4 receptions and 34.8 receiving yards per game. The Houston tight end stands out as an appealing streaming option against Washington in Week 14, especially if injuries among the Texans' wide receivers create more opportunities for him, and he's looking to bounce back after being limited to just one catch in the Week 13 loss to the Steelers. The Commanders have surrendered a league-worst 12.5 fantasy points per game to TEs in 2026, so this looks like an ideal matchup for Schultz on paper."
   },
   {
@@ -2790,7 +2790,7 @@
    "proj": 11.9,
    "last_week": null,
    "owned_pct": 28.1,
-   "owned_change": 4.68,
+   "owned_change": 4.54,
    "outlook": "Jaylen Wright hasn't factored into the Dolphins' running game, but could be forced into action in Week 14 against the Bears if Ollie Gordon is unable to play due to an ankle issue. Wright hasn't collected more than six carries all season and is averaging a mere 1.4 yards per carry. But if forced into a volume role, Wright takes aim at a defense that's allowing 4.8 yards per carry, suggesting he could be a desperation play."
   },
   {
@@ -2802,7 +2802,7 @@
    "proj": 7.6,
    "last_week": null,
    "owned_pct": 27.9,
-   "owned_change": 1.56,
+   "owned_change": 1.53,
    "outlook": "Cade Otton is expected to remain the Buccaneers' top tight end during the Week 14 matchup against the Ravens. Otton was Tampa Bay's leading receiver during the Week 13 win over the Chargers, catching all four of his targets for 58 yards. Otton has now put together back-to-back impressive performances, catching nine of 12 targets for 118 yards over his last two games. Additionally, he's in for a favorable Week 14 matchup against a Ravens defense that's given up 14.2 fantasy points per game to opposing tight ends this year."
   },
   {
@@ -2814,7 +2814,7 @@
    "proj": 12.6,
    "last_week": null,
    "owned_pct": 27.4,
-   "owned_change": -0.62,
+   "owned_change": -0.61,
    "outlook": "J.J. McCarthy tossed two touchdown passes last game for the Giants. However, he also threw two interceptions in the 33-23 loss to the 49ers. McCarthy has thrown for over 235 yards in three of the last four outings for the G-Men, and has at least one touchdown pass in every game over that span. Unfortunately, in Week 14, McCarthy will face a tall task versus the Seahawks. Seattle has allowed the fewest passing yards in the NFL to date."
   },
   {
@@ -2826,7 +2826,7 @@
    "proj": 16.8,
    "last_week": null,
    "owned_pct": 27.4,
-   "owned_change": 1.15,
+   "owned_change": 1.12,
    "outlook": "Shedeur Sanders and the Browns look to win a second straight game when they host the Falcons in Week 14. He threw for 209 yards with two TDs and zero INTs and had 11 carries for 75 yards during Cleveland's Week 13 victory. Sanders looked poised and in command of the offense while leading his team in rushing yards. He'll look to keep rolling versus an Atlanta defense allowing 21.0 fantasy points per game (T-21st) to QBs."
   },
   {
@@ -2874,7 +2874,7 @@
    "proj": 10.4,
    "last_week": null,
    "owned_pct": 26.1,
-   "owned_change": 7.17,
+   "owned_change": 7.15,
    "outlook": "Isiah Pacheco will look to make his season debut in Week 14 as the Lions play the Titans. Pacheco was questionable ahead of Week 13 with his back injury, but he ultimately was not activated from IR. Either way, his returning to practice makes it likely he may be active this week or next. If Pacheco is able to play, it's unknown if he'll take the backup role from Sione Vaki."
   },
   {
@@ -2886,7 +2886,7 @@
    "proj": 6.5,
    "last_week": null,
    "owned_pct": 25.7,
-   "owned_change": 2.33,
+   "owned_change": 2.28,
    "outlook": ""
   },
   {
@@ -2922,7 +2922,7 @@
    "proj": 9.1,
    "last_week": null,
    "owned_pct": 25.0,
-   "owned_change": 0.06,
+   "owned_change": 0.05,
    "outlook": "Xavier Hutchinson has established a meaningful role in Houston's passing attack this season as a secondary option behind clear-cut No. 1 Nico Collins, recording 35 receptions on 67 targets for 452 yards and three touchdowns while averaging 5.6 targets per game. The receiver offers deep-league flex appeal against Washington in Week 14, particularly if injuries continue to limit the Texans' alternatives behind Nico Collins, though his 51.5 percent catch rate introduces considerable volatility. The Commanders have surrendered 32.9 fantasy points per game to receivers, providing Hutchinson with a reasonably favorable matchup."
   },
   {
@@ -2946,7 +2946,7 @@
    "proj": 7.4,
    "last_week": null,
    "owned_pct": 23.4,
-   "owned_change": -0.35,
+   "owned_change": -0.34,
    "outlook": "In Week 14, Evan McPherson and the Bengals aim to get back in the win column when the 9-3 Chiefs pay a visit. He made his only field goal attempt and PAT during Cincinnati's Week 13 defeat. The 27-year-old is now 18-for-19 on FGs and 37-for-38 on PATs in 2026, and he'll hope to get more involved versus a Kansas City defense giving up a league-low 15.5 points per game."
   },
   {
@@ -2958,7 +2958,7 @@
    "proj": 4.6,
    "last_week": null,
    "owned_pct": 23.3,
-   "owned_change": -0.41,
+   "owned_change": -0.4,
    "outlook": "Juwan Johnson is expected to remain the Saints' top tight end during the Week 14 matchup against the Panthers. Johnson returned from wrist and hamstring injuries during the Week 13 loss to the Packers, catching one of two targets for three yards. Johnson has really struggled over his last six games, hauling in just six of 13 targets for 72 yards and one touchdown, making it hard to trust him as a fantasy starter going forward. Additionally, he's in for a tougher Week 14 matchup against a Carolina defense that's given up 12.5 fantasy points per game to opposing tight ends this season."
   },
   {
@@ -2982,7 +2982,7 @@
    "proj": 9.2,
    "last_week": null,
    "owned_pct": 22.2,
-   "owned_change": 0.48,
+   "owned_change": 0.47,
    "outlook": "Konata Mumpfield has emerged as the Rams' clear No. 1 wideout heading into a Week 14  matchup against San Francisco. While he logged a modest 4-33-0 receiving line last Thursday against the Chiefs, Mumpfield co-led the team in receiving yards and logged a 92% offensive snap share -- substantially ahead of CJ Daniels, whose 19% share was second-most among Rams wideouts. Puka Nacua (knee/toe) is done for the season, and Davante Adams (hamstring) is expected to be out for at least one more game, so Mumpfield will likely lead Los Angeles' WR corps again versus San Francisco. He could find success against a 49ers defense that has allowed 13 receiving TDs to wideouts, tied for seventh-most in the NFL."
   },
   {
@@ -2994,7 +2994,7 @@
    "proj": 6.2,
    "last_week": null,
    "owned_pct": 21.9,
-   "owned_change": 2.93,
+   "owned_change": 2.88,
    "outlook": ""
   },
   {
@@ -3006,7 +3006,7 @@
    "proj": 6.2,
    "last_week": null,
    "owned_pct": 21.8,
-   "owned_change": 0.09,
+   "owned_change": 0.08,
    "outlook": "Michael Mayer took advantage of Brock Bowers' absence in the Raiders' last game before their bye, catching all five of his targets from Fernando Mendoza for 73 yards and a touchdown. Bowers is expected to return from an ankle injury after the Week 13 bye, however, relegating Mayer to a complementary role in the passing attack. Mayer isn't likely to make a splash in Week 14 against a Chargers defense that ranks 12th in fantasy points per game allowed to TEs."
   },
   {
@@ -3018,7 +3018,7 @@
    "proj": 9.0,
    "last_week": null,
    "owned_pct": 21.3,
-   "owned_change": 0.47,
+   "owned_change": 0.46,
    "outlook": "Matt Gay hasn't missed a kick since Week 7, and over the Raiders' last three games with rookie Fernando Mendoza at quarterback, the veteran kicker has converted six field goals and five PATs. Coming out of a bye, Mendoza should have a firmer grasp of Klint Kubiak's scheme, and the return of star tight end Brock Bowers from an ankle injury will also boost the team's offense. Gay could be busy in Week 14 against a Chargers team allowing 26.8 points per game, 27th in the league."
   },
   {
@@ -3030,7 +3030,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 21.1,
-   "owned_change": -0.93,
+   "owned_change": -0.92,
    "outlook": ""
   },
   {
@@ -3042,7 +3042,7 @@
    "proj": 4.3,
    "last_week": null,
    "owned_pct": 20.7,
-   "owned_change": -1.34,
+   "owned_change": -1.32,
    "outlook": ""
   },
   {
@@ -3102,7 +3102,7 @@
    "proj": 7.0,
    "last_week": null,
    "owned_pct": 17.5,
-   "owned_change": 0.18,
+   "owned_change": 0.17,
    "outlook": "Audric Estime is expected to remain one of the Saints' top running backs during the Week 14 matchup against the Panthers. Estime led New Orleans in carries during the Week 13 loss to the Packers, rushing 19 times for 106 yards in the best game of his young NFL career. With quarterback Tyler Shough (shoulder) out for the foreseeable future, it appears head coach Kellen Moore will rely more on the ground game, rushing a season-high 41 times against the Packers. This bodes well for Estime's rest-of-season outlook, as he'll likely receiving more scoring opportunities, despite splitting work with Travis Etienne. Additionally, Estime is in for a very favorable Week 14 matchup against a Panthers defense that's given up a whopping 20 touchdowns to RBs this season, the most in the NFL."
   },
   {
@@ -3126,7 +3126,7 @@
    "proj": null,
    "last_week": null,
    "owned_pct": 16.3,
-   "owned_change": -1.01,
+   "owned_change": -1.0,
    "outlook": ""
   },
   {
@@ -3162,7 +3162,7 @@
    "proj": 7.5,
    "last_week": null,
    "owned_pct": 15.1,
-   "owned_change": -0.43,
+   "owned_change": -0.42,
    "outlook": "Austin Ekeler handled just four touches last game for the Commanders. Meanwhile, starter Jacory Croskey-Merritt rushed 14 times for 45 yards and a touchdown; Bill has now scored on the ground in four-straight games played. That leaves Ekeler merely fighting for scraps in Week 14 versus a Texans defense that has been decent against the run in 2026. Houston is allowing just 96.1 rushing yards per tilt, which is eighth in the NFL."
   },
   {
@@ -3270,7 +3270,7 @@
    "proj": 9.2,
    "last_week": null,
    "owned_pct": 13.2,
-   "owned_change": 1.01,
+   "owned_change": 1.0,
    "outlook": "Keaton Mitchell returned in Week 13 from a one-game absence but handled just four touches in the Chargers' loss to the Buccaneers while working behind Omarion Hampton, turning that volume into a meager eight scrimmage yards. Offensive coordinator Mike McDaniel, who championed Mitchell's signing in the offseason, was fired after the loss, and interim OC Shane Day will be more focused on getting quarterback Justin Herbert right, so the pecking order in the backfield isn't likely to change. Mitchell might still be able to contribute a big play or two in Week 14 against a Raiders defense that's tied for 26th in fantasy points per game allowed to RBs."
   },
   {
@@ -3342,7 +3342,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 12.2,
-   "owned_change": -0.43,
+   "owned_change": -0.42,
    "outlook": ""
   },
   {
@@ -3366,7 +3366,7 @@
    "proj": 16.5,
    "last_week": null,
    "owned_pct": 11.7,
-   "owned_change": 0.7,
+   "owned_change": 0.68,
    "outlook": "Anthony Richardson has completed 16 of his 29 passing attempts for 206 yards and an interception across three appearances this season, adding 59 rushing yards and a touchdown on 16 carries. He's been confirmed as the starter for the rest of the season. The Indianapolis quarterback offers intriguing rushing upside against Philadelphia in Week 14 if he retains the starting job, although his limited passing production makes him considerably riskier in single-quarterback leagues. The Eagles have surrendered 19.2 fantasy points per game to quarterbacks, providing Richardson with a favorable matchup."
   },
   {
@@ -3390,7 +3390,7 @@
    "proj": 9.8,
    "last_week": null,
    "owned_pct": 11.4,
-   "owned_change": 0.61,
+   "owned_change": 0.6,
    "outlook": "Andre Szmyt and the Browns receive a visit from their former head coach when they host the Falcons in Week 14. He was perfect for the second straight week during Cleveland's Week 13 win, finishing 2-for-2 on field goals and 3-for-3 on extra-point tries. The Browns have scored 22 or more points in three of their last four outings, and Szmyt will try to stay involved against an Atlanta defense giving up 29.3 points over its last four contests."
   },
   {
@@ -3426,7 +3426,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 9.4,
-   "owned_change": -0.44,
+   "owned_change": -0.43,
    "outlook": ""
   },
   {
@@ -3450,7 +3450,7 @@
    "proj": 9.2,
    "last_week": null,
    "owned_pct": 9.2,
-   "owned_change": 0.55,
+   "owned_change": 0.53,
    "outlook": "Justin Tucker acquitted himself fairly well in his first NFL action since 2024, converting three of four field goal attempts in Kansas City's Week 13 win over the Rams. His one miss came from 49 yards out in the third quarter on his final kick, as the ball drifted wide right. Harrison Butker remains on the roster for now, but Tucker appears to be getting a real chance to win the full-time job. The former Raven is expected to be elevated from the practice squad again for Week 14's clash with a Bengals team allowing 20.9 points per game, 12th in the league."
   },
   {
@@ -3498,7 +3498,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 7.8,
-   "owned_change": -1.19,
+   "owned_change": -1.18,
    "outlook": ""
   },
   {
@@ -3510,7 +3510,7 @@
    "proj": 9.0,
    "last_week": null,
    "owned_pct": 7.8,
-   "owned_change": 1.09,
+   "owned_change": 1.08,
    "outlook": "Trey Smack will look to stay hot as the Packers play the Bills in Week 14. Smack has been perfect in the two games since Green Bay's bye week, going six-for-six on field-goal shots and making all four of his PATs. Buffalo has allowed a middle-of-the-pack 7.8 fantasy points per game to kickers in the last four weeks."
   },
   {
@@ -3534,7 +3534,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 7.0,
-   "owned_change": -0.66,
+   "owned_change": -0.65,
    "outlook": ""
   },
   {
@@ -3558,7 +3558,7 @@
    "proj": 8.5,
    "last_week": null,
    "owned_pct": 6.8,
-   "owned_change": 0.11,
+   "owned_change": 0.1,
    "outlook": "Darius Cooper found the end zone last game for the Eagles. Cooper reeled in two passes for 30 yards and the score in the 39-38 loss to the Cardinals. Cooper saw five targets for the game.  In fact, Cooper has notched at least five targets in four of his last five outings. In Week 14, the Eagles will face a subpar Colts pass defense. Indy is allowing 222.5 passing yards per tilt, which is 17th in the league. Likewise, the Colts have surrendered 21 passing scores in 2026, which is tied for 24th in the NFL."
   },
   {
@@ -3594,7 +3594,7 @@
    "proj": 7.5,
    "last_week": null,
    "owned_pct": 6.6,
-   "owned_change": 1.05,
+   "owned_change": 1.04,
    "outlook": "Colby Parkinson is likely to remain a key part of Los Angeles' offense in Week 14 against San Francisco. Parkinson led the Rams with four catches last Thursday against the Chiefs, though he managed a modest 29 yards on those receptions. Parkinson has at least four catches in four of his past six games, and Los Angeles QB Matthew Stafford has been relying on his tight ends quite a bit in the wake of injuries to star wideouts Puka Nacua (knee/toe) and Davante Adams (hamstring). The 49ers rank 15th in the league with 52.0 receiving yards per game allowed to tight ends this year."
   },
   {
@@ -3618,7 +3618,7 @@
    "proj": 7.1,
    "last_week": null,
    "owned_pct": 6.5,
-   "owned_change": -0.33,
+   "owned_change": -0.32,
    "outlook": "Greg Dulcich brings inconsistent usage into the Dolphins' Week 14 matchup with the Bears. Dulcich got two targets for the second time in four weeks in Week 13 while amassing 15 in the two other outings. Chicago has defended tight ends at a high level, allowing 7.0 yards per target and the eighth-fewest fantasy points per game. While Miami will likely need to throw from behind early, Dulcich hasn't shown he can capitalize on additional opportunities."
   },
   {
@@ -3690,7 +3690,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 5.6,
-   "owned_change": -0.3,
+   "owned_change": -0.29,
    "outlook": "Michael Penix (shoulder) will miss his third game of the season due to injury while the Falcons' take on the Browns in Week 14. Penix really struggled prior to his injury, throwing for one touchdown and nine interceptions in his last four full games. Andy Dalton is expected to remain Atlanta's top quarterback while Penix is sidelined."
   },
   {
@@ -3762,7 +3762,7 @@
    "proj": null,
    "last_week": null,
    "owned_pct": 4.8,
-   "owned_change": -0.75,
+   "owned_change": -0.74,
    "outlook": ""
   },
   {
@@ -3810,7 +3810,7 @@
    "proj": 5.4,
    "last_week": null,
    "owned_pct": 4.7,
-   "owned_change": -0.46,
+   "owned_change": -0.45,
    "outlook": "Sam Roush will look to do more as the Bears play the Dolphins in Week 14. Roush failed to bring in either of his two targets in a Week 13 win over the Jaguars, which was especially frustrating with Colston Loveland (knee) sidelined. He'll aim to really step up against a Miami defense that's ranked 26th in fantasy points allowed to TEs this season."
   },
   {
@@ -3822,7 +3822,7 @@
    "proj": 8.8,
    "last_week": null,
    "owned_pct": 4.4,
-   "owned_change": 2.46,
+   "owned_change": 2.4,
    "outlook": ""
   },
   {
@@ -3834,7 +3834,7 @@
    "proj": 4.4,
    "last_week": null,
    "owned_pct": 4.4,
-   "owned_change": -0.08,
+   "owned_change": -0.07,
    "outlook": ""
   },
   {
@@ -3870,7 +3870,7 @@
    "proj": 6.7,
    "last_week": null,
    "owned_pct": 3.8,
-   "owned_change": -0.05,
+   "owned_change": -0.04,
    "outlook": "Ja'Kobi Lane and the Ravens face off against the Buccaneers in Week 14. He was not targeted during Baltimore's Week 12 loss. Lane has now gone without a target in three of his last four games, with his 3-61-0 line on 11 targets in Week 10 a massive outlier for the rookie. He should be left on waiver wires versus a Tampa Bay defense allowing 223.3 pass yards per game."
   },
   {
@@ -3894,7 +3894,7 @@
    "proj": 10.9,
    "last_week": null,
    "owned_pct": 3.5,
-   "owned_change": 0.14,
+   "owned_change": 0.15,
    "outlook": "Mason Rudolph and the Steelers are in Jacksonville for a Week 14 meeting on Monday Night Football. He completed 20 of 29 pass attempts for 286 yards with one TD and one INT and had five carries for two yards during Pittsburgh's Week 13 win. Rudolph has won back-to-back games after taking over for the departed Aaron Rodgers, and the Steelers are now a perfect 6-0 at home in 2026. Rudolph will try to make it three straight victories versus a Jaguars defense that ranks 10th in fantasy points allowed per game (19.9) to QBs."
   },
   {
@@ -3966,7 +3966,7 @@
    "proj": 3.4,
    "last_week": null,
    "owned_pct": 3.1,
-   "owned_change": -0.16,
+   "owned_change": -0.15,
    "outlook": "Will Shipley played second-fiddle to Saqon Barkley last game. Saquon finally broke loose for the Eagles, rushing 13 times for 100 yards and two touchdowns in the 39-38 loss to the Cards. It was the first 100-yard outing of the season for Saquon, as well as his first multi-touchdown game of the year. Barkley has a great chance to continue trending upwards in Week 14 versus the Colts. Indy is allowing 134.5 rushing yards per tilt, which is 30th in the league. Likewise, the Colts have yielded 12 rushing scores in 2026, which is tied for 18th in the NFL. As such, Shipley's utility lies only as a handcuff to Barkley should Saquon get injured again."
   },
   {
