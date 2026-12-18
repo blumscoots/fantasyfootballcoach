@@ -1,5 +1,10 @@
 {
- "at": "2026-12-18T15:11:12+00:00",
- "events": [],
- "relevant": false
+ "at": "2026-12-18T20:41:10+00:00",
+ "events": [
+  "Bucky Irving (Mr. Chow): QUESTIONABLE -> OUT",
+  "Zay Flowers (Mr. Chow): QUESTIONABLE -> ACTIVE",
+  "Trevor Lawrence (Mr. Chow): QUESTIONABLE -> OUT",
+  "Quinshon Judkins (Matt's Magnificent Team): QUESTIONABLE -> OUT"
+ ],
+ "relevant": true
 }
