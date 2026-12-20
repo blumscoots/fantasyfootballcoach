@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T19:06:22+00:00",
+ "fetched_at": "2026-12-20T20:13:01+00:00",
  "key": "espn2",
  "label": "Goldstein Gooners",
  "platform": "espn",
@@ -21,7 +21,7 @@
  "projection": {
   "me": 122.1,
   "opponent": 135.2,
-  "my_win_prob": 0.39
+  "my_win_prob": 0.73
  },
  "teams": [
   {
@@ -58,7 +58,7 @@
      "proj": 8.3,
      "last_week": 6.1,
      "owned_pct": 94.5,
-     "owned_change": -0.04,
+     "owned_change": -0.03,
      "outlook": "Saquon Barkley led the Eagles in rushing last game. Unfortunately, Barkley managed just 43 yards on the ground and was held out of the end zone in the ugly 27-0 loss to the Colts. The task gets no easier in Week 15 versus the Seahawks. Seattle is allowing just 88 rushing yards per tilt, which is third in the league. Likewise, Seattle has given up only eight rushing touchdowns in 2026, which is tied for sixth in the NFL.",
      "slot": "BN"
     },
@@ -71,7 +71,7 @@
      "proj": 9.6,
      "last_week": 5.5,
      "owned_pct": 91.5,
-     "owned_change": -0.16,
+     "owned_change": -0.15,
      "outlook": "Rashee Rice has gone six straight games without getting into the end zone, catching 25 of 35 targets over that stretch for 280 yards. While he remains atop Kansas City's depth chart at wide receiver, Rice hasn't gotten double-digit targets in a game all season and doesn't see the volume usually associated with that role, capping his ceiling. He could make a splash in Week 15 against a Patriots secondary that ranks 29th in fantasy points per game allowed to WRs.",
      "slot": "BN"
     },
@@ -84,7 +84,7 @@
      "proj": 0.0,
      "last_week": 0.0,
      "owned_pct": 82.8,
-     "owned_change": -0.13,
+     "owned_change": -0.12,
      "outlook": "Colston Loveland will look to make a return as the Bears play the Bills in Week 15. Loveland sprained his MCL in a Week 12 win over the Lions, and he's now been sidelined for two straight games. The second-year tight end's practice schedule this week should be the main decider on whether he'll play, especially given that he was never placed on IR. If he's healthy, Loveland will face a Buffalo squad that's ranked 25th in fantasy points per game allowed to TEs in the last four weeks.",
      "slot": "IR"
     },
@@ -136,7 +136,7 @@
      "proj": 12.7,
      "last_week": 16.9,
      "owned_pct": 79.6,
-     "owned_change": 0.13,
+     "owned_change": 0.11,
      "outlook": "KC Concepcion and the Browns are on the road for the first time in over a month to battle the Giants in Week 15. He hauled in nine of 10 targets for 79 yards during Cleveland's Week 14 victory, setting a new career high in receptions for the 2026 first-round pick. Concepcion has quickly emerged as Shedeur Sanders' favorite target since Sanders took over for Deshaun Watson (knee), as the rookie receiver paced his team in receptions, yardage and targets. Concepcion will look to keep that momentum going versus the Giants' 20th-ranked defense in fantasy points allowed per game (33.1) to WRs.",
      "slot": "FLEX"
     },
@@ -149,7 +149,7 @@
      "proj": 10.7,
      "last_week": 3.2,
      "owned_pct": 64.5,
-     "owned_change": -0.25,
+     "owned_change": -0.22,
      "outlook": "Denzel Boston and the Browns aim to win a third consecutive game when they visit the Giants in Week 15. He caught both of his targets for 12 yards before exiting Cleveland's Week 14 win due to a concussion. Boston was unable to return to the contest and will have to clear the league's protocol before getting the green light to play in Week 15. If he's able to suit up, the talented rookie will face a Giants defense that's surrendered the most receiving TDs (17) to WRs.",
      "slot": "BN"
     },
@@ -162,7 +162,7 @@
      "proj": 6.1,
      "last_week": 0.4,
      "owned_pct": 69.8,
-     "owned_change": -0.72,
+     "owned_change": -0.71,
      "outlook": "Emmett Johnson has handled just five touches in two games since Kenneth Walker returned from a groin injury, making the Kansas City rookie tough to roster as long as the team's No. 1 running back is healthy. Johnson will try to pop for a big play or two on his limited volume in Week 15 against a Patriots defense that ranks 17th in fantasy points per game allowed to RBs.",
      "slot": "BN"
     },
@@ -175,7 +175,7 @@
      "proj": 8.4,
      "last_week": 3.0,
      "owned_pct": 28.6,
-     "owned_change": -0.23,
+     "owned_change": -0.22,
      "outlook": "Chase McLaughlin will look to bounce back from a tough outing during the Buccaneers' Week 15 matchup against the Saints. McLaughlin didn't attempt a field goal during the Week 14 win over the Ravens, going three for four on extra-point attempts. On the season, McLaughlin has converted  on 24 of 26 field-goal tries and 28 of 29 point-after attempts, making him one of the league's most accurate kickers. He's in for a favorable Week 15 matchup against a New Orleans defense that's given up 9.0 kicking points per game this season, tied for the fourth-most in the NFL.",
      "slot": "K"
     },
@@ -188,7 +188,7 @@
      "proj": 14.4,
      "last_week": 4.5,
      "owned_pct": 65.2,
-     "owned_change": -0.42,
+     "owned_change": -0.41,
      "outlook": "Kirk Cousins will seek to get back on track as the Vikings play the Lions in Week 15. Cousins threw for 266 yards with a 0:2 TD:INT in a low-scoring win over the Patriots in Week 14. The veteran has now totaled 1,276 passing yards, five touchdowns and six interceptions across five games since rejoining Minnesota. He'll face a Detroit defense that ceded 256 passing yards and two touchdowns to Cam Ward this past weekend.",
      "slot": "BN"
     },
@@ -213,8 +213,8 @@
      "injury": "ACTIVE",
      "proj": 11.6,
      "last_week": null,
-     "owned_pct": 66.3,
-     "owned_change": 0.35,
+     "owned_pct": 66.4,
+     "owned_change": 0.37,
      "outlook": "Tyler Allgeier will look to keep up his recent big production for the Cardinals in Week 15 against the Jets. Allgeier ripped off 141 rushing yards and one touchdown on 29 targets in Week 13 against Philadelphia prior to Arizona's bye. However, Allgeier's momentum could be stalled if Jeremiyah Love (ankle) returns from IR and claims a large share of the RB workload. Allgeier does have a good matchup regardless, as the Jets rank 23rd in the NFL with 4.46 yards per carry allowed to running backs.",
      "slot": "RB"
     },
@@ -227,7 +227,7 @@
      "proj": 7.8,
      "last_week": 7.8,
      "owned_pct": 76.6,
-     "owned_change": -0.12,
+     "owned_change": -0.11,
      "outlook": "Dalton Kincaid may struggle to produce meaningfully when the Bills host the Bears in Week 15. Despite Josh Allen completing a season-high 28 passes in Week 14, Kincaid snagged four of five targets for a mere 38 yards. Since Week 2, Kincaid has topped 41 yards only twice, and between Weeks 6 and 12, his snap percentage decreased every week. Chicago has been a top-10 unit against tight ends, allowing the seventh-fewest fantasy points per game, 6.9 yards per target and only four touchdown receptions in 13 games. With Kincaid's production declining, he's out of the Week 15 fantasy picture.",
      "slot": "TE"
     },
@@ -240,7 +240,7 @@
      "proj": 19.9,
      "last_week": 26.5,
      "owned_pct": 54.7,
-     "owned_change": 2.7,
+     "owned_change": 2.56,
      "outlook": "Anthony Richardson threw three touchdown passes in Indianapolis' Week 14 win over the Eagles and has guided the Colts to 28.5 points per game in his two starts heading into a Week 15 trip to Tennessee. He has rushed for 114 yards and a touchdown across those two starts, and Richardson's rushing upside, coupled with a favorable matchup against a Titans defense that's allowing the most passing yards (268) and points (29.1) per game, gives him starter-level upside for Week 15, even in single-QB formats. The Colts have a dearth of talented pass catchers, and Richardson still has accuracy issues, as his underwhelming 58.3 completion percentage this season has brought his career mark up to 51.7%. Nonetheless, his willingness to push the ball downfield with his big arm and use his 6-foot-4, 244-pound frame and 4.42 speed as a runner gives Richardson plenty of short-term upside as he auditions for a long-term starting role.",
      "slot": "QB"
     }
@@ -423,7 +423,7 @@
      "proj": 7.1,
      "last_week": 0.0,
      "owned_pct": 51.0,
-     "owned_change": 1.2,
+     "owned_change": 1.14,
      "outlook": "",
      "slot": "BN"
     },
@@ -435,8 +435,8 @@
      "injury": "ACTIVE",
      "proj": 14.4,
      "last_week": 10.3,
-     "owned_pct": 36.7,
-     "owned_change": -0.64,
+     "owned_pct": 36.6,
+     "owned_change": -0.63,
      "outlook": "Fernando Mendoza is coming off a shaky performance in the Raiders' Week 14 loss to the Chargers, getting replaced in the fourth quarter by Aidan O'Connell. The rookie is in no danger of losing his starting job, but since taking it over, Mendoza has completed just 55.3% of his passes with a 4:1 TD:INT ratio and 7.0 yards per carry in four games. He'll try to bounce back in Week 15 against a Broncos defense that's tied for 10th in fantasy points per game allowed to QBs.",
      "slot": "QB"
     },
@@ -489,7 +489,7 @@
      "proj": 9.9,
      "last_week": 6.2,
      "owned_pct": 90.2,
-     "owned_change": -0.12,
+     "owned_change": -0.11,
      "outlook": "Cam Skattebo returned from a calf injury last game for the Giants, but could not find much room to roam. Skattebo rushed 11 times for 45 yards in the dismal 38-10 loss to Seattle. Skat has crossed the century mark just one this season, and has been held out of the end zone in three-straight games played. In Week 15, the Giants will face a Browns defense allowing 109.8 rushing yards per tilt, which is 16th in the NFL. However, Cleveland has surrendered only nine rushing touchdowns, which is tied for eighth in the league.",
      "slot": "BN"
     },
@@ -502,7 +502,7 @@
      "proj": 0.0,
      "last_week": 9.8,
      "owned_pct": 95.7,
-     "owned_change": -0.43,
+     "owned_change": -0.41,
      "outlook": "Bucky Irving is uncertain to play for the Buccaneers in Week 15 as he tends to an ankle injury, which has prompted the team to prepare for its matchup against the Saints as though Irving will not be an option. Sean Tucker and Josh Williams will likely step in as the top backs for the Buccaneers.\n",
      "slot": "BN"
     },
@@ -515,7 +515,7 @@
      "proj": 0.0,
      "last_week": 7.2,
      "owned_pct": 90.3,
-     "owned_change": -0.68,
+     "owned_change": -0.65,
      "outlook": "Trevor Lawrence has established himself as a starter-level fantasy QB, especially with the Jaguars set to get top WR Parker Washington (shoulder) back for Week 15 at Houston. The Texans have tightened things up defensively but still rank in the middle of the pack against the pass. Lawrence struggled during Washington's absence, throwing just one touchdown pass over those three games, but the star QB has a 22:7 TD:INT ratio in 10 games playing with Washington. If Lawrence clears concussion protocol in time to suit up, deploy him as you normally would.",
      "slot": "BN"
     },
@@ -593,7 +593,7 @@
      "proj": 11.5,
      "last_week": 7.0,
      "owned_pct": 73.3,
-     "owned_change": 2.02,
+     "owned_change": 1.97,
      "outlook": "Spencer Shrader missed two more field-goal attempts in Week 14, giving him three multi-miss outings in his last seven games. He's 29-for-35 on field-goal attempts overall but just 11-for-17 in his last seven appearances. The Colts have scored 28.5 points per game in Anthony Richardson's two starts at QB and should get plenty of Week 15 scoring opportunities against a Titans team that's giving up 29.1 points per game, so Shrader profiles as a top-10 kicker for Week 15 despite his recent accuracy issues. His floor has dropped significantly from his 18-for-18 start through Week 6, though.",
      "slot": "K"
     },
@@ -606,7 +606,7 @@
      "proj": 6.4,
      "last_week": 10.0,
      "owned_pct": 64.5,
-     "owned_change": -0.72,
+     "owned_change": -0.69,
      "outlook": "",
      "slot": "D/ST"
     },
@@ -658,7 +658,7 @@
      "proj": 12.4,
      "last_week": 22.7,
      "owned_pct": 37.4,
-     "owned_change": 5.42,
+     "owned_change": 5.1,
      "outlook": "In Week 15, Raheim Sanders and the Browns visit the Giants for an interconference showdown between playoff contenders. He was stellar while filling in for Quinshon Judkins (concussion) during Cleveland's Week 14 win, rushing 24 times for 107 yards and two TDs. He became his team's first 100-yard rusher this season, and with Judkins still working his way through concussion protocol, Sanders could be tasked with leading the backfield once again.",
      "slot": "FLEX"
     }
@@ -697,8 +697,8 @@
      "injury": "INJURY_RESERVE",
      "proj": 0.0,
      "last_week": null,
-     "owned_pct": 81.0,
-     "owned_change": -0.28,
+     "owned_pct": 80.9,
+     "owned_change": -0.3,
      "outlook": "Jeremiyah Love (ankle) has a chance to return to action for the Cardinals In Week 15 against the Jets. Love has missed Arizona's past five games but got an extra week of rest with the team's Week 14 bye. Should Love be ready to return to game action, he could reclaim the starting RB role, though Tyler Allgeier has performed well in recent weeks and may make a case to retain the job. Arizona could go to the ground often in Week 15 against a Jets defense that ranks 25th in the league in rush yards allowed to running backs this season.",
      "slot": "IR"
     },
@@ -711,7 +711,7 @@
      "proj": 0.0,
      "last_week": 0.0,
      "owned_pct": 60.6,
-     "owned_change": -0.55,
+     "owned_change": -0.54,
      "outlook": "",
      "slot": "BN"
     },
@@ -737,7 +737,7 @@
      "proj": 21.9,
      "last_week": 14.7,
      "owned_pct": 99.6,
-     "owned_change": 0.01,
+     "owned_change": 0.0,
      "outlook": "Joe Burrow and the Bengals are on the road for a Week 15 interconference clash against the Panthers. He threw for 217 yards with no TDs or INTs and had six carries for 20 yards and a score during Cincinnati's Week 14 win. Burrow lost a fumble but was otherwise solid against a strong defense, and he'll get the pleasure of facing Carolina's 24th-ranked defense in fantasy points allowed per game (22.0) to QBs.",
      "slot": "BN"
     },
@@ -802,7 +802,7 @@
      "proj": 11.9,
      "last_week": 16.5,
      "owned_pct": 93.6,
-     "owned_change": 0.06,
+     "owned_change": 0.05,
      "outlook": "",
      "slot": "TE"
     },
@@ -828,7 +828,7 @@
      "proj": 14.3,
      "last_week": 3.5,
      "owned_pct": 95.8,
-     "owned_change": -0.01,
+     "owned_change": -0.02,
      "outlook": "Kyren Williams continues to see his role decline heading into the Rams' Week 15 matchup against Dallas. After logging double-digit touches in each of his first 11 games this season, Williams has recorded 11 combined touches over his past two contests. That's partly because of a lingering toe injury, but Williams has also seen Blake Corum bulldoze his way to the team's No. 1 RB role. Williams does have a good matchup in Week 15 if he gets enough opportunities, as the Cowboys rank 30th in the league with 23.4 fantasy points per game allowed to running backs on the season.",
      "slot": "RB"
     },
@@ -841,7 +841,7 @@
      "proj": 4.0,
      "last_week": -1.0,
      "owned_pct": 55.2,
-     "owned_change": -0.79,
+     "owned_change": -0.72,
      "outlook": "",
      "slot": "D/ST"
     },
@@ -853,8 +853,8 @@
      "injury": "ACTIVE",
      "proj": 13.2,
      "last_week": 18.0,
-     "owned_pct": 70.6,
-     "owned_change": 3.41,
+     "owned_pct": 70.7,
+     "owned_change": 3.33,
      "outlook": "Jason Sanders continues to provide top-end scoring thanks to volume, with the Jets set to face the Cardinals in Week 15. Sanders connected on 5-of-6 field goal attempts in Week 14, both season highs, adding an extra point for good measure. Sanders has attempted at least four field goals in six of his last eight games, giving him a surprising ceiling in this pedestrian offense that's afforded him just 12 PATs in that stretch. Arizona is allowing the 12th-most fantasy points to opposing kickers, but that's partly because opponents find the end zone with ease, surrendering 43 PATs to 23 field goal attempts through 13 games. That's not the Jets' M.O., so it's fair to assume Sanders will again be busy in Week 15.",
      "slot": "K"
     },
@@ -867,7 +867,7 @@
      "proj": 8.1,
      "last_week": 12.9,
      "owned_pct": 41.2,
-     "owned_change": -0.28,
+     "owned_change": -0.27,
      "outlook": "Justice Hill and the Ravens aim to snap an eight-game losing streak when they travel to face the Steelers in Week 15. He delivered another solid outing during Baltimore's Week 14 defeat, gaining 84 yards on four carries while catching all three targets for another 15 yards. Derrick Henry garnered 15 touches and scored on the ground, so Hill is firmly entrenched in a change-of-pace role despite his recent boost in production. He'll look to continue contributing against a Pittsburgh defense allowing 21.4 fantasy points per game (T-14th) to RBs.",
      "slot": "BN"
     },
@@ -880,7 +880,7 @@
      "proj": 0.0,
      "last_week": 6.4,
      "owned_pct": 22.5,
-     "owned_change": -2.04,
+     "owned_change": -1.99,
      "outlook": "",
      "slot": "BN"
     }
@@ -985,7 +985,7 @@
      "proj": 7.8,
      "last_week": 6.8,
      "owned_pct": 71.5,
-     "owned_change": -0.23,
+     "owned_change": -0.22,
      "outlook": "Kyle Pitts is expected to remain one of Atlanta's top pass catchers during the Week 15 matchup against the Commanders. Pitts ranked second on the Falcons in targets (seven) during the Week 14 loss to the Browns, making four grabs for 28 yards. Pitts could benefit from a more pass-heavy offense since Andy Dalton took over for the injured Michael Penix (shoulder) in Week 13, as Atlanta has averaged 40.5 passing attempts per game over its last two contests. Additionally, Pitts could thrive in Week 15 against a Commanders defense that's allowed 18.2 fantasy points per game to opposing tight ends this year, the second-most in the NFL.",
      "slot": "TE"
     },
@@ -1024,7 +1024,7 @@
      "proj": 9.2,
      "last_week": 17.0,
      "owned_pct": 96.7,
-     "owned_change": 0.03,
+     "owned_change": 0.02,
      "outlook": "",
      "slot": "D/ST"
     },
@@ -1037,7 +1037,7 @@
      "proj": 1.8,
      "last_week": 1.5,
      "owned_pct": 36.1,
-     "owned_change": -0.48,
+     "owned_change": -0.46,
      "outlook": "",
      "slot": "BN"
     },
@@ -1050,7 +1050,7 @@
      "proj": 7.3,
      "last_week": 19.7,
      "owned_pct": 37.1,
-     "owned_change": -0.2,
+     "owned_change": -0.19,
      "outlook": "Tre Tucker scored his first touchdown since Week 7 in the Raiders' Week 14 loss to the Chargers, but most of his production came late in the fourth quarter after rookie quarterback Fernando Mendoza was pulled in favor of Aidan O'Connell. The fourth-year wideout has yet to catch more than two passes in a game from Mendoza since the rookie took over as the starting quarterback. Unless the duo gets on the same page, Tucker will be a risky option in Week 15 against a Broncos secondary that ranks fifth in fantasy points allowed per game to WRs.",
      "slot": "BN"
     },
@@ -1063,7 +1063,7 @@
      "proj": 9.5,
      "last_week": 4.0,
      "owned_pct": 84.7,
-     "owned_change": -0.23,
+     "owned_change": -0.21,
      "outlook": "Tyler Bass will require some field goal attempts if he's to have a ceiling or floor when the Bills face the Bears in Week 15. Bass didn't attempt a field goal for just the second time all season in Week 14, while also uncharacteristically struggling with his PATs, doubling his miss total to four, his first misses since Week 5. Chicago has allowed the fourth-fewest fantasy points per game to opposing kickers, and while Buffalo's offense remains prolific in creating scoring chances, Saturday does not profile as a high-volume outing for Bass.",
      "slot": "K"
     },
@@ -1076,7 +1076,7 @@
      "proj": 9.2,
      "last_week": 4.2,
      "owned_pct": 58.5,
-     "owned_change": -0.41,
+     "owned_change": -0.4,
      "outlook": "Chig Okonkwo led the Commanders with six targets last game. Unfortunately, Okonkwo mustered three catches for only 12 yards in the 22-19 OT win over Houston. Quarterback Jayden Daniels threw for just 79 yards for the game, as Washington pounded Houston into submission on the ground. Okonkwo should see better production in Week 15, as Washington faces a reeling Atlanta squad. The Falcons are allowing 234.4 passing yards per tilt, which is 27th in the NFL. Likewise, Atlanta has yielded 22 passing touchdowns, which is tied for 23rd in the league.",
      "slot": "BN"
     },
@@ -1089,7 +1089,7 @@
      "proj": 15.4,
      "last_week": 2.4,
      "owned_pct": 71.2,
-     "owned_change": 2.22,
+     "owned_change": 2.11,
      "outlook": "Sean Tucker could find himself firmly on the fantasy radar in Week 15 as starter Bucky Irving's status is uncertain. If Irving is unavailable, Tucker and Josh Williams are projected to carry the load in Tampa Bay's backfield against the Saints' league-worst run defense. New Orleans is giving up 28.2 fantasy points per game to running backs this season. Tucker has just 19 carries for 104 yards and two touchdowns this season, as well as a nine-yard catch, but he racked up 192 scrimmage yards and two touchdowns on 17 touches against the Saints back in Week 6 of the 2024 season.",
      "slot": "BN"
     }
@@ -1142,7 +1142,7 @@
      "proj": 13.8,
      "last_week": 8.6,
      "owned_pct": 93.5,
-     "owned_change": -0.02,
+     "owned_change": -0.03,
      "outlook": "Breece Hall should be poised for a bounce-back outing in Week 15 when the Jets face the Cardinals. Hall has been inefficient over his last two games, averaging just 2.9 yards per carry, and was out-touched by Braelon Allen in Week 14. He also hasn't scored on the ground since Week 1. Arizona gives him the opportunity to change that, even with split carries, as they allow the ninth-most fantasy points per game to running backs, including 13 total touchdowns in as many outings. Hall is assured of double-digit opportunities, likely vaulting him up fantasy depth charts thanks to the opponent.",
      "slot": "BN"
     },
@@ -1155,7 +1155,7 @@
      "proj": 0.0,
      "last_week": 0.0,
      "owned_pct": 90.0,
-     "owned_change": -0.35,
+     "owned_change": -0.33,
      "outlook": "Quinshon Judkins and the Browns travel to take on the Giants in Week 15. He sat out Cleveland's Week 14 win due to a concussion, and head coach Todd Monken stated Monday that the running back remains in the concussion protocol. Judkins appears questionable to suit up at best, though even if he does, he could split more work with Dylan Sampson and Raheim Sanders, who combined for 208 scrimmage yards and two TDs in Week 14.",
      "slot": "BN"
     },
@@ -1168,7 +1168,7 @@
      "proj": 0.0,
      "last_week": 0.0,
      "owned_pct": 67.2,
-     "owned_change": -0.23,
+     "owned_change": -0.22,
      "outlook": "",
      "slot": "IR"
     },
@@ -1181,7 +1181,7 @@
      "proj": 0.0,
      "last_week": 0.0,
      "owned_pct": 51.1,
-     "owned_change": -0.68,
+     "owned_change": -0.65,
      "outlook": "",
      "slot": "BN"
     },
@@ -1190,11 +1190,11 @@
      "name": "Carnell Tate",
      "pos": "WR",
      "team": "TEN",
-     "injury": "QUESTIONABLE",
+     "injury": "OUT",
      "proj": 16.8,
      "last_week": 23.2,
      "owned_pct": 94.0,
-     "owned_change": 0.08,
+     "owned_change": 0.07,
      "outlook": "Carnell Tate has showcased the skills that prompted the Titans to select him fourth overall out of Ohio State, posting a 20-440-2 line on 31 targets over the past three games, with at least 112 receiving yards in each outing. Tate has worked his way into the fantasy WR1 conversation ahead of a Week 15 home game against a Colts defense that ranks in the middle of the pack against WRs. Indianapolis will be without CB Sauce Gardner (neck) for the remainder of the season, while Tate should be started regardless of opponent, at least until the surging wideout shows any signs of slowing down.",
      "slot": "FLEX"
     },
@@ -1220,7 +1220,7 @@
      "proj": 17.7,
      "last_week": 18.1,
      "owned_pct": 93.4,
-     "owned_change": 0.12,
+     "owned_change": 0.11,
      "outlook": "Josh Jacobs will look to build off a season-best outing as the Packers play the Dolphins in Week 15. Jacobs rushed for a season-high 76 yards with a touchdown and caught three targets for 15 yards in a Week 15 loss to the Bills. The veteran has now averaged 18.5 carries for 72.5 rushing yards in the last two weeks since returning from an injury. He'll take on a Miami defense that's ranked 22nd in fantasy points per game allowed to running backs in the last four weeks.",
      "slot": "RB"
     },
@@ -1233,7 +1233,7 @@
      "proj": 9.1,
      "last_week": 8.5,
      "owned_pct": 62.8,
-     "owned_change": -0.34,
+     "owned_change": -0.33,
      "outlook": "Woody Marks is set to split carries with Jawhar Jordan for Houston's Week 15 matchup against a Jaguars defense that has been among the stingiest in the league against running backs. In the first game after David Montgomery (foot) was placed on injured reserve, Marks had 55 yards on 16 touches while Jordan had 36 yards on 15 touches. Marks is a passable flex option given his high touch floor, but he has demonstrated a limited ceiling, with 5.0 or fewer yards per touch in every game this season.",
      "slot": "BN"
     },
@@ -1246,7 +1246,7 @@
      "proj": 15.0,
      "last_week": 25.8,
      "owned_pct": 91.8,
-     "owned_change": -0.26,
+     "owned_change": -0.27,
      "outlook": "Jared Goff will aim to stay efficient as the Lions travel to Minnesota in Week 15. Goff passed for 286 yards with two passing touchdowns and one rushing score in a Week 14 win over the Titans. The veteran has 3,573 passing yards and a 24:5 TD:INT, along with two rushing scores across 13 showings this season. Minnesota has ranked middle-of-the-pack against fantasy quarterbacks in the last four weeks.",
      "slot": "BN"
     },
@@ -1259,7 +1259,7 @@
      "proj": 20.3,
      "last_week": 29.3,
      "owned_pct": 93.1,
-     "owned_change": 0.36,
+     "owned_change": 0.34,
      "outlook": "Jordan Love remains a high-volume passer heading into Green Bay's Week 15 against the Dolphins. Love slinged three touchdowns off 282 yards and tacked on a rushing touchdown in a high-scoring Week 14 loss to Buffalo. The Packer play-caller has now dished out a total of six touchdowns and 626 yards in the last two weeks. He'll face a Miami defense that ceded 222 passing yards and a 2:1 TD:INT to Caleb Williams this past Sunday.",
      "slot": "QB"
     },
@@ -1272,7 +1272,7 @@
      "proj": 5.0,
      "last_week": -6.0,
      "owned_pct": 51.4,
-     "owned_change": -0.47,
+     "owned_change": -0.43,
      "outlook": "",
      "slot": "D/ST"
     },
@@ -1285,7 +1285,7 @@
      "proj": 19.5,
      "last_week": 12.1,
      "owned_pct": 93.5,
-     "owned_change": 0.14,
+     "owned_change": 0.13,
      "outlook": "Blake Corum is showing no signs of slowing down ahead of the Rams' Week 15 tilt against the Cowboys. Though Los Angeles struggled in a loss to San Francisco on Sunday, Corum continued to be productive with 111 total yards despite logging just a 34% offensive snap share. It was the fourth straight game over the 100-yard mark for Corum, who has established himself as Los Angeles' primary ball carrier over Kyren Williams. Corum seems likely to log continued success against the Cowboys, who have given up 4.78 yards per carry to running backs, third-worst in the NFL.",
      "slot": "RB"
     },
@@ -1298,7 +1298,7 @@
      "proj": 9.7,
      "last_week": 9.0,
      "owned_pct": 93.2,
-     "owned_change": -0.23,
+     "owned_change": -0.22,
      "outlook": "Cam Little hasn't missed a field-goal attempt since Week 3 and has made multiple field goals in five of Jacksonville's last six games. He's likely to remain busy behind Jacksonville's excellent offense in Week 15 against a Texans team that ranks in the middle of the pack, allowing 21.5 points per game. Little's elite range adds to his fantasy appeal, and he continues to be worth starting if you have him.",
      "slot": "K"
     },
@@ -1311,7 +1311,7 @@
      "proj": 8.2,
      "last_week": 11.6,
      "owned_pct": 44.8,
-     "owned_change": -0.38,
+     "owned_change": -0.37,
      "outlook": "",
      "slot": "BN"
     }
@@ -1390,7 +1390,7 @@
      "proj": 14.7,
      "last_week": 13.9,
      "owned_pct": 94.0,
-     "owned_change": -0.01,
+     "owned_change": -0.02,
      "outlook": "",
      "slot": "BN"
     },
@@ -1455,7 +1455,7 @@
      "proj": 16.8,
      "last_week": 16.9,
      "owned_pct": 92.1,
-     "owned_change": -0.06,
+     "owned_change": -0.05,
      "outlook": "Caleb Williams will look to keep the Bears rolling in Week 15 at Buffalo. Williams was inconsistent in a Week 14 win over the Dolphins, completing 13 of 25 passes for 222 yards with a 2:1 TD:INT. Williams has now tossed two or more touchdowns in five straight outings. He'll face a Bills defense that ceded 282 yards and four total touchdowns to Jordan Love this past SNF.",
      "slot": "QB"
     },
@@ -1481,7 +1481,7 @@
      "proj": 10.3,
      "last_week": 15.0,
      "owned_pct": 90.4,
-     "owned_change": 0.16,
+     "owned_change": 0.15,
      "outlook": "Ka'imi Fairbairn has made four field goals in two of Houston's last three games, bringing him up to 29-for-32 this season. A lot has gone wrong for the 5-8 Texans, but Fairbairn has remained excellent, boasting a rare mix of range and accuracy that makes him a set-and-forget fantasy starter. Week 15 against the Jaguars is no exception, as Jacksonville's defense excels in the red zone and on third down, likely forcing the Texans into some field-goal attempts.",
      "slot": "K"
     },
@@ -1494,7 +1494,7 @@
      "proj": 6.0,
      "last_week": 4.0,
      "owned_pct": 43.8,
-     "owned_change": -0.2,
+     "owned_change": -0.19,
      "outlook": "",
      "slot": "D/ST"
     },
@@ -1507,7 +1507,7 @@
      "proj": 9.3,
      "last_week": 23.8,
      "owned_pct": 81.1,
-     "owned_change": -0.25,
+     "owned_change": -0.24,
      "outlook": "Jakobi Meyers has thrived on heavy volume during Parker Washington's three-game absence, catching 24 of 35 targets for 231 yards and a touchdown over Jacksonville's last three games. Meyers has averaged 5.3 targets in 10 games playing alongside Washington, who is expected to return in Week 15 against the Texans. Washington's return pushes Meyers back down to the fantasy flex range, though Meyers is still in play against a Houston secondary that's allowing 166 yards per game to wideouts.",
      "slot": "BN"
     },
@@ -1520,7 +1520,7 @@
      "proj": 13.6,
      "last_week": 14.4,
      "owned_pct": 78.2,
-     "owned_change": 0.24,
+     "owned_change": 0.22,
      "outlook": "Jacory Croskey-Merritt set a career high in rushing yards last game for the Commanders. Bill rushed 17 times for 130 yards in the 22-19 OT win over the Texans. It was the first time this season that Croskey-Merritt crossed the century mark, and the third time overall in his career. Croskey-Merritt has received double-digit carries in all but one game played in 2026. In Week 15, Croskey-Merritt has a favorable matchup versus the Falcons. Atlanta is allowing 120.2 rushing yards per tilt, which is 20th in the league. Likewise, the Falcons have surrendered 15 rushing touchdowns, which is 22nd in the league.",
      "slot": "RB"
     },
@@ -1533,7 +1533,7 @@
      "proj": 11.5,
      "last_week": 16.1,
      "owned_pct": 49.9,
-     "owned_change": 0.21,
+     "owned_change": 0.19,
      "outlook": "",
      "slot": "RB"
     }
@@ -1625,7 +1625,7 @@
      "proj": 0.0,
      "last_week": 0.0,
      "owned_pct": 58.9,
-     "owned_change": -0.42,
+     "owned_change": -0.41,
      "outlook": "",
      "slot": "BN"
     },
@@ -1638,7 +1638,7 @@
      "proj": 20.0,
      "last_week": 24.8,
      "owned_pct": 95.8,
-     "owned_change": 0.08,
+     "owned_change": 0.07,
      "outlook": "Tony Pollard has recorded at least 76 scrimmage yards in eight consecutive games and scored eight touchdowns over that span. His three-down role for the Titans keeps Pollard locked in as a borderline RB1 in fantasy for a Week 15 home game against the Colts, who are allowing 139 scrimmage yards per game to RBs. Pollard is averaging 21.3 carries per game during this productive eight-game stretch, and the 2-11 Titans already have a win over the 4-9 Colts this season, so this game is likely to stay close enough for Pollard to handle another hefty workload.",
      "slot": "RB"
     },
@@ -1677,7 +1677,7 @@
      "proj": 11.5,
      "last_week": 21.3,
      "owned_pct": 73.3,
-     "owned_change": 0.02,
+     "owned_change": 0.01,
      "outlook": "Khalil Shakir is surging ahead of the Bills' Week 15 matchup against the Bears. He hauled in all nine of his targets in Week 14, reaching the end zone for the second straight week and third time overall, giving him 31 targets over his last four outings after just 45 in his first nine games. Chicago CB Kyler Gordon handles slot receivers well, and the Bears have been more vulnerable on the outside, potentially keeping Shakir from continuing his recent trends.",
      "slot": "BN"
     },
@@ -1716,7 +1716,7 @@
      "proj": 4.5,
      "last_week": 3.0,
      "owned_pct": 35.9,
-     "owned_change": -0.15,
+     "owned_change": -0.12,
      "outlook": "",
      "slot": "D/ST"
     },
@@ -1742,7 +1742,7 @@
      "proj": 17.0,
      "last_week": 28.2,
      "owned_pct": 76.3,
-     "owned_change": 0.08,
+     "owned_change": 0.07,
      "outlook": "Bryce Young is expected to continue leading the Panthers' offense in the Week 15 matchup against the Bengals. Young is coming off another exceptional performance in the Week 14 win over the Saints, completing 23 of 30 passes for 312 yards and four touchdowns. On the season, Young ranks fifth in the NFL in passing yards (270.9) and seventh in attempts (35.8) per game, which bodes well for his fantasy outlook rest-of-season. Additionally, he's in for a favorable Week 15 matchup against a Bengals defense that's given up 21.1 fantasy points per game to opposing quarterbacks this season.",
      "slot": "BN"
     },
@@ -1755,7 +1755,7 @@
      "proj": 18.1,
      "last_week": 21.5,
      "owned_pct": 61.6,
-     "owned_change": 0.8,
+     "owned_change": 0.75,
      "outlook": "Cam Ward has recorded multiple total touchdowns in six consecutive starts heading into Tennessee's Week 15 home game against the Colts, and he has thrown for at least 248 yards five times during that stretch. The 2025 first overall pick has taken the next step in his development and worked his way into the fantasy starter discussion, while rookie fourth overall pick Carnell Tate has emerged as Ward's go-to target in recent weeks, so there's plenty of upside to be found in Tennessee's ascendant passing game. The Colts are coming off a shutout win over the Eagles but have allowed a 20:5 TD:INT ratio and are still giving up 25.5 points per game even after that shutout effort. If you don't already have an established QB lined up, Ward is a viable pivot.",
      "slot": "QB"
     }
@@ -1821,7 +1821,7 @@
      "proj": 7.4,
      "last_week": 4.0,
      "owned_pct": 87.1,
-     "owned_change": 0.19,
+     "owned_change": 0.18,
      "outlook": "",
      "slot": "D/ST"
     },
@@ -1873,7 +1873,7 @@
      "proj": 6.9,
      "last_week": 5.6,
      "owned_pct": 24.6,
-     "owned_change": -0.26,
+     "owned_change": -0.25,
      "outlook": "Germie Bernard and the Steelers are back home for a Week 15 divisional clash against the Ravens. He caught three of four targets for 26 yards during Pittsburgh's Week 14 loss. Bernard had more receptions than in his previous two outings combined, but he's failed to eclipse 60 receiving yards since Week 6. The Steelers' offense has been rather inconsistent all season, making it difficult to trust Bernard in any fantasy lineups despite facing a Baltimore defense that ranks 29th in yards allowed (2,179) to WRs.",
      "slot": "BN"
     },
@@ -1886,7 +1886,7 @@
      "proj": 15.2,
      "last_week": 13.3,
      "owned_pct": 86.7,
-     "owned_change": -0.37,
+     "owned_change": -0.35,
      "outlook": "C.J. Stroud has been limited to a single touchdown pass in each of Houston's last two games after tossing 18 TDs over his previous six starts. He hasn't gotten much support from the running game, and that's unlikely to change in Week 15 against the Jaguars, who boast one of the league's best run defenses but have given up plenty of passing yards. Stroud ranks in the top six across the NFL with 269 passing yards per game and 26 passing touchdowns, so he has been a starting-level fantasy QB this season and is a viable starting option in Week 15.",
      "slot": "BN"
     },
@@ -1899,7 +1899,7 @@
      "proj": 11.2,
      "last_week": 8.8,
      "owned_pct": 87.2,
-     "owned_change": -0.15,
+     "owned_change": -0.14,
      "outlook": "Stefon Diggs led the Commanders in receiving last game. However, he managed just 48 yards in the 22-19 OT win over the Texans. Still, Diggs has garnered at least five targets in every game this season, though he has been held out of the end zone in four-straight outings. In Week 15, Washington faces a reeling Atlanta squad. The Falcons are allowing 234.4 passing yards per tilt, which is 27th in the NFL. Likewise, Atlanta has yielded 22 passing touchdowns, which is tied for 23rd in the league.",
      "slot": "WR"
     },
@@ -1912,7 +1912,7 @@
      "proj": 18.3,
      "last_week": 10.9,
      "owned_pct": 94.4,
-     "owned_change": -0.01,
+     "owned_change": -0.02,
      "outlook": "Jonah Coleman was mainly held in check during the Broncos' Week 14 win over the Jets, but he did punch in a four-yard touchdown, his seventh score in the last six games. Over that span, the rookie running back has compiled 525 scrimmage yards, although his 3.7 yards per carry is less than stellar. Coleman should be in line for a better performance in Week 15 against a Raiders defense that ranks 25th in fantasy points per game allowed to RBs and last in the league in rushing yards allowed to the position.",
      "slot": "FLEX"
     },
@@ -1925,7 +1925,7 @@
      "proj": 0.0,
      "last_week": 1.3,
      "owned_pct": 18.9,
-     "owned_change": -0.52,
+     "owned_change": -0.5,
      "outlook": "",
      "slot": "BN"
     },
@@ -1938,7 +1938,7 @@
      "proj": 0.0,
      "last_week": 0.0,
      "owned_pct": 29.7,
-     "owned_change": -0.96,
+     "owned_change": -0.92,
      "outlook": "",
      "slot": "RB"
     },
@@ -1951,7 +1951,7 @@
      "proj": 8.2,
      "last_week": 2.0,
      "owned_pct": 54.0,
-     "owned_change": -0.24,
+     "owned_change": -0.19,
      "outlook": "AJ Barner has been a minor part of Seattle's passing game heading into a Week 15 tilt against Philadelphia. Barner caught one pass for 10 yards in a win over the Giants on Sunday, marking his second straight game with only one reception. Barner has surpassed 34 receiving yards in a game just twice this season, but he has scored five touchdowns -- one through the air and four as a rusher. That usage as a goal-line ball carrier give Barner's fantasy stock a boost, but in Week 15 he'll face an Eagles defense that ranks fifth in the NFL with just 6.2 fantasy points per game yielded to tight ends.",
      "slot": "TE"
     },
@@ -1964,7 +1964,7 @@
      "proj": 10.8,
      "last_week": 10.0,
      "owned_pct": 47.6,
-     "owned_change": 2.69,
+     "owned_change": 2.65,
      "outlook": "",
      "slot": "K"
     }
@@ -2082,7 +2082,7 @@
      "proj": 5.8,
      "last_week": 14.9,
      "owned_pct": 25.0,
-     "owned_change": 0.02,
+     "owned_change": 0.01,
      "outlook": "Jonathon Brooks is expected to remain the Panthers' No. 2 running back during the Week 15 matchup against the Bengals. Brooks was one of many bright spots for Carolina's offense in the Week 14 win over the Saints, accounting for 69 scrimmage yards and a touchdown on 10 touches. However, while playing behind a red-hot Chuba Hubbard, Brooks may struggle finding continuous fantasy value without scoring touchdowns on a weekly basis. Additionally, he's in for a tough Week 15 matchup against a Cincinnati defense that's allowed just eight touchdowns to running backs all season.",
      "slot": "BN"
     },
@@ -2108,7 +2108,7 @@
      "proj": 8.6,
      "last_week": 9.0,
      "owned_pct": 72.6,
-     "owned_change": -0.66,
+     "owned_change": -0.64,
      "outlook": "Jake Bates will look to remain perfect as the Lions take on the Vikings in Week 15. Bates got back on track in a Week 14 win over the Titans, nailing a field-goal attempt and four of his XPAs. The third-year kicker now has gone 22-for-25 on field-goal attempts, including 3-for-5 from 50-plus yards, while making 42 of 43 extra-point tries over 13 contests so far this season. Minnesota has allowed the fewest fantasy points per game to kickers in the last four weeks.",
      "slot": "K"
     },
@@ -2121,7 +2121,7 @@
      "proj": 0.0,
      "last_week": 3.0,
      "owned_pct": 26.2,
-     "owned_change": -3.03,
+     "owned_change": -2.94,
      "outlook": "",
      "slot": "BN"
     },
@@ -2147,7 +2147,7 @@
      "proj": 8.7,
      "last_week": 3.1,
      "owned_pct": 26.2,
-     "owned_change": -0.36,
+     "owned_change": -0.35,
      "outlook": "Samaje Perine and the Bengals travel to take on the Panthers in Week 15. He rushed six times for 14 yards and caught his only target for seven yards during the Week 14 victory. Perine took a backseat to Chase Brown in this one, as Brown ran for 80 yards and a touchdown while adding four receptions for 30 yards. Carolina's defense allows the most fantasy points per game (28.6) to RBs, so there's a real chance Perine could make an impact in Week 15.",
      "slot": "RB"
     },
@@ -2160,7 +2160,7 @@
      "proj": 9.4,
      "last_week": 0.0,
      "owned_pct": 22.7,
-     "owned_change": 0.44,
+     "owned_change": 0.41,
      "outlook": "",
      "slot": "FLEX"
     },
@@ -2190,7 +2190,7 @@
    "proj": 4.9,
    "last_week": null,
    "owned_pct": 89.8,
-   "owned_change": -0.26,
+   "owned_change": -0.27,
    "outlook": ""
   },
   {
@@ -2226,7 +2226,7 @@
    "proj": 8.3,
    "last_week": null,
    "owned_pct": 78.0,
-   "owned_change": 1.1,
+   "owned_change": 1.06,
    "outlook": ""
   },
   {
@@ -2238,7 +2238,7 @@
    "proj": 6.2,
    "last_week": null,
    "owned_pct": 71.3,
-   "owned_change": 0.23,
+   "owned_change": 0.22,
    "outlook": ""
   },
   {
@@ -2262,7 +2262,7 @@
    "proj": 7.8,
    "last_week": null,
    "owned_pct": 70.4,
-   "owned_change": 0.83,
+   "owned_change": 0.78,
    "outlook": ""
   },
   {
@@ -2286,7 +2286,7 @@
    "proj": 5.4,
    "last_week": null,
    "owned_pct": 61.3,
-   "owned_change": -0.3,
+   "owned_change": -0.29,
    "outlook": ""
   },
   {
@@ -2298,7 +2298,7 @@
    "proj": 11.7,
    "last_week": null,
    "owned_pct": 60.7,
-   "owned_change": 0.83,
+   "owned_change": 0.8,
    "outlook": "Pat Bryant appears to be emerging as the Broncos' top wide receiver. Over the last two games, the second-year player has been Bo Nix's favorite downfield option, catching 12 of 14 targets for 194 yards and three touchdowns. Bryant will look to keep his surge going in Week 15 against a Raiders secondary that ranks 26th in fantasy points per game allowed to WRs."
   },
   {
@@ -2322,7 +2322,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 56.3,
-   "owned_change": -2.04,
+   "owned_change": -1.95,
    "outlook": "Tucker Kraft will be inactive as the Packers play the Dolphins in Week 15. Kraft tore his MCL in a Week 14 loss to the Bills, and his season will now be over. The premier tight end ended his season with 46 catches for 458 yards and three touchdowns across 13 games. His absence should elevate Jonnu Smith and Mark Redman's usage moving forward."
   },
   {
@@ -2334,7 +2334,7 @@
    "proj": 7.8,
    "last_week": null,
    "owned_pct": 55.0,
-   "owned_change": -0.29,
+   "owned_change": -0.28,
    "outlook": "In Week 15, Rico Dowdle and the Steelers look to improve to 7-0 at home when they host the Ravens. He had six carries for eight yards and caught all three of his targets for another seven yards during the Week 14 loss to Jacksonville. Dowdle was ineffective as both a runner and receiver, and with Jaylen Warren handling most of the touches out of the backfield, it's seemingly been difficult for Dowdle to get much of a rhythm going. Dowdle will try to break out against a Baltimore defense tied for 11th in rushing yards allowed (1,112) and ranked 11th in receptions allowed (53) to RBs."
   },
   {
@@ -2346,7 +2346,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 54.9,
-   "owned_change": -0.13,
+   "owned_change": -0.1,
    "outlook": ""
   },
   {
@@ -2358,7 +2358,7 @@
    "proj": 8.8,
    "last_week": null,
    "owned_pct": 53.1,
-   "owned_change": 0.0,
+   "owned_change": 0.01,
    "outlook": "Jason Myers continues to provide a steady leg for Seattle heading into a Week 15 clash versus Philadelphia. Myers made all six of his kicks Sunday in a win over the Giants, though five of those were extra-points. The veteran kicker is a solid 21-for-24 on FG tries this season, and he's made all three of his tries from 50-plus yards. Myers could be busy against the Eagles, who have given up the third-most fantasy points per game (9.3) to kickers this season."
   },
   {
@@ -2382,7 +2382,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 50.6,
-   "owned_change": -7.5,
+   "owned_change": -7.43,
    "outlook": "Chris Boswell and the Steelers host the Ravens for an AFC North showdown in Week 15. Boswell went a perfect 3-for-3 on field goals but did not attempt an extra point during Pittsburgh's 27-9 loss in Week 14. He was essentially the only source of offense for the second week in a row, as the Steelers have combined to score 22 points over the previous two contests. They'll look to turn things around at home, where Pittsburgh is 6-0, against a Baltimore defense allowing 27.2 points per game (T-26th) this season."
   },
   {
@@ -2394,7 +2394,7 @@
    "proj": 9.2,
    "last_week": null,
    "owned_pct": 50.6,
-   "owned_change": 0.99,
+   "owned_change": 0.93,
    "outlook": "Cade Otton is expected to remain one of Tampa Bay's top targets during the Week 15 matchup against the Saints. Otton had the best game of his 2026 campaign during the Week 14 win over the Ravens, catching all nine of his targets for 65 yards and a score. He's become a lot more involved in the Buccaneers' offense over the last three weeks, catching 18 of 21 targets for 183 yards and a touchdown during that span. Expect Otton to stay hot in Week 15 against a struggling Saints defense that's given up15.3 fantasy points per game to opposing tight ends this season."
   },
   {
@@ -2406,7 +2406,7 @@
    "proj": 7.0,
    "last_week": null,
    "owned_pct": 46.7,
-   "owned_change": -0.15,
+   "owned_change": -0.14,
    "outlook": "Hunter Henry has a favorable matchup despite limited opportunity when the Patriots face the Chiefs in Week 15. Henry has five or more targets in just six of 13 outings, topping 50 yards only twice while scoring three times, so he hasn't offered much of a ceiling. But while Kansas City's pass defense is top-notch overall, six of the nine touchdown passes they've surrendered have gone to tight ends. That's paired with a meager 6.8 yards per target, making Henry the ultimate touchdown-or-bust option."
   },
   {
@@ -2418,7 +2418,7 @@
    "proj": 4.7,
    "last_week": null,
    "owned_pct": 44.0,
-   "owned_change": -0.23,
+   "owned_change": -0.22,
    "outlook": "J.K. Dobbins impressed in his Week 14 Jacksonville debut, rushing nine times for 47 yards and a touchdown in a 27-9 win over the Steelers. The former Denver running back has taken over the power-runner role previously filled by Chris Rodriguez, who was a healthy scratch for the Week 14 win over Pittsburgh. Dobbins will be a touchdown-dependent option in Week 15 against the Texans, as he's unlikely to get many pass-catching opportunities while ceding the majority of carries to Bhayshul Tuten against a Houston defense that's allowing 4.2 yards per carry to RBs."
   },
   {
@@ -2430,7 +2430,7 @@
    "proj": 4.5,
    "last_week": null,
    "owned_pct": 43.9,
-   "owned_change": -0.32,
+   "owned_change": -0.31,
    "outlook": "Mark Andrews and the Ravens are in Pittsburgh for a Week 15 divisional matchup. He hauled in both of his targets for 19 yards and also lost a fumble during Baltimore's Week 14 loss. Andrews' rough season continued, as he tallied exactly two receptions and less than 20 receiving yards in three straight games, and in four of his last five. Next up is a Steelers defense allowing 11.5 fantasy points per game (9th) to TEs."
   },
   {
@@ -2442,7 +2442,7 @@
    "proj": 7.7,
    "last_week": null,
    "owned_pct": 41.1,
-   "owned_change": -0.07,
+   "owned_change": -0.06,
    "outlook": "Makai Lemon led the Eagles in receiving last game for the Eagles. However, the Eagles barely passed for over 100 yards for the game between quarterbacks Joe Milton and Tanner McKee, with Lemon accounting for 47 of those yards.  Unfortunately, no more help is on the way for Philadelphia, and an extremely difficult matchup lurks in Week 15 versus Seattle. The Seahawks are allowing just 156.2 passing yards per tilt, which is first in the NFL."
   },
   {
@@ -2454,7 +2454,7 @@
    "proj": 10.8,
    "last_week": null,
    "owned_pct": 40.7,
-   "owned_change": 0.22,
+   "owned_change": 0.21,
    "outlook": "Caleb Douglas will need to overcome a minor quad injury if he's to help the Dolphins in Week 15 against the Packers. Douglas' targets have decreased in each of his last three games as Kyle McCord has developed a growing rapport with backups Jalen Tolbert and Kevin Coleman, likely because he has worked with them more in practice. Malik Willis (groin) could potentially return Sunday, which could give Douglas a minor boost, but there's too much ambiguity across Miami's offense to have faith in any single option. Green Bay is allowing the sixth-fewest fantasy points to opposing wideouts, but it has surrendered 14 receiving touchdowns, giving Douglas boom-or-bust potential."
   },
   {
@@ -2466,7 +2466,7 @@
    "proj": 15.1,
    "last_week": null,
    "owned_pct": 40.5,
-   "owned_change": 0.02,
+   "owned_change": 0.01,
    "outlook": "Sam Darnold will aim to keep up his recent error-free ways in Seattle's Week 15 matchup against Philadelphia. After throwing 11 interceptions across his first eight games, Darnold has avoided committing any turnovers in each of his past two contests. He's tossed just 32 passes in the two-game span but has completed 24 of them for 371 yards and five touchdowns. Darnold has a good chance of success against the Eagles, who have just five interceptions this season (tied for second-fewest in the league) while allowing 22 TD passes (tied for ninth-most)."
   },
   {
@@ -2478,7 +2478,7 @@
    "proj": 6.3,
    "last_week": null,
    "owned_pct": 40.2,
-   "owned_change": -0.62,
+   "owned_change": -0.59,
    "outlook": "Brenton Strange was held without a catch by the Steelers in Week 14 after recording multiple catches in each of his first 11 appearances of the season for the Jaguars. It won't be easy for Strange to bounce back in Week 15 against a Texans defense that has allowed the seventh-fewest catches (59) and third-fewest touchdowns (three) to TEs. With top WR Parker Washington (shoulder) expected back, Strange is no higher than third among Trevor Lawrence's pass catchers, well behind Washington and Jakobi Meyers. Strange is a borderline TE1 for Week 15."
   },
   {
@@ -2490,7 +2490,7 @@
    "proj": 18.0,
    "last_week": null,
    "owned_pct": 39.8,
-   "owned_change": 1.11,
+   "owned_change": 1.05,
    "outlook": "Baker Mayfield will look to remain hot during the Buccaneers' Week 15 matchup against the Saints. Mayfield had his best game of the 2026 season during last week's comeback win over the Ravens, throwing for 306 yards, four touchdowns and no interceptions. Additionally, Mayfield has now attempted 46-or-more passes in two of Tampa Bay's last three games, which bodes well for his fantasy outlook going forward. Expect Mayfield to thrive against a Saints defense that just allowed Bryce Young to throw for 312 yards and four touchdowns in Week 14."
   },
   {
@@ -2501,8 +2501,8 @@
    "injury": "INJURY_RESERVE",
    "proj": 2.5,
    "last_week": null,
-   "owned_pct": 39.2,
-   "owned_change": 0.01,
+   "owned_pct": 39.1,
+   "owned_change": 0.0,
    "outlook": ""
   },
   {
@@ -2514,7 +2514,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 39.1,
-   "owned_change": -0.29,
+   "owned_change": -0.28,
    "outlook": ""
   },
   {
@@ -2526,7 +2526,7 @@
    "proj": 6.2,
    "last_week": null,
    "owned_pct": 39.0,
-   "owned_change": -0.4,
+   "owned_change": -0.39,
    "outlook": "Tank Dell has notched at least three catches in six consecutive games heading into Houston's Week 15 home game against the Jaguars. Dell has carved out a meaningful role since returning from a lengthy absence due to a knee injury, but he has exceeded 30 yards only once in the past five games, making him tough to trust as anything more than a deep-league dart throw against a Jacksonville secondary that bends but rarely breaks, allowing wide receivers to rack up yards but limiting the position to nine TDs in 13 games."
   },
   {
@@ -2538,7 +2538,7 @@
    "proj": 3.6,
    "last_week": null,
    "owned_pct": 38.6,
-   "owned_change": -0.3,
+   "owned_change": -0.29,
    "outlook": ""
   },
   {
@@ -2574,7 +2574,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 37.3,
-   "owned_change": -0.07,
+   "owned_change": -0.05,
    "outlook": ""
   },
   {
@@ -2598,7 +2598,7 @@
    "proj": 7.8,
    "last_week": null,
    "owned_pct": 35.6,
-   "owned_change": -0.28,
+   "owned_change": -0.27,
    "outlook": "Devaughn Vele will likely remain one of the Saints' top pass catchers during the Week 15 matchup against the Buccaneers. Vele has now logged three receptions in three consecutive games, recording 88 yards and two touchdowns during that stretch. While playing behind Chris Olave, it's unlikely Vele has much fantasy value for the rest of the season, especially with Spencer Rattler taking over for the injured Tyler Shough (shoulder) at quarterback. Vele is also in for a tough Week 15 matchup against a Buccaneers defense that's allowed 8.6 yards per target to opposing wideouts this year."
   },
   {
@@ -2610,7 +2610,7 @@
    "proj": 7.3,
    "last_week": null,
    "owned_pct": 35.2,
-   "owned_change": -0.43,
+   "owned_change": -0.42,
    "outlook": "DeMario Douglas will likely struggle to find space in Week 15 when the Patriots face the Chiefs. Douglas caught three of four passes in Week 14, finishing with 51 yards, though most of that damage came on a catch-and-run screen pass. Douglas saw a season-low 42% snap share, and Monday night figures to bring a run-heavy approach with QB Tommy DeVito dealing with a rib issue, paired with a fierce Kansas City pass defense. The Chiefs have allowed only three touchdown receptions to wideouts to date and a meager 6.5 yards per target. Douglas would require heavy and unexpected volume to be fantasy relevant."
   },
   {
@@ -2622,7 +2622,7 @@
    "proj": 9.4,
    "last_week": null,
    "owned_pct": 34.4,
-   "owned_change": 0.03,
+   "owned_change": 0.04,
    "outlook": "Cairo Santos could be relied on heavily again as the Bears play the Bills in Week 15. Santos nailed three field-goal attempts and went two-for-three on XPAs in a Week 14 win over the Dolphins. The veteran has now missed a kick in three of his last four games. Buffalo ranks a favorable 24th in fantasy points per game allowed to kickers over the last four weeks."
   },
   {
@@ -2634,7 +2634,7 @@
    "proj": 7.5,
    "last_week": null,
    "owned_pct": 33.3,
-   "owned_change": 1.46,
+   "owned_change": 1.42,
    "outlook": ""
   },
   {
@@ -2658,7 +2658,7 @@
    "proj": 8.9,
    "last_week": null,
    "owned_pct": 33.0,
-   "owned_change": -0.52,
+   "owned_change": -0.5,
    "outlook": "Malachi Fields was shut out last game for the Giants. He had four targets, though the connection could not be made between him and quarterback J.J. McCarthy against a stout Seahawks defense. After a seemingly breakout performance of 140 yards against the Colts, Fields has come crashing back down to earth. He will face another difficult test in Week 15 versus the Browns. Cleveland is allowing just 207.5 passing yards per game, which is eighth in the NFL. The Browns have also surrendered 18 passing touchdowns, which is 10th in the league."
   },
   {
@@ -2682,7 +2682,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 32.3,
-   "owned_change": -0.13,
+   "owned_change": -0.12,
    "outlook": ""
   },
   {
@@ -2706,7 +2706,7 @@
    "proj": 4.9,
    "last_week": null,
    "owned_pct": 31.3,
-   "owned_change": -0.22,
+   "owned_change": -0.21,
    "outlook": ""
   },
   {
@@ -2718,7 +2718,7 @@
    "proj": 6.9,
    "last_week": null,
    "owned_pct": 31.0,
-   "owned_change": -0.42,
+   "owned_change": -0.4,
    "outlook": "Mike Gesicki and the Bengals travel to square off against the 7-6 Panthers in Week 15. He corralled two of four targets for 39 yards during Cincinnati's Week 14 win, exceeding his yardage total from the previous two outings combined. Gesicki has now had two or fewer receptions in five of his last six games, making him a risky play versus a Carolina defense allowing 12.7 fantasy points per game (T-15th) to TEs."
   },
   {
@@ -2730,7 +2730,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 30.4,
-   "owned_change": -0.39,
+   "owned_change": -0.38,
    "outlook": ""
   },
   {
@@ -2754,7 +2754,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 29.9,
-   "owned_change": -0.4,
+   "owned_change": -0.41,
    "outlook": ""
   },
   {
@@ -2766,7 +2766,7 @@
    "proj": 7.6,
    "last_week": null,
    "owned_pct": 29.8,
-   "owned_change": 0.01,
+   "owned_change": -0.02,
    "outlook": ""
   },
   {
@@ -2778,7 +2778,7 @@
    "proj": 16.5,
    "last_week": null,
    "owned_pct": 29.6,
-   "owned_change": 0.46,
+   "owned_change": 0.44,
    "outlook": "Shedeur Sanders and the Browns visit the Giants for a Week 15 interconference clash. He looked poised under center for the second straight game, completing 30 of 33 pass attempts for 235 yards with one TD and zero INTs, and rushing four times for another 23 yards during Cleveland's Week 14 win. Sanders is now 2-1 as a starter this season, and he'll aim to improve to 3-1 against a Giants defense allowing 23.5 fantasy points per game (29th) to QBs."
   },
   {
@@ -2790,7 +2790,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 29.1,
-   "owned_change": -0.15,
+   "owned_change": -0.14,
    "outlook": ""
   },
   {
@@ -2802,7 +2802,7 @@
    "proj": 3.9,
    "last_week": null,
    "owned_pct": 29.0,
-   "owned_change": -0.18,
+   "owned_change": -0.17,
    "outlook": "Michael Pittman Jr. and the Steelers play host to the division-rival Ravens in Week 15. He caught his lone target for seven yards during Pittsburgh's Week 14 loss, and he's now compiled a 4-43-0 receiving line on five targets over his previous three games. Pittman has struggled to get anything going in his first year with the Steelers, and there's no reason to believe that will change versus Baltimore's 26th-ranked defense in fantasy points allowed per game (34.7) to opposing WRs."
   },
   {
@@ -2814,7 +2814,7 @@
    "proj": 6.9,
    "last_week": null,
    "owned_pct": 28.0,
-   "owned_change": 0.61,
+   "owned_change": 0.58,
    "outlook": ""
   },
   {
@@ -2826,7 +2826,7 @@
    "proj": 10.9,
    "last_week": null,
    "owned_pct": 28.0,
-   "owned_change": -0.23,
+   "owned_change": -0.18,
    "outlook": "Joe Milton had by far his worst performance of the season last game for the Eagles. Milton passed for a paltry 69 yards as well as an interception in the 27-0 loss to the Colts. Milton was even benched late in the game for Tanner McKee.  Whichever quarterback lines up under center will be in for a rough go against the vaunted Seattle defense in Week 15. Seattle's defense is allowing the fewest scrimmage yards per game in the NFL by a wide margin."
   },
   {
@@ -2850,7 +2850,7 @@
    "proj": 10.7,
    "last_week": null,
    "owned_pct": 26.6,
-   "owned_change": 0.59,
+   "owned_change": 0.57,
    "outlook": "Konata Mumpfield has been the Rams' most reliable receiver of late heading into a tilt against the Cowboys in Week 15. Mumpfield led Los Angeles with five catches in a loss to the 49ers on Sunday and narrowly finished second on the squad with 47 receiving yards. He also played 57 of the Rams' 59 offensive snaps, while no other wideout on the team logged more than 40 snaps. Mumpfield could be in for a big day against a Dallas defense that ranks 30th in the NFL with 25.9 fantasy points per game allowed to wide receivers."
   },
   {
@@ -2874,7 +2874,7 @@
    "proj": 5.9,
    "last_week": null,
    "owned_pct": 25.9,
-   "owned_change": -0.31,
+   "owned_change": -0.3,
    "outlook": "Dalton Schultz hasn't caught more than three passes in a game since Week 7 and has just one game with more than 45 yards all season heading into Houston's Week 15 home game against a Jacksonville defense that has allowed the fewest yards in the NFL to TEs. He also has just two touchdowns this season and seven TDs in 47 games over the past three campaigns. Given his modest recent production and the daunting matchup, Schultz falls outside the Week 15 fantasy mix."
   },
   {
@@ -2882,7 +2882,7 @@
    "name": "Jake Ferguson",
    "pos": "TE",
    "team": "DAL",
-   "injury": "QUESTIONABLE",
+   "injury": "OUT",
    "proj": 4.6,
    "last_week": null,
    "owned_pct": 25.7,
@@ -2910,7 +2910,7 @@
    "proj": 14.1,
    "last_week": null,
    "owned_pct": 25.4,
-   "owned_change": -0.22,
+   "owned_change": -0.21,
    "outlook": "J.J. McCarthy was held under 200 yards passing for the third time in the last six games for the Giants. McCarthy threw for just 166 yards, one touchdown and one interception in the dismal 38-10 loss to Seattle. McCarthy has now tossed at least one touchdown and one interception in four of his last five starts. He will face another difficult test in Week 15 versus the Browns. Cleveland is allowing just 207.5 passing yards per game, which is eighth in the NFL. The Browns have also surrendered 18 passing touchdowns, which is 10th in the league."
   },
   {
@@ -2934,7 +2934,7 @@
    "proj": 8.8,
    "last_week": null,
    "owned_pct": 24.6,
-   "owned_change": 0.41,
+   "owned_change": 0.4,
    "outlook": "In Week 15, Evan McPherson and the Bengals aim to win a second straight game when they visit the Panthers. He was perfect during Cincinnati's Week 14 win, making all three of his field goals and all three PATs. McPherson attempted three FGs for the first time since Week 1, when he started the season going 4-for-4. He'll look to remain involved against a Carolina defense giving up 27.2 points per game, which ranks 27th."
   },
   {
@@ -2982,7 +2982,7 @@
    "proj": 8.8,
    "last_week": null,
    "owned_pct": 22.7,
-   "owned_change": -0.21,
+   "owned_change": -0.2,
    "outlook": "Omar Cooper's role remains in flux ahead of the Jets' Week 15 game against the Cardinals. Over his last four games, Cooper has an eight-catch spike outing and three total catches across his other three outings. Arizona is very gettable via the pass, allowing 15 touchdown receptions to wideouts (third most league-wide) and 9.3 yards per target (fourth most), but with questionable volume in a run-first offense that should also find success, Cooper brings more risk than necessary now that all teams have completed their bye weeks."
   },
   {
@@ -2994,7 +2994,7 @@
    "proj": 9.0,
    "last_week": null,
    "owned_pct": 22.5,
-   "owned_change": 4.02,
+   "owned_change": 3.79,
    "outlook": "Tommy Tremble is expected to remain one of Carolina's top tight ends during the Week 15 matchup against the Bengals. Tremble had one of the best games of his career in a Week 14 win over the Saints, catching five of seven targets for 87 yards and two touchdowns. While Tremble played without Darren Waller (knee) in Week 14, he remains a valuable portion of the Panthers' offense. Expect Tremble stay hot in Week 15 against a Bengals defense that's allowed 14.5 fantasy points per game to opposing tight ends this season."
   },
   {
@@ -3018,7 +3018,7 @@
    "proj": 5.0,
    "last_week": null,
    "owned_pct": 21.9,
-   "owned_change": -0.69,
+   "owned_change": -0.66,
    "outlook": ""
   },
   {
@@ -3030,7 +3030,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 21.8,
-   "owned_change": -1.0,
+   "owned_change": -0.97,
    "outlook": "Isiah Pacheco could be in line for a big role again as the Lions travel to Minnesota in Week 15. Pacheco took the lead in Week 14 with Jahmyr Gibbs (ankle) sidelined and Sione Vaki leaving the game with a rib injury/concussion. The former Chief finished the game with 15 carries for 57 yards and caught one pass for 20 yards in the eventual win. If his position mates remain out, he could be in line for a big opportunity against a Minnesota defense that's ranked 11th in fantasy points per game allowed to RBs across the last four weeks."
   },
   {
@@ -3054,7 +3054,7 @@
    "proj": 8.1,
    "last_week": null,
    "owned_pct": 20.2,
-   "owned_change": -0.6,
+   "owned_change": -0.57,
    "outlook": "Jaylen Wright faces an uncertain role for the Dolphins in a Week 15 matchup with the Packers. Wright out-snapped Kaytron Allen in Week 14 in Ollie Gordon's absence, but Allen got 15 carries to Wright's nine, with Wright factoring more in the passing game. Wright's role could shrink if Gordon is out again Sunday and Malik Willis is under center for the Dolphins instead of Kyle McCord. There are too many questions about an offense that hasn't been fantasy-friendly all season, but the matchup is positive, with Green Bay allowing the fifth-most fantasy points per game to opposing backs, including 18 total touchdowns in 13 games."
   },
   {
@@ -3066,7 +3066,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 19.7,
-   "owned_change": -0.13,
+   "owned_change": -0.12,
    "outlook": "MarShawn Lloyd should be a non-factor again as the Packers play the Dolphins in Week 15. Lloyd was the odd man out of Green Bay's backfield again in Week 14 against the Bills, and he was a healthy scratch for his second straight game. Lloyd has put together just 172 yards and two touchdowns on 62 carries, and tacked on 17 catches for 111 yards and another score on 21 targets. If he does somehow end up playing, he'll face a Miami defense that's ranked 22nd in fantasy points per game allowed to running backs in the last four weeks."
   },
   {
@@ -3126,7 +3126,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 18.4,
-   "owned_change": -0.7,
+   "owned_change": -0.67,
    "outlook": "Darren Waller (knee) is expected to operate as one of the Panthers' top pass catchers if active for the Week 15 matchup against the Bengals. While Waller missed the Week 14 win over the Saints, Tommy Tremble shined, catching five of seven targets for 87 yards and two touchdowns. Once Waller returns from injury, he's expected to assume some of Tremble's receiving work, though it will be a dark-throw on which tight end is more useful for fantasy on a weekly basis. If active, Waller could thrive in Week 15 against a Cincinnati defense that's given up 8.6 yards per target to opposing TEs this season, the third-most in the NFL."
   },
   {
@@ -3138,7 +3138,7 @@
    "proj": 9.2,
    "last_week": null,
    "owned_pct": 17.5,
-   "owned_change": 0.24,
+   "owned_change": 0.22,
    "outlook": ""
   },
   {
@@ -3161,7 +3161,7 @@
    "injury": "ACTIVE",
    "proj": 17.1,
    "last_week": null,
-   "owned_pct": 16.3,
+   "owned_pct": 16.4,
    "owned_change": 0.43,
    "outlook": "Geno Smith will look for some scoring windows when the Jets face the Cardinals in Week 15. Smith threw for a meager 4.4 yards per attempt in Week 14 and has been held to one or zero touchdown passes in nine of his 13 games. While Arizona is allowing a middling 7.8 yards per attempt, they've surrendered a massive 27 touchdown passes, tied for the most in the league, against seven interceptions, which should put Smith onto streaming radars where two quarterbacks are required."
   },
@@ -3198,7 +3198,7 @@
    "proj": 3.8,
    "last_week": null,
    "owned_pct": 15.2,
-   "owned_change": -0.84,
+   "owned_change": -0.81,
    "outlook": ""
   },
   {
@@ -3258,7 +3258,7 @@
    "proj": 8.3,
    "last_week": null,
    "owned_pct": 13.8,
-   "owned_change": 0.34,
+   "owned_change": 0.36,
    "outlook": "Tyler Higbee should continue to have a big part in the Rams' offense in Week 15 against Dallas. Higbee drew a team-high nine targets this past Sunday against San Francisco but finished with a modest 3-37-0 line. In the absences of Puka Nacua (knee/toe) and Davante Adams (hamstring), quarterback Matthew Stafford has turned to tight ends often, and Higbee has been one of the biggest beneficiaries, though he's yet to really capitalize on the opportunities. He'll try to change that against a Dallas defense that ranks 13th in the league with 7.3 fantasy points per game allowed to tight ends this season."
   },
   {
@@ -3270,7 +3270,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 13.7,
-   "owned_change": -0.07,
+   "owned_change": -0.06,
    "outlook": ""
   },
   {
@@ -3282,7 +3282,7 @@
    "proj": 9.4,
    "last_week": null,
    "owned_pct": 13.4,
-   "owned_change": 0.26,
+   "owned_change": 0.27,
    "outlook": "Wil Lutz was perfect for a second straight game in the Broncos' Week 14 win over the Jets, connecting on all three of his field goals and his only extra-point attempt. The veteran kicker has scored at least eight points in six of the last seven games, and with Bo Nix and the offense showing signs of finding another level, Lutz should continue to have a solid floor with some ceiling potential. He figures to be busy in Week 15 against a Raiders team allowing 29.3 points per game, 30th in the NFL."
   },
   {
@@ -3306,7 +3306,7 @@
    "proj": 9.3,
    "last_week": null,
    "owned_pct": 13.1,
-   "owned_change": 0.43,
+   "owned_change": 0.41,
    "outlook": "Harrison Wallace will look to build upon a breakout performance when Arizona faces the Jets in Week 15. Harrison exploded for 10 catches (on 10 targets) for 114 yards against Philadelphia in Week 13. The receptions and yards were not only a career high for the rookie but also added up to more catches and yardage than he had compiled over his first four contests combined. It remains to be seen if Wallace can reproduce his big performance following Arizona's Week 14 bye, and he'll be facing a tougher defense, as the Jets rank seventh in the league with 18.4 fantasy points per game allowed to wideouts this season."
   },
   {
@@ -3318,7 +3318,7 @@
    "proj": 5.2,
    "last_week": null,
    "owned_pct": 12.9,
-   "owned_change": -0.26,
+   "owned_change": -0.25,
    "outlook": "Audric Estime is expected to operate as the Saints' No. 2 running back during the Week 15 matchup against the Buccaneers. Estime logged just four carries for eight yards and played behind Travis Etienne (13 touches for 59 yards and a touchdown) during the Week 14 loss to the Panthers. It appears Estime will remain involved in the Saints' rushing attack, he just likely won't carry much fantasy value without finding the end zone. That will likely be a tough task in Week 15, as New Orleans is facing a Buccaneers defense that's given up just nine touchdowns to running backs all year."
   },
   {
@@ -3330,7 +3330,7 @@
    "proj": 9.7,
    "last_week": null,
    "owned_pct": 12.7,
-   "owned_change": 1.93,
+   "owned_change": 1.89,
    "outlook": "Trey Smack will seek to get back on track as the Packers play the Dolphins in Week 15. Smack went 1-for-2 on field-goal attempts and missed all but one of his five XPAs in a Week 14 loss to the Bills. The rookie has now gone 22-for-29 on field-goal attempts through 13 games, with five of his seven misses coming from 40-plus yards. He'll face a Miami squad that's ranked a favorable 30th in fantasy points allowed to kickers this campaign."
   },
   {
@@ -3342,7 +3342,7 @@
    "proj": 5.9,
    "last_week": null,
    "owned_pct": 12.7,
-   "owned_change": -0.03,
+   "owned_change": -0.02,
    "outlook": "Cooper Kupp remains touchdown-dependent for fantasy production ahead of the Seahawks' Week 15 matchup against the Eagles. That dependency has paid off of late -- though Kupp has just 11 catches over his past six games, five of those receptions have gone for touchdowns. It will likely be hard for Kupp to keep up that scoring trend with such little volume, so he's a very risky week-to-week fantasy play. Still, Kupp has an ideal matchup in Week 15, as Philadelphia is tied for last in the NFL with 17 touchdowns allowed to wideouts this season."
   },
   {
@@ -3354,7 +3354,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 12.7,
-   "owned_change": -0.47,
+   "owned_change": -0.46,
    "outlook": ""
   },
   {
@@ -3402,7 +3402,7 @@
    "proj": 3.8,
    "last_week": null,
    "owned_pct": 11.9,
-   "owned_change": -0.14,
+   "owned_change": -0.15,
    "outlook": "Brian Robinson (hamstring) is expected to serve as the Falcons' No. 2 running back if activated in time for the Week 15 matchup against the Commanders. With Robinson missing Atlanta's last seven games and playing behind bell-cow Bijan Robinson, it's unlikely he makes a fantasy impact upon return. Additionally, Robinson is in for a tough Week 15 matchup if active, as the Commanders' defense has given up just 3.6 yards per carry this season."
   },
   {
@@ -3414,7 +3414,7 @@
    "proj": 9.6,
    "last_week": null,
    "owned_pct": 11.8,
-   "owned_change": 1.23,
+   "owned_change": 1.24,
    "outlook": "Justin Tucker appears to have secured the Kansas City kicking gig over Harrison Butker. The longtime Raven has gone 5-for-6 on field goal attempts in two games for his new team while converting both of his extra point tries, but he has yet to attempt a FG from 50-plus yards this season. Tucker may need to take advantage of his opportunities in Week 15 against a Patriots team allowing 22.0 points per game, 14th in the league."
   },
   {
@@ -3510,7 +3510,7 @@
    "proj": 9.5,
    "last_week": null,
    "owned_pct": 9.1,
-   "owned_change": 1.36,
+   "owned_change": 1.34,
    "outlook": "Josh Williams could find himself in a backfield timeshare with Sean Tucker in Week 15 against the Saints, as Bucky Irving's (ankle) status is uncertain and Kenny Gainwell (shoulder) remains on injured reserve. Williams has stepped into a larger offensive role since Gainwell went down. Over the Buccaneers' last two games, Williams has played 34 offensive snaps and caught all three of his targets for 47 yards. Williams' usage on the ground could increase in a favorable Week 15 matchup against a New Orleans defense that's giving up 28.2 fantasy points per game to running backs this season."
   },
   {
@@ -3534,7 +3534,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 8.4,
-   "owned_change": -0.17,
+   "owned_change": -0.16,
    "outlook": ""
   },
   {
@@ -3558,7 +3558,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 7.7,
-   "owned_change": -0.17,
+   "owned_change": -0.16,
    "outlook": ""
   },
   {
@@ -3606,7 +3606,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 6.6,
-   "owned_change": -0.26,
+   "owned_change": -0.25,
    "outlook": ""
   },
   {
@@ -3630,7 +3630,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 6.5,
-   "owned_change": -0.04,
+   "owned_change": -0.03,
    "outlook": ""
   },
   {
@@ -3678,7 +3678,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 5.8,
-   "owned_change": -0.03,
+   "owned_change": -0.02,
    "outlook": "Darius Cooper gained just two yards receiving on two catches last game for the Eagles. Of course, the Eagles barely passed for over 100 yards for the game between quarterbacks Joe Milton and Tanner McKee, so the outcome is far from Cooper's fault. Unfortunately, no more help is on the way for Philadelphia, and an extremely difficult matchup lurks in Week 15 versus Seattle. The Seahawks are allowing just 156.2 passing yards per tilt, which is first in the NFL."
   },
   {
@@ -3714,7 +3714,7 @@
    "proj": 13.8,
    "last_week": null,
    "owned_pct": 5.2,
-   "owned_change": -0.04,
+   "owned_change": -0.05,
    "outlook": "Malik Willis will seek to return from injured reserve in Week 15 when the Dolphins face his former team, the Packers, on Sunday. Willis has not played since Week 9 and, when healthy, has produced no more than 220 yards or two touchdowns in any outing. Green Bay has been tough on opposing quarterbacks, allowing the ninth-fewest fantasy points per game. Even if Willis is on the field, it seems doubtful he would run freely in his first game back and risk re-aggravating his injury. Kyle McCord would continue to start if Willis isn't cleared to return, and only a potential revenge-game narrative could elevate Willis' prospects."
   },
   {
@@ -3750,7 +3750,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 5.0,
-   "owned_change": -0.1,
+   "owned_change": -0.09,
    "outlook": ""
   },
   {
@@ -3798,7 +3798,7 @@
    "proj": 3.4,
    "last_week": null,
    "owned_pct": 4.5,
-   "owned_change": -0.09,
+   "owned_change": -0.08,
    "outlook": "Seth McGowan hasn't played since sustaining a hamstring injury in Week 11. If the rookie seventh-round pick is cleared to suit up in Week 15 against the Titans, he would likely work as the Colts' backup RB behind Jonathan Taylor. DJ Giddens has been filling that role in McGowan's absence."
   },
   {
@@ -3822,7 +3822,7 @@
    "proj": 9.5,
    "last_week": null,
    "owned_pct": 4.4,
-   "owned_change": 1.04,
+   "owned_change": 1.03,
    "outlook": "Brandon McManus has been seeing more opportunities of late as the Rams prepare to face the Cowboys in Week 15. McManus made all four of his field-goal attempts in a loss to San Francisco this past Sunday, marking the second time in his past three games he's converted four FGs. That's partly due to Los Angeles' offense losing some steam, as McManus had just five field-goal tries to 14 PAT attempts in his first four contests but 10 FG tries to three extra-point attempts in his past three games. His Week 15 opponent, the Cowboys, have been poor defensively this season and have allowed 26 FG attempts to 42 extra-point tries on the season."
   },
   {
@@ -3834,7 +3834,7 @@
    "proj": 8.8,
    "last_week": null,
    "owned_pct": 4.2,
-   "owned_change": -0.02,
+   "owned_change": -0.01,
    "outlook": "Joey Slye had a streak of five consecutive games with multiple made field goals snapped in Tennessee's Week 14 loss to the Lions. The veteran kicker has benefited from the Titans' offensive upswing in recent weeks, and Slye is enjoying the most accurate season of his career, having missed only two of his 25 field-goal attempts. He's a viable streaming option for Tennessee's Week 15 home game against the Colts, who are allowing 25.5 points per game despite shutting out the Eagles in Week 14."
   },
   {
@@ -3846,7 +3846,7 @@
    "proj": 9.3,
    "last_week": null,
    "owned_pct": 4.2,
-   "owned_change": 0.6,
+   "owned_change": 0.65,
    "outlook": "Bam Knight's status for Arizona's Week 15 matchup against the Jets is uncertain. Knight missed Week 13 due to back injury, but he had the Cardinals' Week 14 bye to get some extra rest. With that said, even if he is able to suit up against New York, he could drop a spot in the pecking order due to the potential return of rookie RB Jeremiyah Love (ankle) from IR. Knight's health and workload are a big question mark, but if he does log enough action he could find success against a Jets defense that ranks 24th in the league with 20.0 fantasy points per game allowed to running backs this season."
   },
   {
@@ -3858,7 +3858,7 @@
    "proj": 1.3,
    "last_week": null,
    "owned_pct": 4.1,
-   "owned_change": -0.02,
+   "owned_change": -0.01,
    "outlook": "Tank Bigsby returned to the lineup last game for the Eagles. Unfortunately, Bigsby managed just two carries for five yards in the ugly 27-0 loss to the Colts. Meanwhile, starter Saquon Barkley had just 43 yards on 10 carries. The task gets no easier in Week 15 versus the Seahawks. Seattle is allowing just 88 rushing yards per tilt, which is third in the league. Likewise, Seattle has given up only eight rushing touchdowns in 2026, which is tied for sixth in the NFL."
   },
   {
@@ -3882,7 +3882,7 @@
    "proj": 4.7,
    "last_week": null,
    "owned_pct": 4.0,
-   "owned_change": -0.06,
+   "owned_change": -0.05,
    "outlook": ""
   },
   {
@@ -3942,7 +3942,7 @@
    "proj": 7.2,
    "last_week": null,
    "owned_pct": 3.6,
-   "owned_change": 0.02,
+   "owned_change": 0.03,
    "outlook": "Mason Taylor is trending positively for the Jets entering an inviting Week 15 matchup against the Cardinals. Taylor hauled in four of five passes in Week 14, finishing with 54 yards, his second-highest mark of the year, but has only two touchdowns overall, both coming in Week 7. He has a chance to change that in Arizona, however, as their defense is allowing the second-most fantasy points to opposing tight ends, including 10 touchdown catches. Taylor hasn't garnered more than six targets in any outing, however, so he'll need a touchdown to be a ceiling option."
   },
   {
@@ -3954,7 +3954,7 @@
    "proj": 6.5,
    "last_week": null,
    "owned_pct": 3.5,
-   "owned_change": -0.03,
+   "owned_change": -0.02,
    "outlook": "Sam Roush will look to stay involved as the Bears play the Bills in Week 15. Roush logged one catch for 28 yards in a Week 14 win over the Dolphins. The rookie tight end has now pieced together seven grabs for 78 yards in his last four games. With Stephen Carlson (knee) now being added to the list of injured Chicago tight ends, Roush could be a bigger contributor moving forward, especially if Colston Loveland (knee) remains out. Buffalo has ranked 25th in fantasy points per game allowed to TEs in the last four weeks."
   },
   {
