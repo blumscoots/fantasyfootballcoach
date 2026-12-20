@@ -1,5 +1,11 @@
 {
- "at": "2026-12-20T14:42:34+00:00",
- "events": [],
- "relevant": false
+ "at": "2026-12-20T19:06:22+00:00",
+ "events": [
+  "Mr. Chow added Raheim Sanders",
+  "Mr. Chow dropped Jalen Coker",
+  "Ollie Gordon II (Mr. Chow): QUESTIONABLE -> OUT",
+  "Drake London (Matt's Magnificent Team): ACTIVE -> OUT",
+  "Carnell Tate (Matt's Magnificent Team): ACTIVE -> QUESTIONABLE"
+ ],
+ "relevant": true
 }
