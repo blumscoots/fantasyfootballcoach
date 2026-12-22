@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-22T19:31:09+00:00",
+ "fetched_at": "2026-12-22T21:11:40+00:00",
  "key": "premier",
  "label": "Premier League",
  "platform": "espn",
@@ -71,7 +71,7 @@
      "proj": 0.0,
      "last_week": 0.0,
      "owned_pct": 82.7,
-     "owned_change": -0.1,
+     "owned_change": -0.11,
      "outlook": "",
      "slot": "IR"
     },
@@ -175,7 +175,7 @@
      "proj": 4.8,
      "last_week": 1.0,
      "owned_pct": 55.1,
-     "owned_change": -0.16,
+     "owned_change": -0.17,
      "outlook": "",
      "slot": "D/ST"
     },
@@ -214,7 +214,7 @@
      "proj": 11.2,
      "last_week": 5.6,
      "owned_pct": 79.7,
-     "owned_change": -0.07,
+     "owned_change": -0.08,
      "outlook": "",
      "slot": "FLEX"
     },
@@ -240,7 +240,7 @@
      "proj": 2.0,
      "last_week": 0.0,
      "owned_pct": 21.5,
-     "owned_change": -0.18,
+     "owned_change": -0.19,
      "outlook": "",
      "slot": "BN"
     },
@@ -280,7 +280,7 @@
      "proj": 0.0,
      "last_week": 0.0,
      "owned_pct": 61.5,
-     "owned_change": -0.1,
+     "owned_change": -0.11,
      "outlook": "",
      "slot": "IR"
     },
@@ -332,7 +332,7 @@
      "proj": 0.0,
      "last_week": 5.1,
      "owned_pct": 93.7,
-     "owned_change": -0.43,
+     "owned_change": -0.44,
      "outlook": "",
      "slot": "WR"
     },
@@ -397,7 +397,7 @@
      "proj": 8.5,
      "last_week": 5.7,
      "owned_pct": 36.7,
-     "owned_change": -0.05,
+     "owned_change": -0.06,
      "outlook": "",
      "slot": "BN"
     },
@@ -410,7 +410,7 @@
      "proj": 4.0,
      "last_week": 5.0,
      "owned_pct": 89.3,
-     "owned_change": -0.28,
+     "owned_change": -0.29,
      "outlook": "",
      "slot": "D/ST"
     },
@@ -449,7 +449,7 @@
      "proj": 8.3,
      "last_week": 5.2,
      "owned_pct": 50.5,
-     "owned_change": -0.21,
+     "owned_change": -0.22,
      "outlook": "",
      "slot": "BN"
     },
@@ -474,8 +474,8 @@
      "injury": "INJURY_RESERVE",
      "proj": 0.0,
      "last_week": 2.0,
-     "owned_pct": 46.0,
-     "owned_change": -1.75,
+     "owned_pct": 45.9,
+     "owned_change": -1.84,
      "outlook": "",
      "slot": "K"
     }
@@ -683,8 +683,8 @@
      "injury": "ACTIVE",
      "proj": 3.5,
      "last_week": 6.0,
-     "owned_pct": 77.7,
-     "owned_change": -0.57,
+     "owned_pct": 77.6,
+     "owned_change": -0.59,
      "outlook": "",
      "slot": "BN"
     },
@@ -697,7 +697,7 @@
      "proj": 15.0,
      "last_week": 4.5,
      "owned_pct": 29.5,
-     "owned_change": -0.2,
+     "owned_change": -0.21,
      "outlook": "",
      "slot": "BN"
     },
@@ -750,7 +750,7 @@
      "proj": 0.0,
      "last_week": 0.0,
      "owned_pct": 95.4,
-     "owned_change": -0.3,
+     "owned_change": -0.31,
      "outlook": "",
      "slot": "BN"
     },
@@ -776,7 +776,7 @@
      "proj": 6.3,
      "last_week": 3.6,
      "owned_pct": 51.9,
-     "owned_change": -0.04,
+     "owned_change": -0.05,
      "outlook": "",
      "slot": "BN"
     },
@@ -802,7 +802,7 @@
      "proj": 4.6,
      "last_week": 4.5,
      "owned_pct": 24.9,
-     "owned_change": -0.05,
+     "owned_change": -0.06,
      "outlook": "",
      "slot": "BN"
     },
@@ -880,7 +880,7 @@
      "proj": 0.0,
      "last_week": 11.1,
      "owned_pct": 97.1,
-     "owned_change": -0.19,
+     "owned_change": -0.2,
      "outlook": "",
      "slot": "RB"
     },
@@ -945,7 +945,7 @@
      "proj": 15.7,
      "last_week": 3.9,
      "owned_pct": 39.6,
-     "owned_change": -0.31,
+     "owned_change": -0.33,
      "outlook": "",
      "slot": "QB"
     }
@@ -985,7 +985,7 @@
      "proj": 0.0,
      "last_week": 0.0,
      "owned_pct": 60.3,
-     "owned_change": -0.15,
+     "owned_change": -0.16,
      "outlook": "",
      "slot": "BN"
     },
@@ -998,7 +998,7 @@
      "proj": 13.6,
      "last_week": 34.1,
      "owned_pct": 97.8,
-     "owned_change": -0.17,
+     "owned_change": -0.18,
      "outlook": "",
      "slot": "WR"
     },
@@ -1023,8 +1023,8 @@
      "injury": "INJURY_RESERVE",
      "proj": 0.0,
      "last_week": 0.0,
-     "owned_pct": 67.1,
-     "owned_change": -0.1,
+     "owned_pct": 67.0,
+     "owned_change": -0.11,
      "outlook": "",
      "slot": "IR"
     },
@@ -1050,7 +1050,7 @@
      "proj": 9.8,
      "last_week": 1.4,
      "owned_pct": 78.1,
-     "owned_change": -0.2,
+     "owned_change": -0.21,
      "outlook": "",
      "slot": "FLEX"
     },
@@ -1115,7 +1115,7 @@
      "proj": 8.8,
      "last_week": 14.6,
      "owned_pct": 22.7,
-     "owned_change": -0.09,
+     "owned_change": -0.1,
      "outlook": "",
      "slot": "BN"
     },
@@ -1127,8 +1127,8 @@
      "injury": "ACTIVE",
      "proj": 6.8,
      "last_week": 1.9,
-     "owned_pct": 58.4,
-     "owned_change": -0.28,
+     "owned_pct": 58.3,
+     "owned_change": -0.3,
      "outlook": "",
      "slot": "TE"
     },
@@ -1154,7 +1154,7 @@
      "proj": 20.8,
      "last_week": 18.8,
      "owned_pct": 61.8,
-     "owned_change": -0.02,
+     "owned_change": -0.03,
      "outlook": "",
      "slot": "QB"
     },
@@ -1180,7 +1180,7 @@
      "proj": 0.5,
      "last_week": 12.2,
      "owned_pct": 36.8,
-     "owned_change": -0.71,
+     "owned_change": -0.76,
      "outlook": "",
      "slot": "BN"
     }
@@ -1209,7 +1209,7 @@
      "owned_pct": 99.3,
      "owned_change": -0.38,
      "outlook": "",
-     "slot": "RB"
+     "slot": "FLEX"
     },
     {
      "id": 4361307,
@@ -1235,7 +1235,7 @@
      "owned_pct": 93.9,
      "owned_change": -0.15,
      "outlook": "",
-     "slot": "FLEX"
+     "slot": "RB"
     },
     {
      "id": 4432620,
@@ -1259,7 +1259,7 @@
      "proj": 8.4,
      "last_week": 6.0,
      "owned_pct": 83.2,
-     "owned_change": -0.12,
+     "owned_change": -0.13,
      "outlook": "",
      "slot": "K"
     },
@@ -1324,7 +1324,7 @@
      "proj": 5.3,
      "last_week": 4.5,
      "owned_pct": 21.8,
-     "owned_change": -0.11,
+     "owned_change": -0.12,
      "outlook": "",
      "slot": "BN"
     },
@@ -1350,9 +1350,9 @@
      "proj": 17.6,
      "last_week": 16.4,
      "owned_pct": 54.4,
-     "owned_change": -0.43,
+     "owned_change": -0.45,
      "outlook": "",
-     "slot": "QB"
+     "slot": "BN"
     },
     {
      "id": 4038941,
@@ -1365,7 +1365,7 @@
      "owned_pct": 33.2,
      "owned_change": 0.02,
      "outlook": "",
-     "slot": "BN"
+     "slot": "QB"
     },
     {
      "id": -16017,
@@ -1376,7 +1376,7 @@
      "proj": 4.0,
      "last_week": 4.0,
      "owned_pct": 26.8,
-     "owned_change": -0.01,
+     "owned_change": -0.02,
      "outlook": "",
      "slot": "D/ST"
     },
@@ -1389,7 +1389,7 @@
      "proj": 8.2,
      "last_week": 8.2,
      "owned_pct": 9.1,
-     "owned_change": -0.12,
+     "owned_change": -0.13,
      "outlook": "",
      "slot": "BN"
     },
@@ -1468,7 +1468,7 @@
      "proj": 13.7,
      "last_week": 13.8,
      "owned_pct": 92.1,
-     "owned_change": -0.18,
+     "owned_change": -0.19,
      "outlook": "",
      "slot": "BN"
     },
@@ -1520,7 +1520,7 @@
      "proj": 9.9,
      "last_week": 2.0,
      "owned_pct": 73.2,
-     "owned_change": -0.27,
+     "owned_change": -0.28,
      "outlook": "",
      "slot": "K"
     },
@@ -1533,7 +1533,7 @@
      "proj": 8.1,
      "last_week": 6.4,
      "owned_pct": 66.5,
-     "owned_change": -0.07,
+     "owned_change": -0.08,
      "outlook": "",
      "slot": "BN"
     },
@@ -1546,7 +1546,7 @@
      "proj": 8.5,
      "last_week": 6.9,
      "owned_pct": 37.8,
-     "owned_change": -0.06,
+     "owned_change": -0.07,
      "outlook": "",
      "slot": "BN"
     },
@@ -1559,7 +1559,7 @@
      "proj": 5.2,
      "last_week": 8.0,
      "owned_pct": 84.2,
-     "owned_change": -0.28,
+     "owned_change": -0.29,
      "outlook": "",
      "slot": "BN"
     },
@@ -1572,7 +1572,7 @@
      "proj": 13.1,
      "last_week": 8.7,
      "owned_pct": 98.3,
-     "owned_change": -0.19,
+     "owned_change": -0.2,
      "outlook": "",
      "slot": "WR"
     },
@@ -1624,7 +1624,7 @@
      "proj": 2.5,
      "last_week": 0.0,
      "owned_pct": 22.1,
-     "owned_change": -0.26,
+     "owned_change": -0.28,
      "outlook": "",
      "slot": "BN"
     }
@@ -1768,7 +1768,7 @@
      "proj": 6.7,
      "last_week": 10.0,
      "owned_pct": 38.2,
-     "owned_change": -0.01,
+     "owned_change": -0.02,
      "outlook": "",
      "slot": "D/ST"
     },
@@ -1807,7 +1807,7 @@
      "proj": 10.1,
      "last_week": 13.0,
      "owned_pct": 41.3,
-     "owned_change": 0.0,
+     "owned_change": -0.01,
      "outlook": "",
      "slot": "BN"
     },
@@ -1832,8 +1832,8 @@
      "injury": "ACTIVE",
      "proj": 7.6,
      "last_week": 1.5,
-     "owned_pct": 33.0,
-     "owned_change": -0.14,
+     "owned_pct": 32.9,
+     "owned_change": -0.15,
      "outlook": "",
      "slot": "BN"
     },
@@ -1925,7 +1925,7 @@
      "proj": 0.0,
      "last_week": 0.0,
      "owned_pct": 51.0,
-     "owned_change": -0.14,
+     "owned_change": -0.15,
      "outlook": "",
      "slot": "BN"
     },
@@ -1938,7 +1938,7 @@
      "proj": 14.9,
      "last_week": 6.5,
      "owned_pct": 93.6,
-     "owned_change": -0.2,
+     "owned_change": -0.21,
      "outlook": "",
      "slot": "QB"
     },
@@ -1951,7 +1951,7 @@
      "proj": 8.5,
      "last_week": 1.6,
      "owned_pct": 76.8,
-     "owned_change": -0.15,
+     "owned_change": -0.16,
      "outlook": "",
      "slot": "BN"
     },
@@ -2108,7 +2108,7 @@
      "proj": 12.4,
      "last_week": 7.6,
      "owned_pct": 94.4,
-     "owned_change": -0.1,
+     "owned_change": -0.11,
      "outlook": "",
      "slot": "BN"
     },
@@ -2251,7 +2251,7 @@
      "proj": 7.9,
      "last_week": 3.8,
      "owned_pct": 62.8,
-     "owned_change": -0.08,
+     "owned_change": -0.09,
      "outlook": "",
      "slot": "BN"
     },
@@ -2277,7 +2277,7 @@
      "proj": 8.7,
      "last_week": 8.2,
      "owned_pct": 49.9,
-     "owned_change": -0.12,
+     "owned_change": -0.13,
      "outlook": "",
      "slot": "RB"
     },
@@ -2290,7 +2290,7 @@
      "proj": 6.4,
      "last_week": 16.9,
      "owned_pct": 26.6,
-     "owned_change": -0.14,
+     "owned_change": -0.15,
      "outlook": "",
      "slot": "BN"
     },
@@ -2395,7 +2395,7 @@
      "proj": 0.0,
      "last_week": 0.0,
      "owned_pct": 32.3,
-     "owned_change": -0.04,
+     "owned_change": -0.05,
      "outlook": "",
      "slot": "IR"
     },
@@ -2421,7 +2421,7 @@
      "proj": 6.2,
      "last_week": 3.3,
      "owned_pct": 48.5,
-     "owned_change": -0.1,
+     "owned_change": -0.11,
      "outlook": "",
      "slot": "BN"
     },
@@ -2459,7 +2459,7 @@
      "injury": "ACTIVE",
      "proj": 14.4,
      "last_week": 18.8,
-     "owned_pct": 65.3,
+     "owned_pct": 65.2,
      "owned_change": -0.05,
      "outlook": "",
      "slot": "QB"
@@ -2486,7 +2486,7 @@
      "proj": 10.2,
      "last_week": 12.5,
      "owned_pct": 92.0,
-     "owned_change": -0.05,
+     "owned_change": -0.06,
      "outlook": "",
      "slot": "BN"
     },
@@ -2525,7 +2525,7 @@
      "proj": 7.1,
      "last_week": 8.0,
      "owned_pct": 54.0,
-     "owned_change": -0.12,
+     "owned_change": -0.13,
      "outlook": "",
      "slot": "TE"
     },
@@ -2578,7 +2578,7 @@
      "proj": 14.7,
      "last_week": 0.0,
      "owned_pct": 98.8,
-     "owned_change": -0.41,
+     "owned_change": -0.42,
      "outlook": "",
      "slot": "WR"
     },
@@ -2604,7 +2604,7 @@
      "proj": 2.7,
      "last_week": 5.4,
      "owned_pct": 38.6,
-     "owned_change": -0.03,
+     "owned_change": -0.04,
      "outlook": "",
      "slot": "BN"
     },
@@ -2630,7 +2630,7 @@
      "proj": 7.7,
      "last_week": 1.6,
      "owned_pct": 76.6,
-     "owned_change": -0.09,
+     "owned_change": -0.1,
      "outlook": "",
      "slot": "BN"
     },
@@ -2721,7 +2721,7 @@
      "proj": 17.1,
      "last_week": 21.0,
      "owned_pct": 71.0,
-     "owned_change": -0.05,
+     "owned_change": -0.06,
      "outlook": "",
      "slot": "QB"
     },
@@ -2759,8 +2759,8 @@
      "injury": "ACTIVE",
      "proj": 7.3,
      "last_week": 0.0,
-     "owned_pct": 35.6,
-     "owned_change": -0.08,
+     "owned_pct": 35.5,
+     "owned_change": -0.09,
      "outlook": "",
      "slot": "BN"
     },
@@ -2773,7 +2773,7 @@
      "proj": 3.5,
      "last_week": 3.6,
      "owned_pct": 20.0,
-     "owned_change": -0.22,
+     "owned_change": -0.23,
      "outlook": "",
      "slot": "RB"
     }
@@ -2790,7 +2790,7 @@
    "proj": 10.6,
    "last_week": null,
    "owned_pct": 70.8,
-   "owned_change": -0.1,
+   "owned_change": -0.11,
    "outlook": ""
   },
   {
@@ -2837,8 +2837,8 @@
    "injury": "INJURY_RESERVE",
    "proj": 0.0,
    "last_week": null,
-   "owned_pct": 56.1,
-   "owned_change": -0.26,
+   "owned_pct": 56.0,
+   "owned_change": -0.28,
    "outlook": ""
   },
   {
@@ -2850,7 +2850,7 @@
    "proj": 7.5,
    "last_week": null,
    "owned_pct": 54.9,
-   "owned_change": -0.07,
+   "owned_change": -0.08,
    "outlook": ""
   },
   {
@@ -2874,7 +2874,7 @@
    "proj": 3.6,
    "last_week": null,
    "owned_pct": 50.5,
-   "owned_change": -0.56,
+   "owned_change": -0.59,
    "outlook": ""
   },
   {
@@ -2910,7 +2910,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 39.1,
-   "owned_change": -0.04,
+   "owned_change": -0.05,
    "outlook": ""
   },
   {
@@ -2946,7 +2946,7 @@
    "proj": 4.2,
    "last_week": null,
    "owned_pct": 35.8,
-   "owned_change": -0.05,
+   "owned_change": -0.06,
    "outlook": ""
   },
   {
@@ -2970,7 +2970,7 @@
    "proj": 6.9,
    "last_week": null,
    "owned_pct": 33.4,
-   "owned_change": -0.12,
+   "owned_change": -0.13,
    "outlook": ""
   },
   {
@@ -2994,7 +2994,7 @@
    "proj": 4.9,
    "last_week": null,
    "owned_pct": 31.3,
-   "owned_change": -0.06,
+   "owned_change": -0.07,
    "outlook": ""
   },
   {
@@ -3030,7 +3030,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 29.8,
-   "owned_change": -0.03,
+   "owned_change": -0.04,
    "outlook": ""
   },
   {
@@ -3042,7 +3042,7 @@
    "proj": 1.8,
    "last_week": null,
    "owned_pct": 29.7,
-   "owned_change": -0.11,
+   "owned_change": -0.12,
    "outlook": ""
   },
   {
@@ -3102,7 +3102,7 @@
    "proj": 6.3,
    "last_week": null,
    "owned_pct": 28.0,
-   "owned_change": -0.09,
+   "owned_change": -0.1,
    "outlook": ""
   },
   {
@@ -3114,7 +3114,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 27.8,
-   "owned_change": -0.22,
+   "owned_change": -0.24,
    "outlook": ""
   },
   {
@@ -3138,7 +3138,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 26.1,
-   "owned_change": -0.13,
+   "owned_change": -0.14,
    "outlook": ""
   },
   {
@@ -3186,7 +3186,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 24.8,
-   "owned_change": -0.01,
+   "owned_change": -0.02,
    "outlook": ""
   },
   {
@@ -3246,7 +3246,7 @@
    "proj": 7.9,
    "last_week": null,
    "owned_pct": 22.7,
-   "owned_change": -0.09,
+   "owned_change": -0.1,
    "outlook": ""
   },
   {
@@ -3318,7 +3318,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 18.9,
-   "owned_change": -0.06,
+   "owned_change": -0.07,
    "outlook": ""
   },
   {
@@ -3366,7 +3366,7 @@
    "proj": 10.3,
    "last_week": null,
    "owned_pct": 17.4,
-   "owned_change": -0.14,
+   "owned_change": -0.15,
    "outlook": ""
   },
   {
@@ -3450,7 +3450,7 @@
    "proj": 2.8,
    "last_week": null,
    "owned_pct": 14.5,
-   "owned_change": -0.06,
+   "owned_change": -0.07,
    "outlook": ""
   },
   {
@@ -3474,7 +3474,7 @@
    "proj": 7.8,
    "last_week": null,
    "owned_pct": 14.0,
-   "owned_change": -0.05,
+   "owned_change": -0.06,
    "outlook": ""
   },
   {
@@ -3486,7 +3486,7 @@
    "proj": 5.2,
    "last_week": null,
    "owned_pct": 13.8,
-   "owned_change": -0.14,
+   "owned_change": -0.15,
    "outlook": ""
   },
   {
@@ -3570,7 +3570,7 @@
    "proj": 8.8,
    "last_week": null,
    "owned_pct": 12.2,
-   "owned_change": 0.06,
+   "owned_change": 0.05,
    "outlook": ""
   },
   {
@@ -3594,7 +3594,7 @@
    "proj": 5.4,
    "last_week": null,
    "owned_pct": 11.9,
-   "owned_change": -0.03,
+   "owned_change": -0.04,
    "outlook": ""
   },
   {
@@ -3618,7 +3618,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 11.2,
-   "owned_change": -0.02,
+   "owned_change": -0.03,
    "outlook": ""
   },
   {
@@ -3690,7 +3690,7 @@
    "proj": 2.6,
    "last_week": null,
    "owned_pct": 7.9,
-   "owned_change": -0.01,
+   "owned_change": -0.02,
    "outlook": ""
   },
   {
@@ -3786,7 +3786,7 @@
    "proj": 6.8,
    "last_week": null,
    "owned_pct": 5.8,
-   "owned_change": -0.01,
+   "owned_change": -0.02,
    "outlook": ""
   },
   {
@@ -3798,7 +3798,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 5.5,
-   "owned_change": -0.01,
+   "owned_change": -0.02,
    "outlook": ""
   },
   {
@@ -4014,7 +4014,7 @@
    "proj": 7.9,
    "last_week": null,
    "owned_pct": 3.8,
-   "owned_change": 0.13,
+   "owned_change": 0.14,
    "outlook": ""
   },
   {
@@ -4062,7 +4062,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 3.4,
-   "owned_change": 0.0,
+   "owned_change": -0.01,
    "outlook": ""
   },
   {
@@ -4146,7 +4146,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 2.7,
-   "owned_change": 0.0,
+   "owned_change": -0.01,
    "outlook": ""
   },
   {
