@@ -1,10 +1,11 @@
 {
- "at": "2026-12-25T21:25:18+00:00",
+ "at": "2026-12-26T06:23:02+00:00",
  "events": [
-  "Bucky Irving (Mr. Chow): DOUBTFUL -> OUT",
-  "Kyle Pitts Sr. (Lindy Waters III): QUESTIONABLE -> ACTIVE",
-  "Kyle Monangai (Lindy Waters III): ACTIVE -> OUT",
-  "Bijan Robinson (Lindy Waters III): QUESTIONABLE -> OUT"
+  "Ollie Gordon II (Mr. Chow): QUESTIONABLE -> ACTIVE",
+  "Lindy Waters III added Brian Robinson Jr.",
+  "Lindy Waters III dropped Alvin Kamara",
+  "Kyle Monangai (Lindy Waters III): OUT -> QUESTIONABLE",
+  "DJ Moore (Lindy Waters III): ACTIVE -> QUESTIONABLE"
  ],
  "relevant": true
 }
