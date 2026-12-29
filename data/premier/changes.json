@@ -1,5 +1,11 @@
 {
- "at": "2026-12-29T03:06:26+00:00",
- "events": [],
- "relevant": false
+ "at": "2026-12-29T12:54:21+00:00",
+ "events": [
+  "New week: 17",
+  "Tank Dell (Tanking for Jeremiah): OUT -> QUESTIONABLE",
+  "Zach Charbonnet (Tanking for Jeremiah): OUT -> QUESTIONABLE",
+  "Drake London (Mr. Chow): OUT -> QUESTIONABLE",
+  "Bijan Robinson (Mr. Chow): OUT -> QUESTIONABLE"
+ ],
+ "relevant": true
 }
