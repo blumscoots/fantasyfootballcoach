@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T19:17:35+00:00",
+ "fetched_at": "2026-12-29T03:06:26+00:00",
  "key": "premier",
  "label": "Premier League",
  "platform": "espn",
@@ -123,7 +123,7 @@
      "proj": 19.4,
      "last_week": 0.0,
      "owned_pct": 91.5,
-     "owned_change": 0.0,
+     "owned_change": 0.01,
      "outlook": "Trevor Lawrence missed Jacksonville's Week 15 win over the Texans while in concussion protocol. If Lawrence clears protocol in time to face Dallas on SNF in Week 16, he would return to a highly favorable matchup against a Cowboys defense that has surrendered a 26:5 TD:INT ratio. Lawrence can confidently be started if he suits up. Should Lawrence sit again, backup QB Quinn Ewers could be a sneaky-good fantasy play given Dallas' ineptitude on defense, though Ewers threw for just 80 yards against Houston.",
      "slot": "QB"
     },
@@ -136,7 +136,7 @@
      "proj": 11.5,
      "last_week": 20.6,
      "owned_pct": 68.2,
-     "owned_change": 0.02,
+     "owned_change": 0.01,
      "outlook": "Braelon Allen is moving toward the front of the Jets' two-man backfield entering Week 16 against the Patriots. He has been given 40 carries over the last two weeks to Breece Hall's 24, and while Allen hasn't averaged better than 3.9 yards per carry, volume remains paramount, and he is getting just that. Allen posted 104 total yards on 19 touches in Week 6 against New England, and the Patriots are surrendering the 11th-most fantasy points per game to running backs, seemingly setting him up for a trustworthy stat line in Week 16.",
      "slot": "BN"
     },
@@ -149,7 +149,7 @@
      "proj": 17.5,
      "last_week": 6.6,
      "owned_pct": 90.9,
-     "owned_change": -0.09,
+     "owned_change": -0.04,
      "outlook": "Jared Goff will aim to do more as the Lions play the Giants in Week 16. Goff finished a Week 15 win over the Vikings with quiet output, completing 19 of 26 passes for 167 yards with no touchdowns or interceptions. The veteran has now dished out multiple touchdowns in just one of his last four outings. He should have an easier avenue for a bigger performance against a New York defense that's ranked 28th in fantasy points per game allowed to QBs in the last four weeks.",
      "slot": "BN"
     },
@@ -201,7 +201,7 @@
      "proj": 5.1,
      "last_week": 1.9,
      "owned_pct": 61.2,
-     "owned_change": -0.1,
+     "owned_change": 0.0,
      "outlook": "Emmett Johnson has faded into the background now that Kenneth Walker is healthy again. Over Kansas City's last three games, Johnson has gotten only nine touches, turning them into 53 scrimmage yards and zero touchdowns, and he hasn't caught a pass in the last two. The rookie isn't likely to break out in Week 16 against a 49ers defense that ranks third in fantasy points per game allowed to running backs.",
      "slot": "BN"
     },
@@ -236,11 +236,11 @@
      "name": "Isiah Pacheco",
      "pos": "RB",
      "team": "DET",
-     "injury": "QUESTIONABLE",
+     "injury": "OUT",
      "proj": 2.0,
      "last_week": 0.0,
      "owned_pct": 18.1,
-     "owned_change": -0.07,
+     "owned_change": -0.04,
      "outlook": "Isiah Pacheco will look to recover from an ankle injury ahead of Week 16 as the Lions take on the Giants. Pacheco returned to the sideline for Week 15 against the Vikings just one week after his season debut. The former Chief's status is up in the air moving forward, but he'll need to get back on the practice field to make a return. If he's able to play, Pacheco is likely to split whatever reps are available with Sione Vaki (concussion).",
      "slot": "BN"
     },
@@ -318,8 +318,8 @@
      "injury": "ACTIVE",
      "proj": 10.0,
      "last_week": 19.2,
-     "owned_pct": 90.5,
-     "owned_change": -0.03,
+     "owned_pct": 90.4,
+     "owned_change": -0.01,
      "outlook": "Cam Skattebo rushed for over 100 yards last game for the Giants. While Skat and Tyrone Tracy essentially split carries, both backs found success. Tracy rushed 12 times for 52 yards and a touchdown, while Skat rushed 18 times for 117 yards and a score of his own in the 21-13 win over the Browns. It was the second 100-yard rushing output of the season for Skattebo. The duo should continue to split carries in Week 16 versus the Lions. Detroit has been rather stout in defending the run in 2026, allowing just 91.5 rushing yards per tilt, which is fifth in the NFL. The Lions have also given up just 11 rushing scores, which is tied for 10th in the league.",
      "slot": "BN"
     },
@@ -332,7 +332,7 @@
      "proj": 0.0,
      "last_week": 5.1,
      "owned_pct": 91.1,
-     "owned_change": -0.07,
+     "owned_change": 0.0,
      "outlook": "Carnell Tate exited Tennessee's Week 15 win over the Colts early due to a low-grade ankle sprain. The rookie fourth overall pick is viewed as week-to-week heading into a Week 16 road game against the Raiders. If Tate plays, it would be hard to justify benching him in fantasy, considering he had 20 catches for 440 yards and two touchdowns in the three games preceding the one he left early. The Raiders have allowed a league-high 19 touchdown catches to wide receivers.",
      "slot": "BN"
     },
@@ -475,7 +475,7 @@
      "proj": 10.8,
      "last_week": 14.0,
      "owned_pct": 53.0,
-     "owned_change": 0.08,
+     "owned_change": 0.03,
      "outlook": "Matt Gay continues to be very busy since rookie Fernando Mendoza replaced Kirk Cousins as the Raiders' starting quarterback. Over Mendoza's first five NFL starts, Gay has gone 13-for-14 on field goal attempts, but just 8-for-8 on PATs. As Mendoza becomes more efficient, more of those drives will get into the end zone, but for now the situation is very favorable for the veteran kicker. Gay figures to see big volume again in Week 16 against a Titans team that allows 28.0 points a game, 29th in the league.",
      "slot": "K"
     }
@@ -554,7 +554,7 @@
      "proj": 0.0,
      "last_week": 15.6,
      "owned_pct": 91.4,
-     "owned_change": -0.13,
+     "owned_change": 0.0,
      "outlook": "Mike Evans is battling another Achilles' injury ahead of the 49ers' Week 16 matchup against Kansas City. Evans had already been dealing with right Achilles tendinitis before hurting his left Achilles last Thursday against Chicago. Initial reports suggest the new issue isn't as severe as the previous one, but it still casts serious doubt on the star wideout's availability for Week 16. If he does manage to suit up, Evans would have to face a KC defense that has given up the fewest fantasy points per game (13.0) to wideouts this season.",
      "slot": "WR"
     },
@@ -567,7 +567,7 @@
      "proj": 18.0,
      "last_week": 28.0,
      "owned_pct": 93.8,
-     "owned_change": -0.03,
+     "owned_change": 0.01,
      "outlook": "Dak Prescott failed to throw a touchdown pass for the first time this season last game versus the Rams. However, Dak did rush for three touchdowns, though the Cowboys lost by a score of 30-23. It was just the second time in his career that Dak rushed for multiple touchdowns in a game. In Week 16, the Cowboys will face a rather stingy Jags pass defense. Jacksonville is allowing just 222.6 passing yards per game, which is tied for 15th in the NFL. In addition, the Jags have yielded just 16 passing scores in 2026, which is seventh in the league.",
      "slot": "QB"
     },
@@ -593,7 +593,7 @@
      "proj": 5.7,
      "last_week": 9.1,
      "owned_pct": 30.6,
-     "owned_change": -0.02,
+     "owned_change": 0.0,
      "outlook": "Kaelon Black will look to extend a two-game scoring streak in San Francisco's Week 16 tilt in Kansas City. Black is still firmly behind star RB Christian McCaffrey in the pecking order, but the rookie has made an impact with 85 rush yards and two touchdowns on 15 carries over his past two contests. He's still not doing much as a receiver, though, which cuts into his fantasy viability considerably. Black will try to solve a solid Chiefs run defense that ranks seventh in the NFL with just 3.68 yards per carry allowed to running backs on the campaign.",
      "slot": "BN"
     },
@@ -684,7 +684,7 @@
      "proj": 3.6,
      "last_week": 6.0,
      "owned_pct": 60.2,
-     "owned_change": -0.13,
+     "owned_change": -0.02,
      "outlook": "",
      "slot": "BN"
     },
@@ -802,7 +802,7 @@
      "proj": 12.0,
      "last_week": 11.2,
      "owned_pct": 95.4,
-     "owned_change": 0.0,
+     "owned_change": 0.01,
      "outlook": "Travis Kelce has gotten at least seven targets from Patrick Mahomes in five straight games, catching 25 of 39 looks for 321 yards and three touchdowns. The veteran tight end has been the one constant in the Kansas City passing attack of late, and he needs 167 more yards over the final three games to reach 1,000 for the eighth time in his career and the first time since 2022. Kelce will look to keep trucking in Week 16 against a 49ers defense that ranks 22nd in fantasy points per game allowed to TEs.",
      "slot": "TE"
     },
@@ -815,7 +815,7 @@
      "proj": 0.0,
      "last_week": 9.5,
      "owned_pct": 82.0,
-     "owned_change": -0.16,
+     "owned_change": 0.0,
      "outlook": "Deebo Samuel is managing a shoulder injury with San Francisco's Week 16 tilt against the Chiefs on tap. Samuel aggravated a previous shoulder issue last Thursday against the Chargers, and though he's expected to avoid a long-term absence, his availability for Week 16 is uncertain. Fellow starting wideout Mike Evans is also dealing with a pair of Achilles injuries, so the 49ers' receiving corps could be thin Sunday. That could be especially problematic against the Chiefs, who lead the league in multiple metrics against wideouts, including yards per target (6.49).",
      "slot": "BN"
     },
@@ -863,7 +863,7 @@
      "name": "Chase Brown",
      "pos": "RB",
      "team": "CIN",
-     "injury": "OUT",
+     "injury": "ACTIVE",
      "proj": 0.0,
      "last_week": 11.1,
      "owned_pct": 96.3,
@@ -944,7 +944,7 @@
      "injury": "ACTIVE",
      "proj": 7.4,
      "last_week": 13.1,
-     "owned_pct": 5.9,
+     "owned_pct": 6.0,
      "owned_change": 0.11,
      "outlook": "Tyrone Tracy found the end zone last game for the Giants. Tracy essentially split carries with starter Cam Skattebo, with both backs finding success. Tracy rushed 12 times for 52 yards and a touchdown, while Skat rushed 18 times for 117 yards and a score of his own in the 21-13 win over the Browns. The duo should continue to split carries in Week 16 versus the Lions. Detroit has been rather stout in defending the run in 2026, allowing just 91.5 rushing yards per tilt, which is fifth in the NFL. The Lions have also given up just 11 rushing scores, which is tied for 10th in the league.",
      "slot": "RB"
@@ -1141,7 +1141,7 @@
      "proj": 12.0,
      "last_week": 19.0,
      "owned_pct": 46.3,
-     "owned_change": 0.27,
+     "owned_change": 0.05,
      "outlook": "Elic Ayomanor could be Tennessee's top healthy WR in Week 16 against the Raiders, as Carnell Tate (ankle) is considered week-to-week. That role is much more enticing now that QB Cam Ward has broken out over the past few weeks, and a matchup with a Vegas defense that's allowing 167 yards per game to WRs while having given up a league-high 19 TDs to the position adds to Ayomanor's appeal. Ayomanor caught all six of his targets for a team-high 70 yards and his third TD in the past four games in Tennessee's Week 15 win over the Colts, which Ward left early. Ayomanor is a viable flex option even if Ward plays, and the former could sneak into the fantasy WR2 range if the latter sits.",
      "slot": "FLEX"
     },
@@ -1154,7 +1154,7 @@
      "proj": 9.9,
      "last_week": 15.6,
      "owned_pct": 25.9,
-     "owned_change": 0.06,
+     "owned_change": 0.02,
      "outlook": "Gunnar Helm scored his first touchdown of the season while topping 50 receiving yards for the second consecutive game in Tennessee's Week 15 win over the Colts. The second-year TE is trending up down the stretch, as he had topped 28 receiving yards just once in his first 12 appearances this season. A Week 16 matchup with the Raiders presents a nice opportunity for Helm to keep building momentum, as Vegas has allowed the fifth-most catches (86) and fourth-most TDs (10) to TEs. It's hard to recommend Helm over established TE options given his track record of mediocrity prior to this recent two-game sample, but if you're streaming the position for the fantasy playoffs, he's worth a look.",
      "slot": "TE"
     },
@@ -1167,7 +1167,7 @@
      "proj": 11.1,
      "last_week": 14.6,
      "owned_pct": 13.9,
-     "owned_change": 0.12,
+     "owned_change": 0.02,
      "outlook": "Xavier Restrepo has caught 19 of 22 targets for 134 yards in three games since replacing Chimere Dike (shoulder) as Tennessee's primary slot receiver. His chemistry with former college teammate Cam Ward has been apparent, and Restrepo will have Week 16 flex appeal against the weak Vegas secondary, regardless of the availability of top Titans WR Carnell Tate (ankle). The Raiders have allowed a league-high 19 touchdown catches to WRs while surrendering 167 receiving yards per game to the position. Restrepo, who signed with the Titans as an undrafted free agent prior to the 2025 season, is still searching for his first NFL touchdown.",
      "slot": "BN"
     },
@@ -1180,7 +1180,7 @@
      "proj": 21.2,
      "last_week": 28.0,
      "owned_pct": 65.1,
-     "owned_change": 0.07,
+     "owned_change": 0.03,
      "outlook": "Fernando Mendoza produced three touchdowns for the second time in four games during the Raiders' Week 15 loss to the Broncos. The rookie quarterback highlighted his performance with an incredible 56-yard TD run in the third quarter. Over his first five NFL starts, Mendoza has produced a 58.0% completion rate and a 6:2 TD:INT ratio with 7.4 yards per attempt, along with two scores on the ground. He could be headed for an even better performance in Week 16 against a Titans defense that ranks 31st in fantasy points per game allowed to QBs.",
      "slot": "BN"
     }
@@ -1233,7 +1233,7 @@
      "proj": 18.2,
      "last_week": 13.9,
      "owned_pct": 95.6,
-     "owned_change": 0.02,
+     "owned_change": 0.01,
      "outlook": "Bhayshul Tuten has fantasy RB1 upside in Week 16 against the Cowboys, regardless of starting QB Trevor Lawrence's (concussion) availability. Tuten has rushed for at least 65 yards in nine of 12 appearances this season while scoring seven rushing touchdowns and adding three more scores through the air. He had 70 rushing yards and a TD in the Week 15 win over Houston while Quinn Ewers filled in for Lawrence under center. Dallas is allowing a league-high 120 rushing yards per game to RBs and is one of four teams to give up at least 20 total TDs to the position.",
      "slot": "FLEX"
     },
@@ -1246,7 +1246,7 @@
      "proj": 16.7,
      "last_week": 8.3,
      "owned_pct": 96.8,
-     "owned_change": 0.03,
+     "owned_change": 0.01,
      "outlook": "Parker Washington paced the Jaguars with five catches for 33 yards on eight targets from Quinn Ewers in the wideout's return from a three-game absence due to a shoulder injury. If starting QB Trevor Lawrence clears concussion protocol in time to face the Cowboys in Week 16, Washington would be a reliable fantasy WR2, but if Ewers remains under center, Washington's floor would drop to the flex range. The Cowboys give up the second-most points in the NFL, but cornerback Joey Porter is arguably the best player on Dallas' defense, so Washington could have a harder time producing against Dallas' porous defense than teammates matched up on weaker defenders.",
      "slot": "WR"
     },
@@ -1259,7 +1259,7 @@
      "proj": 8.4,
      "last_week": 6.0,
      "owned_pct": 80.6,
-     "owned_change": -0.07,
+     "owned_change": 0.0,
      "outlook": "Brandon Aubrey missed an extra point last game for Dallas. In fact, it was the third missed PAT this season for Aubrey, who had missed four for his entire career prior to this campaign. Aubrey did connect on two other extra points as well as a field goal in the loss to the Rams. However, Aubrey has hit one field goal or fewer in four-straight contests for the Cowboys. Dallas has formally been eliminated from playoff contention and will face a Jacksonville squad in Week 16 allowing just 16.6 points per tilt, which is tied for second in the NFL.",
      "slot": "K"
     },
@@ -1285,7 +1285,7 @@
      "proj": 14.5,
      "last_week": 14.0,
      "owned_pct": 98.1,
-     "owned_change": 0.0,
+     "owned_change": 0.01,
      "outlook": "George Pickens led the Cowboys in receiving last game. Pickens had five catches for 90 yards in the 30-23 loss to the Rams. Pickens notched 11 targets for the game. It was the sixth time in 2026 that he compiled double-digit targets in an outing. In Week 16, the Cowboys will face a rather stingy Jags pass defense. Jacksonville is allowing 222.6 passing yards per game, which is tied for 15th in the NFL. In addition, the Jags have yielded only 16 passing scores in 2026, which is seventh in the league.",
      "slot": "WR"
     },
@@ -1324,7 +1324,7 @@
      "proj": 5.3,
      "last_week": 4.5,
      "owned_pct": 18.4,
-     "owned_change": -0.04,
+     "owned_change": 0.0,
      "outlook": "Josh Cameron drew just two targets from Quinn Ewers in Week 15 and averages a meager 2.4 targets per game when playing behind Parker Washington and Jakobi Meyers, both of whom are expected to be available against the Cowboys in Week 16. If starting QB Trevor Lawrence clears concussion protocol in time to face Dallas, Cameron would at least be a viable deep-league dart throw against a Cowboys defense that's giving up 29.8 points per game. If Ewers makes another start for Jacksonville after throwing for just 80 yards in Week 15, Cameron's path to success will be slim despite the favorable matchup.",
      "slot": "BN"
     },
@@ -1494,7 +1494,7 @@
      "proj": 19.2,
      "last_week": 22.6,
      "owned_pct": 98.9,
-     "owned_change": 0.0,
+     "owned_change": 0.01,
      "outlook": "Brock Purdy will look to strengthen his case for NFL MVP when the 49ers visit Kansas City in Week 16. Purdy led San Francisco to its 13th win last Thursday against the Chargers, throwing for 327 yards with three touchdowns and one interception. He leads all quarterbacks with an absurd 120.4 passer rating this season on the strength of a 71% completion rate and a 32:6 TD:INT. Purdy could, however, face some resistance against the Chiefs, who rank third in the NFL with a 76.3 passer rating allowed.",
      "slot": "QB"
     },
@@ -1559,7 +1559,7 @@
      "proj": 5.2,
      "last_week": 8.0,
      "owned_pct": 76.6,
-     "owned_change": -0.04,
+     "owned_change": 0.0,
      "outlook": "",
      "slot": "BN"
     },
@@ -1585,7 +1585,7 @@
      "proj": 13.1,
      "last_week": 13.8,
      "owned_pct": 99.1,
-     "owned_change": 0.0,
+     "owned_change": 0.01,
      "outlook": "George Kittle's pass-catching prowess may take on even more significance than usual for San Francisco in Week 16 against Kansas City. As it is, Kittle is enjoying one of his most productive campaigns, as he's already tied his regular-season high mark with 11 touchdowns while compiling 59 catches for 762 yards. However, with star wideouts Mike Evans (Achilles) and Deebo Samuel (shoulder) dealing with injuries, Kittle's role in the passing game could be especially crucial against Kansas City. The Chiefs have been dominant against wideouts all season, but they've been more vulnerable against tight ends, ranking 23rd in the NFL with 8.9 fantasy points per game yielded to the position.",
      "slot": "TE"
     },
@@ -1624,7 +1624,7 @@
      "proj": 2.5,
      "last_week": 0.0,
      "owned_pct": 16.0,
-     "owned_change": -0.06,
+     "owned_change": 0.0,
      "outlook": "Sione Vaki will aim to make a return as the Lions play the Giants in Week 16. Vaki missed a Week 15 win over the Vikings with a concussion, which was his first absence of the season. The third-year ball carrier will need to get back on the practice field this week if he has any hope of being back come MNF. If he does play, Vaki will look to improve on 73 touches for 363 yards against a New York defense that's ranked 25th in fantasy points per game allowed to RBs in the last four weeks.",
      "slot": "BN"
     }
@@ -1742,7 +1742,7 @@
      "proj": 13.9,
      "last_week": 4.0,
      "owned_pct": 97.6,
-     "owned_change": -0.02,
+     "owned_change": -0.01,
      "outlook": "Isaiah Likely was held out of the end zone for the first time in three games for the Giants. Likely managed just two catches for 20 yards in the 21-13 win over the Browns.  However, Likely is second in the entire NFL amongst tight ends in both receptions and receiving touchdowns.  He will also have a tasty matchup in Week 16 versus the Lions. Detroit is allowing 237.5 passing yards per tilt, which is 28th in the league. In addition, Detroit has given up 29 passing touchdowns, which is 30th in the NFL.",
      "slot": "TE"
     },
@@ -1816,7 +1816,7 @@
      "name": "Samaje Perine",
      "pos": "RB",
      "team": "CIN",
-     "injury": "ACTIVE",
+     "injury": "QUESTIONABLE",
      "proj": 16.0,
      "last_week": 3.6,
      "owned_pct": 37.6,
@@ -1832,8 +1832,8 @@
      "injury": "ACTIVE",
      "proj": 8.1,
      "last_week": 1.5,
-     "owned_pct": 29.4,
-     "owned_change": 0.27,
+     "owned_pct": 29.6,
+     "owned_change": 0.2,
      "outlook": "Malachi Fields appears to have hit the rookie wall for the Giants. Fields has just one catch for five yards over his last two games combined. He will look to turn things around in a favorable matchup in Week 16 versus the Lions, though. Detroit is allowing 237.5 passing yards per tilt, which is 28th in the league. In addition, Detroit has given up 29 passing touchdowns, which is 30th in the NFL.",
      "slot": "BN"
     },
@@ -1846,7 +1846,7 @@
      "proj": 7.0,
      "last_week": 19.0,
      "owned_pct": 59.6,
-     "owned_change": 0.19,
+     "owned_change": -0.02,
      "outlook": "",
      "slot": "BN"
     }
@@ -1869,11 +1869,11 @@
      "name": "Amon-Ra St. Brown",
      "pos": "WR",
      "team": "DET",
-     "injury": "QUESTIONABLE",
+     "injury": "ACTIVE",
      "proj": 15.4,
      "last_week": 6.4,
      "owned_pct": 99.9,
-     "owned_change": -0.01,
+     "owned_change": 0.0,
      "outlook": "Amon-Ra St. Brown is dealing with a rib injury ahead of Detroit's Week 16 matchup against the Giants. St. Brown was ruled out for the second half of a Week 15 win over the Vikings after logging three catches for 34 yards. The star pass catcher's injury is reported to not be a long-term issue, but it's very likely he'll sit out one or two games with the ailment. If he's somehow able to play, St. Brown will face a New York defense that's ranked 26th in fantasy points per game allowed to WRs in the last four weeks.",
      "slot": "WR"
     },
@@ -1886,7 +1886,7 @@
      "proj": 8.8,
      "last_week": 2.7,
      "owned_pct": 88.2,
-     "owned_change": -0.04,
+     "owned_change": 0.0,
      "outlook": "Rashee Rice has gone seven straight games without getting into the end zone, catching 27 of 39 targets for 287 yards over that stretch. With Patrick Mahomes and the entire Kansas City passing game struggling of late, Rice could have a hard time snapping his scoring slump. He'll try to turn things around in Week 16 against a 49ers secondary that's tied for 19th in fantasy points per game allowed to wide receivers.",
      "slot": "WR"
     },
@@ -1938,7 +1938,7 @@
      "proj": 15.0,
      "last_week": 6.5,
      "owned_pct": 90.9,
-     "owned_change": -0.04,
+     "owned_change": 0.0,
      "outlook": "Patrick Mahomes put together his worst performance of 2026 as Kansas City fell to the Patriots in Week 15, producing season lows in completion rate at 48.1% and passing yards with just 109. He's failed to throw a touchdown in three of the last four games while playing through nagging lower-body injuries, and the lack of a true No. 1 wide receiver is once again dragging down the entire passing attack. Mahomes will try to rise to the occasion in Week 16 against a 49ers defense that ranks 12th in fantasy points per game allowed to QBs.",
      "slot": "QB"
     },
@@ -1951,7 +1951,7 @@
      "proj": 8.5,
      "last_week": 1.6,
      "owned_pct": 72.0,
-     "owned_change": -0.05,
+     "owned_change": 0.0,
      "outlook": "Josh Downs' production has dwindled after a quick start to his Kansas City tenure. The former Colt has failed to reach 20 receiving yards in three of the last four games as Patrick Mahomes and the entire passing attack struggle. Downs will try to bounce back in Week 16 against a 49ers secondary that's tied for 19th in fantasy points per game allowed to wide receivers.",
      "slot": "BN"
     },
@@ -2029,7 +2029,7 @@
      "proj": 5.0,
      "last_week": 13.0,
      "owned_pct": 59.2,
-     "owned_change": -0.11,
+     "owned_change": 0.0,
      "outlook": "",
      "slot": "D/ST"
     },
@@ -2160,7 +2160,7 @@
      "proj": 14.4,
      "last_week": 13.8,
      "owned_pct": 93.8,
-     "owned_change": 0.09,
+     "owned_change": 0.04,
      "outlook": "Jameson Williams could be Detroit's No. 1 wide receiver in Week 16 against the Giants. Williams saw an uptick in looks after Amon-Ra St. Brown exited Week 15 with a rib injury for the entirety of the second half, bringing in six of eight targets for 78 yards. St. Brown's injury doesn't look to be long-term, but it's very likely he'll miss at least one game. This could put Williams in an even more favorable position, as he's already recorded 70 or more receiving yards in six of 14 games this season. New York's defense has ranked 26th in fantasy points per game allowed to WRs in the last four weeks.",
      "slot": "WR"
     },
@@ -2212,7 +2212,7 @@
      "proj": 9.8,
      "last_week": 6.3,
      "owned_pct": 94.6,
-     "owned_change": -0.06,
+     "owned_change": -0.03,
      "outlook": "Sam LaPorta will look to do more with his targets as the Lions play the Giants in Week 16. LaPorta tied for the most targets (8) in a Week 15 win over Minnesota, but he finished the game with five catches for 13 yards. The premier tight end has exceeded 33 receiving yards only twice in his last nine showings and found the end zone just once over that span. The only good news for his future output is that Amon Ra St. Brown is dealing with a ribs injury that could sideline him in the short term. LaPorta will face a New York defense that's ranked middle-of-the-pack (11.4 PPG) against fantasy TEs in the last four weeks.",
      "slot": "TE"
     },
@@ -2434,7 +2434,7 @@
      "proj": 11.7,
      "last_week": 3.3,
      "owned_pct": 50.4,
-     "owned_change": 0.21,
+     "owned_change": 0.02,
      "outlook": "Keenan Allen may need to step into a larger role for the 49ers in Week 16 versus Kansas City. Allen has been pretty quiet since putting up a 7-99-1 receiving line against the Giants in Week 13, logging just a 5-42-0 line over his subsequent two contests. However, top wideouts Mike Evans (Achilles) and Deebo Samuel (shoulder) are uncertain to suit up  against the Chiefs, which could leave Allen handling the No. 1 WR role. Regardless, Allen faces a stiff task to produce against a KC defense that has yielded a league-low 53.7% catch rate to wide receivers this season.",
      "slot": "BN"
     },
@@ -2460,7 +2460,7 @@
      "proj": 7.4,
      "last_week": 4.0,
      "owned_pct": 37.6,
-     "owned_change": -0.04,
+     "owned_change": 0.0,
      "outlook": "Brenton Strange caught two passes from Quinn Ewers in Jacksonville's Week 15 win over Houston, marking the 12th time in 13 appearances that Strange has caught multiple passes. Considering Ewers threw for just 80 yards in that game, it would likely require starting QB Trevor Lawrence (concussion) clearing concussion protocol for Strange to be a viable Week 16 fantasy option. Even if Lawrence returns, Strange's appeal would be limited against a Dallas defense that has struggled overall but limited TEs to four TDs in 14 games. Strange has scored just twice this season while averaging 35 receiving yards per game.",
      "slot": "BN"
     },
@@ -2512,7 +2512,7 @@
      "proj": 15.1,
      "last_week": 19.9,
      "owned_pct": 96.9,
-     "owned_change": 0.0,
+     "owned_change": 0.01,
      "outlook": "DeVonta Smith paced the Eagles as expected out of the wide receiver spot last game. Smith snagged four passes for 99 yards and a touchdown in the 25-17 loss to Seattle. However, an injury to quarterback Joe Milton leaves Tanner McKee as the likely starter under center in Week 16, which could ding Smith's value against the Texans. Houston is also allowing just 212 passing yards per tilt, which is 10th in the NFL. Likewise, the Texans have surrendered just 15 passing touchdowns this season, which is sixth in the league.",
      "slot": "WR"
     },
@@ -2525,7 +2525,7 @@
      "proj": 16.4,
      "last_week": 9.8,
      "owned_pct": 98.6,
-     "owned_change": -0.01,
+     "owned_change": 0.01,
      "outlook": "Javonte Williams was largely held in check last game for the Cowboys. Williams rushed 15 times for 65 yards in the 30-23 loss to the Rams. Williams was held out of the end zone for the second-straight contest. In Week 16, he will face another difficult test in the form of the Jacksonville Jaguars. The Jags are allowing just 85.1 rushing yards per tilt, which is third in the league. Likewise, Jacksonville has yielded only seven rushing touchdowns, which is tied for second in the NFL.",
      "slot": "RB"
     },
@@ -2923,7 +2923,7 @@
    "proj": 5.0,
    "last_week": null,
    "owned_pct": 45.8,
-   "owned_change": -0.03,
+   "owned_change": 0.0,
    "outlook": "Xavier Worthy has almost disappeared from the Kansas City game plan. Over six games since Josh Downs was acquired at the trade deadline, Worthy has caught just six of 18 targets, turning that meager volume into 103 yards and a touchdown. The third-year speedster will try to contribute a big play or two in Week 16 against a 49ers secondary that's tied for 19th in fantasy points per game allowed to wide receivers."
   },
   {
@@ -2947,7 +2947,7 @@
    "proj": 10.2,
    "last_week": null,
    "owned_pct": 38.0,
-   "owned_change": 0.05,
+   "owned_change": 0.01,
    "outlook": "Tre Tucker is struggling to find a consistent role in the Raiders' offense with rookie Fernando Mendoza under center. In the quarterback's five starts, Tucker has seen just two targets in three games, and in the other two contests he's caught seven of 17 targets for 137 yards and a touchdown. The fourth-year wideout has always been volatile, and that pattern hasn't changed following the switch at QB. Tucker will look to pop in Week 16 against a Titans defense that ranks 32nd in fantasy points per game allowed to WRs."
   },
   {
@@ -3055,7 +3055,7 @@
    "proj": 5.2,
    "last_week": null,
    "owned_pct": 29.7,
-   "owned_change": -0.01,
+   "owned_change": 0.0,
    "outlook": "Brian Thomas has just 101 receiving yards over Jacksonville's last 12 games. Regardless of QB Trevor Lawrence's (concussion) availability, Thomas isn't a viable Week 16 fantasy option against the Cowboys. Dallas' leaky defense has given up plenty of unlikely big performances this season, but Parker Washington, Jakobi Meyers and Josh Cameron are more likely to capitalize on this favorable matchup for Jacksonville's WRs."
   },
   {
@@ -3103,7 +3103,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 28.5,
-   "owned_change": -0.01,
+   "owned_change": 0.0,
    "outlook": ""
   },
   {
@@ -3115,7 +3115,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 28.3,
-   "owned_change": -0.06,
+   "owned_change": 0.0,
    "outlook": ""
   },
   {
@@ -3187,7 +3187,7 @@
    "proj": 1.8,
    "last_week": null,
    "owned_pct": 25.9,
-   "owned_change": -0.08,
+   "owned_change": -0.01,
    "outlook": ""
   },
   {
@@ -3235,7 +3235,7 @@
    "proj": 14.7,
    "last_week": null,
    "owned_pct": 24.4,
-   "owned_change": -0.01,
+   "owned_change": 0.0,
    "outlook": "J.J. McCarthy has thrown at least one touchdown pass in six-straight contests for the Giants.  However, he has also thrown for under 200 yards in three of the last five outings, and has yet to post a 300-yard passing game for the Giants this season. However, McCarthy could have a favorable matchup in Week 16 versus the Lions. Detroit is allowing 237.5 passing yards per tilt, which is 28th in the league. In addition, Detroit has given up 29 passing touchdowns, which is 30th in the NFL."
   },
   {
@@ -3247,7 +3247,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 24.3,
-   "owned_change": -0.03,
+   "owned_change": 0.0,
    "outlook": "Jake Ferguson was unable to return to the field last game for the Cowboys. His status remains up in the air heading into Week 16 versus the Jags.  Jacksonville is allowing 222.6 passing yards per game, which is tied for 15th in the NFL. In addition, the Jags have yielded just 16 passing scores in 2026, which is seventh in the league.  If Ferguson cannot suit up, the combination of Brevyn Spann-Ford, Luke Schoonmaker and James Mitchell will handle duties at tight end for the Cowboys."
   },
   {
@@ -3319,7 +3319,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 21.7,
-   "owned_change": -0.16,
+   "owned_change": 0.0,
    "outlook": ""
   },
   {
@@ -3339,11 +3339,11 @@
    "name": "Dominic Zvada",
    "pos": "K",
    "team": "NYG",
-   "injury": "ACTIVE",
+   "injury": "OUT",
    "proj": 0.0,
    "last_week": null,
-   "owned_pct": 20.9,
-   "owned_change": -0.24,
+   "owned_pct": 20.8,
+   "owned_change": -0.21,
    "outlook": ""
   },
   {
@@ -3379,7 +3379,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 18.6,
-   "owned_change": -0.01,
+   "owned_change": 0.0,
    "outlook": ""
   },
   {
@@ -3403,7 +3403,7 @@
    "proj": 7.9,
    "last_week": null,
    "owned_pct": 18.1,
-   "owned_change": 0.01,
+   "owned_change": 0.0,
    "outlook": "Ryan Flournoy has regained some relevance for the Cowboys of late. Over the last two games, Flournoy has 11 targets resulting in nine receptions. However, he has gained just 65 yards with those grabs, and has been held out of the end zone as well.  In Week 16, the Cowboys will face a rather stingy Jags pass defense. Jacksonville is allowing 222.6 passing yards per game, which is tied for 15th in the NFL. In addition, the Jags have yielded just 16 passing scores in 2026, which is seventh in the league."
   },
   {
@@ -3415,7 +3415,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 17.5,
-   "owned_change": -0.06,
+   "owned_change": 0.0,
    "outlook": "Michael Mayer continues to handle a secondary role in the Raiders' offense, whether Brock Bowers is healthy or not. Over five games since Fernando Mendoza took over as the Raiders' starting quarterback, Mayer has caught 13 of 23 targets for 138 yards and a touchdown. Mayer isn't likely to deliver a ceiling game in Week 16 against a Titans defense that ranks 12th in fantasy points per game allowed to TEs."
   },
   {
@@ -3426,8 +3426,8 @@
    "injury": "ACTIVE",
    "proj": 0.0,
    "last_week": null,
-   "owned_pct": 16.8,
-   "owned_change": -0.07,
+   "owned_pct": 16.7,
+   "owned_change": -0.04,
    "outlook": ""
   },
   {
@@ -3523,7 +3523,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 14.4,
-   "owned_change": -0.02,
+   "owned_change": -0.01,
    "outlook": ""
   },
   {
@@ -3559,7 +3559,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 13.4,
-   "owned_change": -0.01,
+   "owned_change": 0.0,
    "outlook": ""
   },
   {
@@ -3607,7 +3607,7 @@
    "proj": 2.8,
    "last_week": null,
    "owned_pct": 12.0,
-   "owned_change": -0.05,
+   "owned_change": -0.02,
    "outlook": ""
   },
   {
@@ -3619,7 +3619,7 @@
    "proj": 8.8,
    "last_week": null,
    "owned_pct": 11.7,
-   "owned_change": 0.01,
+   "owned_change": 0.0,
    "outlook": "Justin Tucker missed his second field goal attempt in three games for Kansas City during a Week 15 loss to the Patriots, but it was a desperation kick from 68 yards out as time expired. The longtime Raven has been more reliable than Harrison Butker so far, but the 37-year-old Tucker hasn't been relied on from 50 yards or longer. He won't be able to afford to squander any opportunities in Week 16 against a 49ers team allowing 19.9 points a game, seventh in the NFL."
   },
   {
@@ -3703,7 +3703,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 9.2,
-   "owned_change": -0.07,
+   "owned_change": -0.04,
    "outlook": ""
   },
   {
@@ -3759,7 +3759,7 @@
    "name": "Colby Parkinson",
    "pos": "TE",
    "team": "LAR",
-   "injury": "ACTIVE",
+   "injury": "QUESTIONABLE",
    "proj": 8.8,
    "last_week": null,
    "owned_pct": 7.5,
@@ -3775,7 +3775,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 7.2,
-   "owned_change": -0.02,
+   "owned_change": -0.01,
    "outlook": ""
   },
   {
@@ -3811,7 +3811,7 @@
    "proj": 9.2,
    "last_week": null,
    "owned_pct": 6.6,
-   "owned_change": 0.03,
+   "owned_change": 0.0,
    "outlook": "Joey Slye has made multiple field goals in six of Tennessee's last seven games. His uptick in opportunities has coincided with Cam Ward's recent surge under center, and with the Titans now boasting a respectable offense, Slye is worth starting in Week 16 against the Raiders. Only the Cardinals and Cowboys give up more points per game than Vegas' 29.4, so Slye is likely to be busy, and he has missed just twice on 27 field-goal attempts in what has been the most accurate of his eight NFL seasons."
   },
   {
@@ -3839,18 +3839,6 @@
    "outlook": ""
   },
   {
-   "id": 5123663,
-   "name": "Isaac TeSlaa",
-   "pos": "WR",
-   "team": "DET",
-   "injury": "ACTIVE",
-   "proj": 6.7,
-   "last_week": null,
-   "owned_pct": 5.8,
-   "owned_change": 0.96,
-   "outlook": "Isaac TeSlaa will aim to stay involved in Week 16 as the Lions take on the Giants. TeSlaa brought in one of two targets for eight yards in a Week 15 win over the Vikings, which was his 16th grab of the season. The drop-off from wide receivers Amon-Ra St. Brown and Jameson Williams to the second-year pass catcher has been sizable this season, but St. Brown is currently dealing with a rib injury that could keep him sidelined. Either way, TeSlaa could benefit from a New York defense that's ranked a favorable 26th in fantasy points per game allowed to WRs in the last four weeks."
-  },
-  {
    "id": 2576336,
    "name": "Ameer Abdullah",
    "pos": "RB",
@@ -3859,8 +3847,20 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 5.7,
-   "owned_change": -0.02,
+   "owned_change": 0.0,
    "outlook": ""
+  },
+  {
+   "id": 5123663,
+   "name": "Isaac TeSlaa",
+   "pos": "WR",
+   "team": "DET",
+   "injury": "OUT",
+   "proj": 6.7,
+   "last_week": null,
+   "owned_pct": 5.6,
+   "owned_change": 0.02,
+   "outlook": "Isaac TeSlaa will aim to stay involved in Week 16 as the Lions take on the Giants. TeSlaa brought in one of two targets for eight yards in a Week 15 win over the Vikings, which was his 16th grab of the season. The drop-off from wide receivers Amon-Ra St. Brown and Jameson Williams to the second-year pass catcher has been sizable this season, but St. Brown is currently dealing with a rib injury that could keep him sidelined. Either way, TeSlaa could benefit from a New York defense that's ranked a favorable 26th in fantasy points per game allowed to WRs in the last four weeks."
   },
   {
    "id": 4715355,
@@ -3891,7 +3891,7 @@
    "name": "Malik Willis",
    "pos": "QB",
    "team": "MIA",
-   "injury": "QUESTIONABLE",
+   "injury": "OUT",
    "proj": 15.2,
    "last_week": null,
    "owned_pct": 5.3,
@@ -4027,7 +4027,7 @@
    "proj": 8.7,
    "last_week": null,
    "owned_pct": 4.2,
-   "owned_change": 0.01,
+   "owned_change": 0.0,
    "outlook": "Calvin Ridley could step into an expanded role for the Titans in Week 16 against Vegas' vulnerable secondary, as top WR Carnell Tate's (ankle) availability is uncertain. If Tate sits, Ridley would be the favorite to join Elic Ayomanor and Xavier Restrepo in three-receiver sets against a Raiders defense that's giving up the fifth-most yards per game to wide receivers. Ridley didn't capitalize on Tate's early exit against the Colts in Week 15, finishing that game with just one catch for 12 yards on two targets. Considering Ridley is averaging just one reception per game, he's unlikely to make the most of his opportunity even if handed a larger role."
   },
   {
@@ -4159,7 +4159,7 @@
    "proj": 10.4,
    "last_week": null,
    "owned_pct": 2.9,
-   "owned_change": 0.15,
+   "owned_change": 0.01,
    "outlook": ""
   },
   {
@@ -4375,7 +4375,7 @@
    "proj": 0.0,
    "last_week": null,
    "owned_pct": 2.1,
-   "owned_change": -0.01,
+   "owned_change": 0.0,
    "outlook": ""
   },
   {
@@ -4459,7 +4459,7 @@
    "proj": 3.3,
    "last_week": null,
    "owned_pct": 1.8,
-   "owned_change": 0.01,
+   "owned_change": 0.0,
    "outlook": ""
   },
   {
@@ -4555,7 +4555,7 @@
    "proj": 3.7,
    "last_week": null,
    "owned_pct": 1.4,
-   "owned_change": 0.01,
+   "owned_change": 0.0,
    "outlook": "KaVontae Turpin could not regain his big-play form last game for the Cowboys. Despite scoring in back-to-back weeks, Turpin failed to return to the end zone in the 30-23 loss to the Rams. In fact, Turpin managed just one rush for two yards for the contest. In Week 16, the Cowboys will face a rather stingy Jags pass defense. Jacksonville is allowing 222.6 passing yards per game, which is tied for 15th in the NFL. In addition, the Jags have yielded just 16 passing scores in 2026, which is seventh in the league."
   },
   {
