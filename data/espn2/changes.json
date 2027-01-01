@@ -1,5 +1,9 @@
 {
- "at": "2027-01-01T13:01:35+00:00",
- "events": [],
- "relevant": false
+ "at": "2027-01-01T22:22:45+00:00",
+ "events": [
+  "Pat Freiermuth (Mr. Chow): QUESTIONABLE -> ACTIVE",
+  "Kyle Pitts Sr. (Lindy Waters III): QUESTIONABLE -> ACTIVE",
+  "DJ Moore (Lindy Waters III): QUESTIONABLE -> OUT"
+ ],
+ "relevant": true
 }
